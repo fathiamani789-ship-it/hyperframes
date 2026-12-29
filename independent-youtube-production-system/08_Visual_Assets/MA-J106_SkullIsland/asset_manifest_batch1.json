@@ -1,0 +1,107 @@
+{
+  "job_id": "MA-J106",
+  "batch": "MA-J106-BATCH-1",
+  "generated": "2026-12-29",
+  "count": 10,
+  "assets": [
+    {
+      "asset_id": "IMG-A-storm",
+      "file": "IMG-A_storm_wall.jpg",
+      "bytes": 630837,
+      "md5": "0e2a8a5b37b13b48d818eefcad2779e5",
+      "type": "generated plate (original, no likeness, no text)",
+      "license": "AI-generated original; internal production use; log before monetized upload review",
+      "batch": "MA-J106-BATCH-1"
+    },
+    {
+      "asset_id": "IMG-B-island",
+      "file": "IMG-B_island_reveal.jpg",
+      "bytes": 728468,
+      "md5": "7f81de59a58398b82c78bd0dacc91fa4",
+      "type": "generated plate (original, no likeness, no text)",
+      "license": "AI-generated original; internal production use; log before monetized upload review",
+      "batch": "MA-J106-BATCH-1"
+    },
+    {
+      "asset_id": "IMG-C-dossier",
+      "file": "IMG-C_dossier_plate.jpg",
+      "bytes": 690091,
+      "md5": "206108501edb6c0e07a1f8d243389dc6",
+      "type": "generated plate (original, no likeness, no text)",
+      "license": "AI-generated original; internal production use; log before monetized upload review",
+      "batch": "MA-J106-BATCH-1"
+    },
+    {
+      "asset_id": "IMG-D-beach",
+      "file": "IMG-D_beach_1944.jpg",
+      "bytes": 791284,
+      "md5": "f27d585d5716b0e311f5c33cd8a37e18",
+      "type": "generated plate (original, no likeness, no text)",
+      "license": "AI-generated original; internal production use; log before monetized upload review",
+      "batch": "MA-J106-BATCH-1"
+    },
+    {
+      "asset_id": "IMG-E-kong",
+      "file": "IMG-E_kong_silhouette.jpg",
+      "bytes": 650745,
+      "md5": "2cbc6cc32262af83c362e1a605db8716",
+      "type": "generated plate (original, no likeness, no text)",
+      "license": "AI-generated original; internal production use; log before monetized upload review",
+      "batch": "MA-J106-BATCH-1"
+    },
+    {
+      "asset_id": "IMG-F-iwi",
+      "file": "IMG-F_iwi_village.jpg",
+      "bytes": 1355891,
+      "md5": "7fac16938c7292d65709c89f582cbaa2",
+      "type": "generated plate (original, no likeness, no text)",
+      "license": "AI-generated original; internal production use; log before monetized upload review",
+      "batch": "MA-J106-BATCH-1"
+    },
+    {
+      "asset_id": "IMG-G-grey",
+      "file": "IMG-G_grey_fox.jpg",
+      "bytes": 1142782,
+      "md5": "61e5e1a9f90988d2448e53c192e11e64",
+      "type": "generated plate (original, no likeness, no text)",
+      "license": "AI-generated original; internal production use; log before monetized upload review",
+      "batch": "MA-J106-BATCH-1"
+    },
+    {
+      "asset_id": "IMG-H-underground.jpg",
+      "file": "IMG-H_underground.jpg",
+      "bytes": 652811,
+      "md5": "085a45389d69fddefd867d1fe05b5389",
+      "type": "generated plate (original, no likeness, no text)",
+      "license": "AI-generated original; internal production use; log before monetized upload review",
+      "batch": "MA-J106-BATCH-1"
+    },
+    {
+      "asset_id": "IMG-I-boneyard.jpg",
+      "file": "IMG-I_boneyard.jpg",
+      "bytes": 908765,
+      "md5": "766232deefa85a99189ebb21190fe2f0",
+      "type": "generated plate (original, no likeness, no text)",
+      "license": "AI-generated original; internal production use; log before monetized upload review",
+      "batch": "MA-J106-BATCH-1"
+    },
+    {
+      "asset_id": "IMG-J-helicopters.jpg",
+      "file": "IMG-J_helicopters.jpg",
+      "bytes": 928263,
+      "md5": "43adc3f06ce17d8001c8396618fdcbca",
+      "type": "generated plate (original, no likeness, no text)",
+      "license": "AI-generated original; internal production use; log before monetized upload review",
+      "batch": "MA-J106-BATCH-1"
+    }
+  ],
+  "qc_spot_checked": [
+    "IMG-E_kong_silhouette.jpg PASS",
+    "IMG-A_storm_wall.jpg PASS"
+  ],
+  "pending": [
+    "full visual review at assembly",
+    "OCR (plates contain no text by design)",
+    "Batch 2 (8 plates) pending owner approval"
+  ]
+}

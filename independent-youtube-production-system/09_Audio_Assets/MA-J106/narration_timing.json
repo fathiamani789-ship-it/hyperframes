@@ -1,0 +1,48 @@
+{
+  "job_id": "MA-J106",
+  "voice_id": "voice-00 (owner-selected)",
+  "clips": [
+    {
+      "beat": "01",
+      "seconds": 35.24
+    },
+    {
+      "beat": "02",
+      "seconds": 28.92
+    },
+    {
+      "beat": "03",
+      "seconds": 46.39
+    },
+    {
+      "beat": "04",
+      "seconds": 28.71
+    },
+    {
+      "beat": "05",
+      "seconds": 50.83
+    },
+    {
+      "beat": "06",
+      "seconds": 59.14
+    },
+    {
+      "beat": "07a",
+      "seconds": null,
+      "status": "PENDING re-record (turn cap 10 reached; moderation-safe wording ready)"
+    },
+    {
+      "beat": "07b",
+      "seconds": 39.71
+    },
+    {
+      "beat": "08",
+      "seconds": 75.34
+    }
+  ],
+  "measured_total_without_07a_s": 364.1,
+  "estimated_total_with_07a_s": 389,
+  "estimated_runtime": "~6:29",
+  "words": 963,
+  "pace_wpm": 148
+}

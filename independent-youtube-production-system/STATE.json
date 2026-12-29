@@ -82,16 +82,15 @@
     "resources": "2 cores, 3.8 GB RAM, 17.7 GB disk — segment long renders per scene and concatenate"
   },
   "voice": {
-    "audition_performed": false,
-    "method": "platform two-candidate audition (add_voice) then generate_speech with chosen voice_id",
-    "narration_language_confirmed": false,
-    "next_step": "Run audition immediately after first topic+duration approval, before Stage 17",
-    "audition_status": "RUNNING this turn (masculine narration EN)"
+    "audition_performed": true,
+    "voice_id": "voice-00",
+    "selected_by": "owner (audition battle 00)",
+    "usage": "masculine narration EN"
   },
   "pending_owner_decisions": [
-    "Approve MA-J106 script v1",
-    "Approve image quantity 18 plates / 22 shots (or 12-image variant)",
-    "Pick narrator voice (audition)",
+    "Approve MA-J106 script v1 (beat7 neutral wording)",
+    "Approve Batch 2: 8 plates (IMG-K..R) to complete 18",
+    "Then: assembly + segmented render (Stage 19-24)",
     "Duration + semantics confirmation",
     "Supabase go-ahead",
     "MA-J001 disposition"
@@ -110,9 +109,11 @@
     "title": "Skull Island: What Happened to the Lost World?",
     "universe": "MonsterVerse",
     "duration_tier": "5+ minutes (owner-approved)",
-    "stage": "Stages 4-13 drafted; awaiting owner script+image approval and narrator pick",
+    "stage": "Stages 15-17 in progress: Batch1 plates (10) generated+QC spot-checked; narration 8/9 clips recorded (beat07a pending next-turn re-record)",
     "script_words": 963,
     "unique_images_proposed": 18,
-    "shots_proposed": 22
+    "shots_proposed": 22,
+    "batch1": "10/10 images in 08_Visual_Assets/MA-J106_SkullIsland + manifest",
+    "narration": "8/9 clips, measured 364.1s excl 07a, est total ~389s (~6:29)"
   }
 }
