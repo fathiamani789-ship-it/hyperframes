@@ -7,9 +7,14 @@
     "display_name_live": "Mythic Archives",
     "handle": "@TheRealMythicArchives",
     "banner_text": "THE MYTHIC ARCHIVES — WESTEROS · ARRAKIS · MIDDLE-EARTH",
-    "name_variants_flagged": ["THE MYTHIC ARCHIVE (master prompt)", "Atlas Understory (Followup PDF — assessed stale)"],
+    "name_variants_flagged": [
+      "THE MYTHIC ARCHIVE (master prompt)",
+      "Atlas Understory (Followup PDF — assessed stale)"
+    ],
     "subscribers_at_screenshot": 29,
-    "screenshot": "sources/channel-screenshot-2026-12-29.jpg"
+    "screenshot": "sources/channel-screenshot-2026-12-29.jpg",
+    "canonical_display_name": "Mythic Archives (owner-confirmed 2026-12-29)",
+    "name_variants_assessed": "THE MYTHIC ARCHIVE / Atlas Understory treated as historical variants"
   },
   "drive": {
     "root_id": "1zQAPPj4mr5e6kN91Tye5WsLcxYa9BA7_",
@@ -50,10 +55,21 @@
     "latest_batch": "MA-J001-BATCH-V5 (2026-12-29T10:22Z)",
     "unique_generated_assets_library": 44,
     "candidate_assets_excl_holds": 42,
-    "visual_holds": ["PLATE-020 (replacement PLATE-025 preliminary)", "PLATE-032 (replacement PLATE-035 preliminary)"],
+    "visual_holds": [
+      "PLATE-020 (replacement PLATE-025 preliminary)",
+      "PLATE-032 (replacement PLATE-035 preliminary)"
+    ],
     "drive_integrity": "24/24 files size+MD5 PASS for BATCH-V5 folder",
     "scene_pack_estimate": "14 shots, ~299.1s ESTIMATED, not measured/approved",
-    "pending": ["OCR", "rights clearance", "SQI scoring", "owner approval", "narration QC", "render QC", "assembly"],
+    "pending": [
+      "OCR",
+      "rights clearance",
+      "SQI scoring",
+      "owner approval",
+      "narration QC",
+      "render QC",
+      "assembly"
+    ],
     "assembled_or_rendered": false,
     "note": "Two folders named MA-J001_Infinity_Stones exist (08_Visual_Assets root 1qIMMFNGMTJG0PcfnNiHq3x97REATo1KE; another under 09_Audio_Assets 1F-94klx5Xei8OVcOqyqK8Tx71W9RR6IS) — reconcile before further batches."
   },
@@ -69,15 +85,34 @@
     "audition_performed": false,
     "method": "platform two-candidate audition (add_voice) then generate_speech with chosen voice_id",
     "narration_language_confirmed": false,
-    "next_step": "Run audition immediately after first topic+duration approval, before Stage 17"
+    "next_step": "Run audition immediately after first topic+duration approval, before Stage 17",
+    "audition_status": "RUNNING this turn (masculine narration EN)"
   },
   "pending_owner_decisions": [
-    "First documentary topic + duration (approval gate)",
-    "Dune/Arrakis scope: banner promises it; not in the four primary pillars",
-    "Canonical display name (Mythic Archives vs THE MYTHIC ARCHIVE)",
-    "Duration '+' semantics (minimum vs target) — never pad",
-    "Narrator selection via audition; narration language confirmation",
-    "Whether to finish MA-J001 first or start a new topic",
-    "Supabase usage go-ahead (research DB migration vs stay SQLite-on-Drive)"
-  ]
+    "Approve MA-J106 script v1 (or edits)",
+    "Approve image quantity: 18 unique (batches 10+8), 22 shots — or reduced 12-image variant",
+    "Pick narrator voice (audition running)",
+    "Duration + semantics (min vs target) — working assumption: minimum tier",
+    "Supabase go-ahead (research DB migration vs stay SQLite-on-Drive)",
+    "MA-J001 disposition: finish later / park / fold assets into library"
+  ],
+  "dune_scope": "TIER 1 PRIMARY PILLAR (owner-confirmed 2026-12-29) — banner promise honored",
+  "primary_pillars": [
+    "ASOIAF",
+    "TOLKIEN",
+    "MCU",
+    "MONSTERVERSE",
+    "DUNE"
+  ],
+  "current_job": {
+    "id": "MA-J106",
+    "topic_id": "MA-106",
+    "title": "Skull Island: What Happened to the Lost World?",
+    "universe": "MonsterVerse",
+    "duration_tier": "5+ minutes (owner-approved)",
+    "stage": "Stages 4-13 drafted (research/script/storyboard v1); awaiting owner script+image-quantity approval and narrator audition",
+    "script_words_estimate": 880,
+    "unique_images_proposed": 18,
+    "shots_proposed": 22
+  }
 }
