@@ -1,0 +1,83 @@
+{
+  "system": "mythic-archives-independent-production",
+  "updated": "2026-12-29",
+  "session_branch": "arena/d5a37b80-hyperframes",
+  "prior_session_branch_local_only": "arena/22d408ce-hyperframes (not present on origin remote; its Drive artifacts are adopted as prior verified work)",
+  "channel": {
+    "display_name_live": "Mythic Archives",
+    "handle": "@TheRealMythicArchives",
+    "banner_text": "THE MYTHIC ARCHIVES — WESTEROS · ARRAKIS · MIDDLE-EARTH",
+    "name_variants_flagged": ["THE MYTHIC ARCHIVE (master prompt)", "Atlas Understory (Followup PDF — assessed stale)"],
+    "subscribers_at_screenshot": 29,
+    "screenshot": "sources/channel-screenshot-2026-12-29.jpg"
+  },
+  "drive": {
+    "root_id": "1zQAPPj4mr5e6kN91Tye5WsLcxYa9BA7_",
+    "root_link": "https://drive.google.com/drive/folders/1zQAPPj4mr5e6kN91Tye5WsLcxYa9BA7_",
+    "folders": {
+      "01_System_Architecture": "1EwjLqaQE3IC0IJIdvriD7kCdaNmH7Tnu",
+      "02_Reference_Research": "1VYDMgWVBVbj_d6FT4eNOL99Ii00Ellvt",
+      "03_Agent_Instructions": "1fctovInsadB53hWskfpylUAcrAMdQBbp",
+      "04_Channel_Configuration": "1ax55_-x6e7K_PeS5K7_kiJtzPYuHRBOR",
+      "05_Content_Research": "1O378Sc34Q7FR87azSQPJWhqEAasvoA40",
+      "06_Scripts": "11JWaQAuZoPFcufEZQgRu1j0IEZ_2UoxK",
+      "07_Storyboards": "1cR57Wl37P_7WYF6_2NH6vKr_4KFkyclc",
+      "08_Visual_Assets": "1iOVcvJV_hwaKL5Pone6J9eXgUspj0U5M",
+      "09_Audio_Assets": "1WnDkifQLZ04sobWCzw9ANHyovCKJEegG",
+      "10_Animation_Projects": "1jqYCZ2fPxI1TUkyJQuGQHLMFk4jXPQYH",
+      "11_Rendered_Videos": "1b7XsmwEHb-tFIv9bOJ8ZF7QlIF4mAy81",
+      "12_Quality_Control": "1c8S1yjDceZAM4cTdgrQOyw_JmzqQ0WiZ",
+      "13_Final_Exports": "16wgOYTh9rkg68UTlSGreuEpkuk-HP_QL",
+      "14_Google_Drive_Uploads": "1SrHs_cIsC6gkoHe9WfVqSgN8DfedX3_i",
+      "15_Production_Logs": "1ZKd2N3r9xL87nZtvVQGe6JgnLg0cdHer",
+      "16_Backups": "1GUglMy0pOcIkHwj1naEyAgSvfwkCigor"
+    },
+    "prior_first_report_file_id": "1xs423-a4M74rUwjfEm45T6bbei543VGT",
+    "profile_json_file_id": "1mCfOEidVDmdD0BuWC1ihBPPyZEAQPvK2",
+    "research_db_file_id": "18re5W3XaTw2yum2WfXgHrQCTzhAUfEr2",
+    "large_upload_over_2gb_tested": false
+  },
+  "supabase": {
+    "project_name": "drive-upload-relay",
+    "project_ref": "xdnynvnxgzyacakkhuew",
+    "region": "us-east-1",
+    "status": "ACTIVE_HEALTHY",
+    "public_schema_tables_verified_2026-12-29": 0,
+    "mutations_performed": "none"
+  },
+  "ma_j001": {
+    "subject": "MCU — Infinity Stones (unresolved questions)",
+    "latest_batch": "MA-J001-BATCH-V5 (2026-12-29T10:22Z)",
+    "unique_generated_assets_library": 44,
+    "candidate_assets_excl_holds": 42,
+    "visual_holds": ["PLATE-020 (replacement PLATE-025 preliminary)", "PLATE-032 (replacement PLATE-035 preliminary)"],
+    "drive_integrity": "24/24 files size+MD5 PASS for BATCH-V5 folder",
+    "scene_pack_estimate": "14 shots, ~299.1s ESTIMATED, not measured/approved",
+    "pending": ["OCR", "rights clearance", "SQI scoring", "owner approval", "narration QC", "render QC", "assembly"],
+    "assembled_or_rendered": false,
+    "note": "Two folders named MA-J001_Infinity_Stones exist (08_Visual_Assets root 1qIMMFNGMTJG0PcfnNiHq3x97REATo1KE; another under 09_Audio_Assets 1F-94klx5Xei8OVcOqyqK8Tx71W9RR6IS) — reconcile before further batches."
+  },
+  "render_capability_this_sandbox": {
+    "hyperframes_cli": "0.10.81 via npx (npm registry)",
+    "ffmpeg_ffprobe": "PASS via npm static builds on PATH",
+    "chrome_headless_shell_download": "BLOCKED (egress); workaround: @sparticuz/chromium + extracted libs + HYPERFRAMES_BROWSER_PATH — VERIFIED WORKING",
+    "proof_render": "10_Animation_Projects/proof-title -> 12_Quality_Control/proof-title.mp4 (1920x1080, 30fps, h264, 4.0s, check 0 errors/0 warnings)",
+    "capture_path": "screenshot capture (software GL); BeginFrame path needs chrome-headless-shell",
+    "resources": "2 cores, 3.8 GB RAM, 17.7 GB disk — segment long renders per scene and concatenate"
+  },
+  "voice": {
+    "audition_performed": false,
+    "method": "platform two-candidate audition (add_voice) then generate_speech with chosen voice_id",
+    "narration_language_confirmed": false,
+    "next_step": "Run audition immediately after first topic+duration approval, before Stage 17"
+  },
+  "pending_owner_decisions": [
+    "First documentary topic + duration (approval gate)",
+    "Dune/Arrakis scope: banner promises it; not in the four primary pillars",
+    "Canonical display name (Mythic Archives vs THE MYTHIC ARCHIVE)",
+    "Duration '+' semantics (minimum vs target) — never pad",
+    "Narrator selection via audition; narration language confirmation",
+    "Whether to finish MA-J001 first or start a new topic",
+    "Supabase usage go-ahead (research DB migration vs stay SQLite-on-Drive)"
+  ]
+}
