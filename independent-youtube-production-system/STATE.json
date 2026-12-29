@@ -89,14 +89,14 @@
     "audition_status": "RUNNING this turn (masculine narration EN)"
   },
   "pending_owner_decisions": [
-    "Approve MA-J106 script v1 (or edits)",
-    "Approve image quantity: 18 unique (batches 10+8), 22 shots — or reduced 12-image variant",
-    "Pick narrator voice (audition running)",
-    "Duration + semantics (min vs target) — working assumption: minimum tier",
-    "Supabase go-ahead (research DB migration vs stay SQLite-on-Drive)",
-    "MA-J001 disposition: finish later / park / fold assets into library"
+    "Approve MA-J106 script v1",
+    "Approve image quantity 18 plates / 22 shots (or 12-image variant)",
+    "Pick narrator voice (audition)",
+    "Duration + semantics confirmation",
+    "Supabase go-ahead",
+    "MA-J001 disposition"
   ],
-  "dune_scope": "TIER 1 PRIMARY PILLAR (owner-confirmed 2026-12-29) — banner promise honored",
+  "dune_scope": "TIER 1 PRIMARY PILLAR (owner-confirmed 2026-12-29)",
   "primary_pillars": [
     "ASOIAF",
     "TOLKIEN",
@@ -110,8 +110,8 @@
     "title": "Skull Island: What Happened to the Lost World?",
     "universe": "MonsterVerse",
     "duration_tier": "5+ minutes (owner-approved)",
-    "stage": "Stages 4-13 drafted (research/script/storyboard v1); awaiting owner script+image-quantity approval and narrator audition",
-    "script_words_estimate": 880,
+    "stage": "Stages 4-13 drafted; awaiting owner script+image approval and narrator pick",
+    "script_words": 963,
     "unique_images_proposed": 18,
     "shots_proposed": 22
   }
