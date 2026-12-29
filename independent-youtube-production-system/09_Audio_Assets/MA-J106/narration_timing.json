@@ -3,46 +3,51 @@
   "voice_id": "voice-00 (owner-selected)",
   "clips": [
     {
-      "beat": "01",
-      "seconds": 35.24
+      "beat": "beat01",
+      "seconds": 35.24,
+      "start": 0
     },
     {
-      "beat": "02",
-      "seconds": 28.92
+      "beat": "beat02",
+      "seconds": 28.92,
+      "start": 35.24
     },
     {
-      "beat": "03",
-      "seconds": 46.39
+      "beat": "beat03",
+      "seconds": 46.39,
+      "start": 64.16
     },
     {
-      "beat": "04",
-      "seconds": 28.71
+      "beat": "beat04",
+      "seconds": 28.71,
+      "start": 110.55
     },
     {
-      "beat": "05",
-      "seconds": 50.83
+      "beat": "beat05",
+      "seconds": 50.83,
+      "start": 139.26
     },
     {
-      "beat": "06",
-      "seconds": 59.14
+      "beat": "beat06",
+      "seconds": 59.14,
+      "start": 190.09
     },
     {
-      "beat": "07a",
-      "seconds": null,
-      "status": "PENDING re-record (turn cap 10 reached; moderation-safe wording ready)"
+      "beat": "beat07a",
+      "seconds": 26.57,
+      "start": 249.23
     },
     {
-      "beat": "07b",
-      "seconds": 39.71
+      "beat": "beat07b",
+      "seconds": 39.71,
+      "start": 275.8
     },
     {
-      "beat": "08",
-      "seconds": 75.34
+      "beat": "beat08",
+      "seconds": 75.34,
+      "start": 315.51
     }
   ],
-  "measured_total_without_07a_s": 364.1,
-  "estimated_total_with_07a_s": 389,
-  "estimated_runtime": "~6:29",
-  "words": 963,
-  "pace_wpm": 148
+  "measured_total_s": 390.84,
+  "words": 963
 }

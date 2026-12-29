@@ -1,0 +1,55 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,'Times New Roman',serif;}
+.imgwrap{position:absolute;inset:0;overflow:hidden;}
+.imgwrap img{position:absolute;left:50%;top:50%;width:118%;height:118%;object-fit:cover;}
+.grade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,8,.18) 0%,rgba(5,6,8,0) 35%,rgba(5,6,8,.52) 100%);}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 52%,rgba(3,4,6,.55) 100%);}
+.sweep{position:absolute;top:-25%;bottom:-25%;left:-30%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,238,200,.07),transparent);}
+.rain{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background:repeating-linear-gradient(103deg,transparent 0 44px,rgba(220,230,240,.05) 44px 46px);}
+.dust{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background-image:radial-gradient(rgba(255,230,180,.16) 1.6px,transparent 2.4px);background-size:90px 90px;}
+.cap{position:absolute;left:50%;bottom:48px;width:1240px;margin-left:-620px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:33px;line-height:1.32;color:#F5F1E8;background:rgba(4,5,8,.62);border-radius:8px;padding:12px 22px;}
+.label{position:absolute;font-family:Arial,Helvetica,sans-serif;color:#F2D28A;letter-spacing:.24em;}
+.title{position:absolute;left:0;right:0;text-align:center;color:#F2D28A;}
+</style>
+<div id="root" data-composition-id="S10" data-width="1920" data-height="1080">
+  <div class="imgwrap clip" data-start="0" data-duration="19.32"><img id="S10-img" src="assets/img/IMG-H_underground.jpg" style="margin-left:-59%;margin-top:-33%;"></div>
+  <div id="S10-atmo" class="dust" clip data-start="0" data-duration="19.32"></div>
+  <div class="grade clip" data-start="0" data-duration="19.32"></div>
+  <div id="S10-sweep" class="sweep clip" data-start="0" data-duration="19.32"></div>
+  <div class="vig clip" data-start="0" data-duration="19.32"></div>
+  
+  <div id="S10-cap1" class="cap clip" data-start="0.00" data-duration="3.50">Kong was never the worst thing on Skull Island.</div>
+<div id="S10-cap2" class="cap clip" data-start="3.50" data-duration="1.34">He was the jailer.</div>
+<div id="S10-cap3" class="cap clip" data-start="4.84" data-duration="2.60">Deep below lived the Skullcrawlers.</div>
+<div id="S10-cap4" class="cap clip" data-start="7.44" data-duration="4.47">Reptilian predators nesting in tunnels under volcanic earth.</div>
+<div id="S10-cap5" class="cap clip" data-start="11.91" data-duration="4.24">For ages beyond human memory, Kong's species fought them.</div>
+<div id="S10-cap6" class="cap clip" data-start="16.15" data-duration="1.34">Not for territory.</div>
+<div id="S10-cap7" class="cap clip" data-start="17.49" data-duration="1.19">For containment.</div>
+<div id="S10-cap8" class="cap clip" data-start="18.68" data-duration="0.64">Keep them underground, or everything above dies.</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#S10-img",{scale:1.0},{scale:1.14,xPercent:-2,duration:19.32,ease:"none"},0);
+tl.fromTo("#S10-atmo",{opacity:0.0},{opacity:1,duration:0.8,ease:"power1.out"},0);
+tl.fromTo("#S10-atmo",{x:-60,y:-30},{x:60,y:30,duration:19.32,ease:"none"},0);
+tl.fromTo("#S10-sweep",{x:-500},{x:1900,duration:16.42,ease:"power1.inOut"},1.55);
+tl.fromTo("#S10-cap1",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},0.00);
+tl.to("#S10-cap1",{opacity:0,duration:0.2,ease:"power2.in"},3.25);
+tl.fromTo("#S10-cap2",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},3.50);
+tl.to("#S10-cap2",{opacity:0,duration:0.2,ease:"power2.in"},4.59);
+tl.fromTo("#S10-cap3",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},4.84);
+tl.to("#S10-cap3",{opacity:0,duration:0.2,ease:"power2.in"},7.19);
+tl.fromTo("#S10-cap4",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},7.44);
+tl.to("#S10-cap4",{opacity:0,duration:0.2,ease:"power2.in"},11.66);
+tl.fromTo("#S10-cap5",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},11.91);
+tl.to("#S10-cap5",{opacity:0,duration:0.2,ease:"power2.in"},15.90);
+tl.fromTo("#S10-cap6",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},16.15);
+tl.to("#S10-cap6",{opacity:0,duration:0.2,ease:"power2.in"},17.24);
+tl.fromTo("#S10-cap7",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},17.49);
+tl.to("#S10-cap7",{opacity:0,duration:0.2,ease:"power2.in"},18.43);
+tl.fromTo("#S10-cap8",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},18.68);
+tl.to("#S10-cap8",{opacity:0,duration:0.2,ease:"power2.in"},19.07);
+window.__timelines["S10"] = tl;
+</script>
+</template>

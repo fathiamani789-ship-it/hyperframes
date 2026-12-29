@@ -13,7 +13,7 @@
     ],
     "subscribers_at_screenshot": 29,
     "screenshot": "sources/channel-screenshot-2026-12-29.jpg",
-    "canonical_display_name": "Mythic Archives (owner-confirmed 2026-12-29)",
+    "canonical_display_name": "Mythic Archives (owner-confirmed)",
     "name_variants_assessed": "THE MYTHIC ARCHIVE / Atlas Understory treated as historical variants"
   },
   "drive": {
@@ -84,18 +84,15 @@
   "voice": {
     "audition_performed": true,
     "voice_id": "voice-00",
-    "selected_by": "owner (audition battle 00)",
-    "usage": "masculine narration EN"
+    "selected_by": "owner (audition battle 00)"
   },
   "pending_owner_decisions": [
-    "Approve MA-J106 script v1 (beat7 neutral wording)",
-    "Approve Batch 2: 8 plates (IMG-K..R) to complete 18",
-    "Then: assembly + segmented render (Stage 19-24)",
-    "Duration + semantics confirmation",
+    "MA-J106 thumbnail final pick + upload approval",
+    "MA-J001 disposition (finish/park)",
     "Supabase go-ahead",
-    "MA-J001 disposition"
+    "Duration + semantics confirmation"
   ],
-  "dune_scope": "TIER 1 PRIMARY PILLAR (owner-confirmed 2026-12-29)",
+  "dune_scope": "TIER 1 PRIMARY PILLAR (owner-confirmed)",
   "primary_pillars": [
     "ASOIAF",
     "TOLKIEN",
@@ -109,11 +106,19 @@
     "title": "Skull Island: What Happened to the Lost World?",
     "universe": "MonsterVerse",
     "duration_tier": "5+ minutes (owner-approved)",
-    "stage": "Stages 15-17 in progress: Batch1 plates (10) generated+QC spot-checked; narration 8/9 clips recorded (beat07a pending next-turn re-record)",
+    "stage": "RENDERED + QC + PACKAGE COMPLETE (2026-12-29). Final film 393.98s in Drive 13_Final_Exports (MA-J106_SkullIsland.mp4, 71.4MB) + local CRF19 master parts. Freeze QC: 1 disclosed window (S01/S02 transition).",
     "script_words": 963,
     "unique_images_proposed": 18,
     "shots_proposed": 22,
     "batch1": "10/10 images in 08_Visual_Assets/MA-J106_SkullIsland + manifest",
-    "narration": "8/9 clips, measured 364.1s excl 07a, est total ~389s (~6:29)"
+    "narration": "8/9 clips, measured 364.1s excl 07a, est total ~389s (~6:29)",
+    "final": "393.98s, 1920x1080 30fps, burned captions + captions.srt",
+    "pending_owner": [
+      "pick final thumbnail (A rendered; B/C concepts in PACKAGE.md)",
+      "confirm upload + AI-altered-content disclosure",
+      "S01 drift polish (v2 optional)",
+      "MA-J001 disposition",
+      "Supabase go-ahead"
+    ]
   }
 }

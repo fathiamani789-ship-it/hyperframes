@@ -1,0 +1,73 @@
+{
+  "job_id": "MA-J106",
+  "batch": "MA-J106-BATCH-2",
+  "generated": "2026-12-29",
+  "count": 8,
+  "assets": [
+    {
+      "asset_id": "IMG-K",
+      "file": "IMG-K_skull_devil_lake.jpg",
+      "bytes": 868142,
+      "md5": "483e4c7d50ebd0768c292379b5dc6edf",
+      "type": "generated plate (original, no likeness, no text)",
+      "batch": "MA-J106-BATCH-2"
+    },
+    {
+      "asset_id": "IMG-L",
+      "file": "IMG-L_kong_vs_devil.jpg",
+      "bytes": 965122,
+      "md5": "00a7853e6326f9177a804c2a1dfcfe71",
+      "type": "generated plate (original, no likeness, no text)",
+      "batch": "MA-J106-BATCH-2"
+    },
+    {
+      "asset_id": "IMG-M",
+      "file": "IMG-M_cave_paintings.jpg",
+      "bytes": 881632,
+      "md5": "ed9fb511aa95815b91780363b6c6dc03",
+      "type": "generated plate (original, no likeness, no text)",
+      "batch": "MA-J106-BATCH-2"
+    },
+    {
+      "asset_id": "IMG-N",
+      "file": "IMG-N_outpost.jpg",
+      "bytes": 774786,
+      "md5": "a4dd9c205c6ff9ab7f1074445cebdcb8",
+      "type": "generated plate (original, no likeness, no text)",
+      "batch": "MA-J106-BATCH-2"
+    },
+    {
+      "asset_id": "IMG-O",
+      "file": "IMG-O_drowned_island.jpg",
+      "bytes": 913039,
+      "md5": "33cfc1ee1b2174c530297ed1c33f4209",
+      "type": "generated plate (original, no likeness, no text)",
+      "batch": "MA-J106-BATCH-2"
+    },
+    {
+      "asset_id": "IMG-P",
+      "file": "IMG-P_biodome.jpg",
+      "bytes": 824568,
+      "md5": "ec85f174cf8a99e31dce7b56b254877b",
+      "type": "generated plate (original, no likeness, no text)",
+      "batch": "MA-J106-BATCH-2"
+    },
+    {
+      "asset_id": "IMG-Q",
+      "file": "IMG-Q_hollow_earth.jpg",
+      "bytes": 754791,
+      "md5": "9f53f2d13af67889097cc23e4d269d9c",
+      "type": "generated plate (original, no likeness, no text)",
+      "batch": "MA-J106-BATCH-2"
+    },
+    {
+      "asset_id": "IMG-R",
+      "file": "IMG-R_closing_portrait.jpg",
+      "bytes": 904656,
+      "md5": "e2f7ab17fcdb847d3bf358a49f9d73a2",
+      "type": "generated plate (original, no likeness, no text)",
+      "batch": "MA-J106-BATCH-2"
+    }
+  ],
+  "note": "Batch 2 regenerated after snapshot loss; plates K-R used in final film scenes S15-S23."
+}

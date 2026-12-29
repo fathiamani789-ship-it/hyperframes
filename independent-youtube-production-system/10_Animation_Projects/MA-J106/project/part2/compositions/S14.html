@@ -1,0 +1,73 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,'Times New Roman',serif;}
+.imgwrap{position:absolute;inset:0;overflow:hidden;}
+.imgwrap img{position:absolute;left:50%;top:50%;width:118%;height:118%;object-fit:cover;}
+.grade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,8,.18) 0%,rgba(5,6,8,0) 35%,rgba(5,6,8,.52) 100%);}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 52%,rgba(3,4,6,.55) 100%);}
+.sweep{position:absolute;top:-25%;bottom:-25%;left:-30%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,238,200,.07),transparent);}
+.rain{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background:repeating-linear-gradient(103deg,transparent 0 44px,rgba(220,230,240,.05) 44px 46px);}
+.dust{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background-image:radial-gradient(rgba(255,230,180,.16) 1.6px,transparent 2.4px);background-size:90px 90px;}
+.cap{position:absolute;left:50%;bottom:48px;width:1240px;margin-left:-620px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:33px;line-height:1.32;color:#F5F1E8;background:rgba(4,5,8,.62);border-radius:8px;padding:12px 22px;}
+.label{position:absolute;font-family:Arial,Helvetica,sans-serif;color:#F2D28A;letter-spacing:.24em;}
+.title{position:absolute;left:0;right:0;text-align:center;color:#F2D28A;}
+</style>
+<div id="root" data-composition-id="S14" data-width="1920" data-height="1080">
+  <div class="imgwrap clip" data-start="0" data-duration="34.30"><img id="S14-img" src="assets/img/IMG-J_helicopters.jpg" style="margin-left:-59%;margin-top:-33%;"></div>
+  <div id="S14-atmo" class="rain" clip data-start="0" data-duration="34.30"></div>
+  <div class="grade clip" data-start="0" data-duration="34.30"></div>
+  <div id="S14-sweep" class="sweep clip" data-start="0" data-duration="34.30"></div>
+  <div class="vig clip" data-start="0" data-duration="34.30"></div>
+  
+  <div id="S14-cap1" class="cap clip" data-start="0.00" data-duration="2.11">Randa believed Skull Island was that proof, alive and intact.</div>
+<div id="S14-cap2" class="cap clip" data-start="2.11" data-duration="3.21">So the expedition went in under a cover story.</div>
+<div id="S14-cap3" class="cap clip" data-start="5.32" data-duration="0.77">Scientists.</div>
+<div id="S14-cap4" class="cap clip" data-start="6.09" data-duration="0.63">Soldiers.</div>
+<div id="S14-cap5" class="cap clip" data-start="6.72" data-duration="0.84">Helicopters.</div>
+<div id="S14-cap6" class="cap clip" data-start="7.56" data-duration="4.26">Seismologist Houston Brooks carried explosive charges to map </div>
+<div id="S14-cap7" class="cap clip" data-start="11.82" data-duration="4.19">the island's buried bones and prove his Hollow Earth theory.</div>
+<div id="S14-cap8" class="cap clip" data-start="16.01" data-duration="1.47">That was the mistake.</div>
+<div id="S14-cap9" class="cap clip" data-start="17.47" data-duration="2.79">The charges did not just map the island.</div>
+<div id="S14-cap10" class="cap clip" data-start="20.27" data-duration="1.75">They rang it like a bell.</div>
+<div id="S14-cap11" class="cap clip" data-start="22.01" data-duration="1.61">Kong heard an invasion.</div>
+<div id="S14-cap12" class="cap clip" data-start="23.62" data-duration="2.16">The Skullcrawlers heard dinner.</div>
+<div id="S14-cap13" class="cap clip" data-start="25.78" data-duration="4.26">In one afternoon, the guardian brought down every helicopter.</div>
+<div id="S14-cap14" class="cap clip" data-start="30.04" data-duration="4.26">And the bombs woke what he had spent his life keeping buried.</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#S14-img",{scale:1.12,xPercent:-3.5},{scale:1.12,xPercent:3.5,duration:34.30,ease:"none"},0);
+tl.fromTo("#S14-atmo",{opacity:0.0},{opacity:1,duration:0.8,ease:"power1.out"},0);
+tl.fromTo("#S14-atmo",{y:-70},{y:70,duration:34.30,ease:"none"},0);
+tl.fromTo("#S14-sweep",{x:-500},{x:1900,duration:29.16,ease:"power1.inOut"},2.74);
+tl.fromTo("#S14-cap1",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},0.00);
+tl.to("#S14-cap1",{opacity:0,duration:0.2,ease:"power2.in"},1.86);
+tl.fromTo("#S14-cap2",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},2.11);
+tl.to("#S14-cap2",{opacity:0,duration:0.2,ease:"power2.in"},5.07);
+tl.fromTo("#S14-cap3",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},5.32);
+tl.to("#S14-cap3",{opacity:0,duration:0.2,ease:"power2.in"},5.84);
+tl.fromTo("#S14-cap4",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},6.09);
+tl.to("#S14-cap4",{opacity:0,duration:0.2,ease:"power2.in"},6.47);
+tl.fromTo("#S14-cap5",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},6.72);
+tl.to("#S14-cap5",{opacity:0,duration:0.2,ease:"power2.in"},7.31);
+tl.fromTo("#S14-cap6",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},7.56);
+tl.to("#S14-cap6",{opacity:0,duration:0.2,ease:"power2.in"},11.57);
+tl.fromTo("#S14-cap7",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},11.82);
+tl.to("#S14-cap7",{opacity:0,duration:0.2,ease:"power2.in"},15.76);
+tl.fromTo("#S14-cap8",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},16.01);
+tl.to("#S14-cap8",{opacity:0,duration:0.2,ease:"power2.in"},17.22);
+tl.fromTo("#S14-cap9",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},17.47);
+tl.to("#S14-cap9",{opacity:0,duration:0.2,ease:"power2.in"},20.02);
+tl.fromTo("#S14-cap10",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},20.27);
+tl.to("#S14-cap10",{opacity:0,duration:0.2,ease:"power2.in"},21.76);
+tl.fromTo("#S14-cap11",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},22.01);
+tl.to("#S14-cap11",{opacity:0,duration:0.2,ease:"power2.in"},23.37);
+tl.fromTo("#S14-cap12",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},23.62);
+tl.to("#S14-cap12",{opacity:0,duration:0.2,ease:"power2.in"},25.53);
+tl.fromTo("#S14-cap13",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},25.78);
+tl.to("#S14-cap13",{opacity:0,duration:0.2,ease:"power2.in"},29.79);
+tl.fromTo("#S14-cap14",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},30.04);
+tl.to("#S14-cap14",{opacity:0,duration:0.2,ease:"power2.in"},34.05);
+window.__timelines["S14"] = tl;
+</script>
+</template>

@@ -1,0 +1,62 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,'Times New Roman',serif;}
+.imgwrap{position:absolute;inset:0;overflow:hidden;}
+.imgwrap img{position:absolute;left:50%;top:50%;width:118%;height:118%;object-fit:cover;}
+.grade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,8,.18) 0%,rgba(5,6,8,0) 35%,rgba(5,6,8,.52) 100%);}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 52%,rgba(3,4,6,.55) 100%);}
+.sweep{position:absolute;top:-25%;bottom:-25%;left:-30%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,238,200,.07),transparent);}
+.rain{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background:repeating-linear-gradient(103deg,transparent 0 44px,rgba(220,230,240,.05) 44px 46px);}
+.dust{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background-image:radial-gradient(rgba(255,230,180,.16) 1.6px,transparent 2.4px);background-size:90px 90px;}
+.cap{position:absolute;left:50%;bottom:48px;width:1240px;margin-left:-620px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:33px;line-height:1.32;color:#F5F1E8;background:rgba(4,5,8,.62);border-radius:8px;padding:12px 22px;}
+.label{position:absolute;font-family:Arial,Helvetica,sans-serif;color:#F2D28A;letter-spacing:.24em;}
+.title{position:absolute;left:0;right:0;text-align:center;color:#F2D28A;}
+</style>
+<div id="root" data-composition-id="S02" data-width="1920" data-height="1080">
+<div class="clip" data-start="0" data-duration="17.62" style="position:absolute;inset:0;"><div id="S02-drift" style="position:absolute;inset:0;"><svg width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;inset:0;">
+<defs><radialGradient id="S02-sea" cx="50%" cy="46%" r="75%"><stop offset="0%" stop-color="#16303c"/><stop offset="55%" stop-color="#0d1c26"/><stop offset="100%" stop-color="#070d12"/></radialGradient></defs>
+<rect width="1920" height="1080" fill="url(#S02-sea)"/>
+<circle id="S02-ring" cx="960" cy="500" r="330" fill="none" stroke="#9fd4e8" stroke-width="5" pathLength="100" style="stroke-dasharray:100 120;stroke-dashoffset:110;opacity:.9"/>
+<circle id="S02-ring2" cx="960" cy="500" r="252" fill="none" stroke="#5f93a8" stroke-width="3" pathLength="100" style="stroke-dasharray:100 120;stroke-dashoffset:110;opacity:.7"/>
+<path id="S02-isl" d="M880 520 q60 -95 150 -88 q95 7 105 78 q8 58 -55 82 q-90 34 -160 6 q-55 -22 -40 -78z" fill="#2e4634" stroke="#C59A45" stroke-width="3"/>
+</svg>
+<div id="S02-l1" class="label clip" data-start="6.17" data-duration="10.57" style="left:0;right:0;top:150px;text-align:center;font-size:34px;">SKULL ISLAND — SOUTH PACIFIC</div>
+<div id="S02-l2" class="label clip" data-start="9.69" data-duration="7.40" style="left:790px;top:660px;font-size:24px;color:#F5F1E8;">PERPETUAL STORM</div>
+<div id="S02-l3" class="label clip" data-start="12.33" data-duration="4.76" style="left:0;right:0;bottom:150px;text-align:center;font-size:26px;color:#9fd4e8;">THE STORM IS THE LOCK</div></div></div>
+<div id="S02-cap1" class="cap clip" data-start="0.00" data-duration="0.42">Underneath, a lost world kept living.</div>
+<div id="S02-cap2" class="cap clip" data-start="0.42" data-duration="0.76">Evolution.</div>
+<div id="S02-cap3" class="cap clip" data-start="1.17" data-duration="0.53">Giants.</div>
+<div id="S02-cap4" class="cap clip" data-start="1.71" data-duration="2.88">And one guardian, holding a door shut.</div>
+<div id="S02-cap5" class="cap clip" data-start="4.58" data-duration="2.88">In 1973, humans forced that door open.</div>
+<div id="S02-cap6" class="cap clip" data-start="7.46" data-duration="3.18">It broke the island in a single afternoon.</div>
+<div id="S02-cap7" class="cap clip" data-start="10.65" data-duration="4.09">And within fifty years, the place itself was drowning.</div>
+<div id="S02-cap8" class="cap clip" data-start="14.74" data-duration="2.88">This is what happened to Skull Island.</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#S02-drift",{scale:1.0},{scale:1.05,xPercent:-0.8,duration:17.62,ease:"none"},0);
+tl.to("#S02-ring",{strokeDashoffset:0,duration:8.81,ease:"power2.inOut"},0.2);
+tl.to("#S02-ring2",{strokeDashoffset:0,duration:8.81,ease:"power2.inOut"},5.29);
+tl.fromTo("#S02-isl",{opacity:0,scale:0.7,svgOrigin:"960 500"},{opacity:1,scale:1,duration:1.2,ease:"power2.out"},7.93);
+tl.fromTo("#S02-l1",{opacity:0,y:-18},{opacity:1,y:0,duration:0.7,ease:"power2.out"},6.17);
+tl.fromTo("#S02-l2",{opacity:0},{opacity:1,duration:0.7,ease:"power2.out"},9.69);
+tl.fromTo("#S02-l3",{opacity:0,y:14},{opacity:1,y:0,duration:0.7,ease:"power2.out"},12.33);
+tl.fromTo("#S02-cap1",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},0.00);
+tl.to("#S02-cap1",{opacity:0,duration:0.2,ease:"power2.in"},0.30);
+tl.fromTo("#S02-cap2",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},0.42);
+tl.to("#S02-cap2",{opacity:0,duration:0.2,ease:"power2.in"},0.92);
+tl.fromTo("#S02-cap3",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},1.17);
+tl.to("#S02-cap3",{opacity:0,duration:0.2,ease:"power2.in"},1.47);
+tl.fromTo("#S02-cap4",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},1.71);
+tl.to("#S02-cap4",{opacity:0,duration:0.2,ease:"power2.in"},4.33);
+tl.fromTo("#S02-cap5",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},4.58);
+tl.to("#S02-cap5",{opacity:0,duration:0.2,ease:"power2.in"},7.21);
+tl.fromTo("#S02-cap6",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},7.46);
+tl.to("#S02-cap6",{opacity:0,duration:0.2,ease:"power2.in"},10.40);
+tl.fromTo("#S02-cap7",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},10.65);
+tl.to("#S02-cap7",{opacity:0,duration:0.2,ease:"power2.in"},14.49);
+tl.fromTo("#S02-cap8",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},14.74);
+tl.to("#S02-cap8",{opacity:0,duration:0.2,ease:"power2.in"},17.37);
+window.__timelines["S02"] = tl;
+</script>
+</template>

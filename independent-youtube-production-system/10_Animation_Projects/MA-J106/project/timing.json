@@ -1,0 +1,181 @@
+{
+  "total_seconds": 390.84,
+  "beats": {
+    "beat01": {
+      "start": 0.0,
+      "duration": 35.24
+    },
+    "beat02": {
+      "start": 35.24,
+      "duration": 28.92
+    },
+    "beat03": {
+      "start": 64.16,
+      "duration": 46.39
+    },
+    "beat04": {
+      "start": 110.55,
+      "duration": 28.71
+    },
+    "beat05": {
+      "start": 139.26,
+      "duration": 50.83
+    },
+    "beat06": {
+      "start": 190.09,
+      "duration": 59.14
+    },
+    "beat07a": {
+      "start": 249.23,
+      "duration": 26.57
+    },
+    "beat07b": {
+      "start": 275.8,
+      "duration": 39.71
+    },
+    "beat08": {
+      "start": 315.51,
+      "duration": 75.34
+    }
+  },
+  "scenes": {
+    "S01": {
+      "start": 0.0,
+      "end": 17.62,
+      "kind": "plate",
+      "asset": "IMG-A_storm_wall.jpg"
+    },
+    "S02": {
+      "start": 17.62,
+      "end": 35.24,
+      "kind": "map_ring",
+      "asset": null
+    },
+    "S03": {
+      "start": 35.24,
+      "end": 49.7,
+      "kind": "plate",
+      "asset": "IMG-B_island_reveal.jpg"
+    },
+    "S04": {
+      "start": 49.7,
+      "end": 64.16,
+      "kind": "doc_emergence",
+      "asset": "IMG-C_dossier_plate.jpg"
+    },
+    "S05": {
+      "start": 64.16,
+      "end": 81.79,
+      "kind": "plate",
+      "asset": "IMG-D_beach_1944.jpg"
+    },
+    "S06": {
+      "start": 81.79,
+      "end": 100.34,
+      "kind": "plate",
+      "asset": "IMG-E_kong_silhouette.jpg"
+    },
+    "S07": {
+      "start": 100.34,
+      "end": 110.55,
+      "kind": "plate",
+      "asset": "IMG-G_grey_fox.jpg"
+    },
+    "S08": {
+      "start": 110.55,
+      "end": 124.9,
+      "kind": "graphic_timeline",
+      "asset": null
+    },
+    "S09": {
+      "start": 124.9,
+      "end": 139.26,
+      "kind": "plate",
+      "asset": "IMG-F_iwi_village.jpg"
+    },
+    "S10": {
+      "start": 139.26,
+      "end": 158.58,
+      "kind": "plate",
+      "asset": "IMG-H_underground.jpg"
+    },
+    "S11": {
+      "start": 158.58,
+      "end": 175.86,
+      "kind": "graphic_war",
+      "asset": null
+    },
+    "S12": {
+      "start": 175.86,
+      "end": 190.09,
+      "kind": "plate",
+      "asset": "IMG-I_boneyard.jpg"
+    },
+    "S13": {
+      "start": 190.09,
+      "end": 214.93,
+      "kind": "map_charges",
+      "asset": null
+    },
+    "S14": {
+      "start": 214.93,
+      "end": 249.23,
+      "kind": "plate",
+      "asset": "IMG-J_helicopters.jpg"
+    },
+    "S15": {
+      "start": 249.23,
+      "end": 278.39,
+      "kind": "plate",
+      "asset": "IMG-K_skull_devil_lake.jpg"
+    },
+    "S16": {
+      "start": 278.39,
+      "end": 300.93,
+      "kind": "plate",
+      "asset": "IMG-L_kong_vs_devil.jpg"
+    },
+    "S17": {
+      "start": 300.93,
+      "end": 315.51,
+      "kind": "doc_titans",
+      "asset": "IMG-M_cave_paintings.jpg"
+    },
+    "S18": {
+      "start": 315.51,
+      "end": 329.07,
+      "kind": "plate",
+      "asset": "IMG-N_outpost.jpg"
+    },
+    "S19": {
+      "start": 329.07,
+      "end": 347.15,
+      "kind": "map_merge",
+      "asset": null
+    },
+    "S20": {
+      "start": 347.15,
+      "end": 362.22,
+      "kind": "plate",
+      "asset": "IMG-O_drowned_island.jpg"
+    },
+    "S21": {
+      "start": 362.22,
+      "end": 377.28,
+      "kind": "plate",
+      "asset": "IMG-P_biodome.jpg"
+    },
+    "S22": {
+      "start": 377.28,
+      "end": 385.57,
+      "kind": "plate",
+      "asset": "IMG-Q_hollow_earth.jpg"
+    },
+    "S23": {
+      "start": 385.57,
+      "end": 393.84,
+      "kind": "plate_end",
+      "asset": "IMG-R_closing_portrait.jpg"
+    }
+  }
+}

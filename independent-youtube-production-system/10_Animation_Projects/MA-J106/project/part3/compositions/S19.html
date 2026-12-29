@@ -1,0 +1,55 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,'Times New Roman',serif;}
+.imgwrap{position:absolute;inset:0;overflow:hidden;}
+.imgwrap img{position:absolute;left:50%;top:50%;width:118%;height:118%;object-fit:cover;}
+.grade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,8,.18) 0%,rgba(5,6,8,0) 35%,rgba(5,6,8,.52) 100%);}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 52%,rgba(3,4,6,.55) 100%);}
+.sweep{position:absolute;top:-25%;bottom:-25%;left:-30%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,238,200,.07),transparent);}
+.rain{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background:repeating-linear-gradient(103deg,transparent 0 44px,rgba(220,230,240,.05) 44px 46px);}
+.dust{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background-image:radial-gradient(rgba(255,230,180,.16) 1.6px,transparent 2.4px);background-size:90px 90px;}
+.cap{position:absolute;left:50%;bottom:48px;width:1240px;margin-left:-620px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:33px;line-height:1.32;color:#F5F1E8;background:rgba(4,5,8,.62);border-radius:8px;padding:12px 22px;}
+.label{position:absolute;font-family:Arial,Helvetica,sans-serif;color:#F2D28A;letter-spacing:.24em;}
+.title{position:absolute;left:0;right:0;text-align:center;color:#F2D28A;}
+</style>
+<div id="root" data-composition-id="S19" data-width="1920" data-height="1080">
+<div class="clip" data-start="0" data-duration="18.08" style="position:absolute;inset:0;"><div id="S19-drift" style="position:absolute;inset:0;"><svg width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;inset:0;">
+<rect width="1920" height="1080" fill="#0a141b"/>
+<circle id="S19-sa" cx="960" cy="500" r="300" fill="none" stroke="#9fd4e8" stroke-width="5" pathLength="100" style="stroke-dasharray:100 120;stroke-dashoffset:110"/>
+<circle id="S19-sb" cx="960" cy="500" r="190" fill="none" stroke="#e86a4a" stroke-width="4" pathLength="100" style="stroke-dasharray:100 120;stroke-dashoffset:110"/>
+<path d="M880 520 q60 -95 150 -88 q95 7 105 78 q8 58 -55 82 q-90 34 -160 6 q-55 -22 -40 -78z" fill="#2e4634" stroke="#C59A45" stroke-width="3"/>
+</svg>
+<div id="S19-l1" class="label clip" data-start="2.71" data-duration="14.46" style="left:0;right:0;top:130px;text-align:center;font-size:32px;">2019 — TWO STORMS BECOME ONE</div>
+<div id="S19-l2" class="label clip" data-start="9.94" data-duration="7.23" style="left:0;right:0;bottom:140px;text-align:center;font-size:28px;color:#e86a4a;">THE LOCK INVERTED</div></div></div>
+<div id="S19-cap1" class="cap clip" data-start="0.00" data-duration="3.06">Ghidorah's global storm merged with the island's endless storm.</div>
+<div id="S19-cap2" class="cap clip" data-start="3.06" data-duration="1.93">The lock did not just fail.</div>
+<div id="S19-cap3" class="cap clip" data-start="4.99" data-duration="0.86">It inverted.</div>
+<div id="S19-cap4" class="cap clip" data-start="5.84" data-duration="1.21">Rain without end.</div>
+<div id="S19-cap5" class="cap clip" data-start="7.06" data-duration="1.85">Earthquakes without pause.</div>
+<div id="S19-cap6" class="cap clip" data-start="8.91" data-duration="4.49">By 2024, the island was drowning under weather that never left.</div>
+<div id="S19-cap7" class="cap clip" data-start="13.41" data-duration="4.49">Most of the Iwi, its oldest human people, died in those storms.</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#S19-drift",{scale:1.0},{scale:1.05,xPercent:-0.8,duration:18.08,ease:"none"},0);
+tl.to("#S19-sa",{strokeDashoffset:0,duration:9.04,ease:"power2.inOut"},0.2);
+tl.to("#S19-sb",{strokeDashoffset:0,duration:9.04,ease:"power2.inOut"},6.33);
+tl.fromTo("#S19-l1",{opacity:0,y:-16},{opacity:1,y:0,duration:0.7,ease:"power2.out"},2.71);
+tl.fromTo("#S19-l2",{opacity:0,y:14},{opacity:1,y:0,duration:0.7,ease:"power2.out"},9.94);
+tl.fromTo("#S19-cap1",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},0.00);
+tl.to("#S19-cap1",{opacity:0,duration:0.2,ease:"power2.in"},2.81);
+tl.fromTo("#S19-cap2",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},3.06);
+tl.to("#S19-cap2",{opacity:0,duration:0.2,ease:"power2.in"},4.74);
+tl.fromTo("#S19-cap3",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},4.99);
+tl.to("#S19-cap3",{opacity:0,duration:0.2,ease:"power2.in"},5.59);
+tl.fromTo("#S19-cap4",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},5.84);
+tl.to("#S19-cap4",{opacity:0,duration:0.2,ease:"power2.in"},6.81);
+tl.fromTo("#S19-cap5",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},7.06);
+tl.to("#S19-cap5",{opacity:0,duration:0.2,ease:"power2.in"},8.66);
+tl.fromTo("#S19-cap6",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},8.91);
+tl.to("#S19-cap6",{opacity:0,duration:0.2,ease:"power2.in"},13.16);
+tl.fromTo("#S19-cap7",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},13.41);
+tl.to("#S19-cap7",{opacity:0,duration:0.2,ease:"power2.in"},17.65);
+window.__timelines["S19"] = tl;
+</script>
+</template>

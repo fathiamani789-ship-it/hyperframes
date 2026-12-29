@@ -1,0 +1,9 @@
+13_Final_Exports/*.mp4
+10_Animation_Projects/MA-J106/*.mp4
+10_Animation_Projects/MA-J106/**/*.mp4
+10_Animation_Projects/MA-J106/project/*/assets/
+10_Animation_Projects/MA-J106/review/
+10_Animation_Projects/MA-J106/project/*/.hyperframes/
+**/node_modules/
+!10_Animation_Projects/MA-J106/project/*/compositions/
+!10_Animation_Projects/MA-J106/project/*/compositions/**
