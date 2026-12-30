@@ -1,0 +1,88 @@
+{
+  "job": "MA-J201",
+  "batch": 4,
+  "version": 2,
+  "status": "COMPLETE 10/10",
+  "plates": [
+    {
+      "file": "MA-J201_IMG-031.jpg",
+      "bytes": 760175,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "3d7b7519b1fc66f39640bbf523d1b8c9"
+    },
+    {
+      "file": "MA-J201_IMG-032.jpg",
+      "bytes": 726163,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "b6cdb090fbbf03e9301c6e225f50e3e3"
+    },
+    {
+      "file": "MA-J201_IMG-033.jpg",
+      "bytes": 804642,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "afa46478b475b5422ff5d08cc975060f"
+    },
+    {
+      "file": "MA-J201_IMG-034.jpg",
+      "bytes": 699666,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "40572f3f506dd82dec179d110797b535"
+    },
+    {
+      "file": "MA-J201_IMG-035.jpg",
+      "bytes": 864269,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "e4e4dd5b9227aca3e3ead4d27d90f7f1"
+    },
+    {
+      "file": "MA-J201_IMG-036.jpg",
+      "bytes": 861284,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "8a3522442003e62d47d8b7d857f4e7c9"
+    },
+    {
+      "file": "MA-J201_IMG-037.jpg",
+      "bytes": 670791,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "0f57c9bf14654c564ecd6b84621990fe"
+    },
+    {
+      "file": "MA-J201_IMG-038.jpg",
+      "bytes": 968188,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "43bb9c03863fa3d0b360b1d2e3df0e74"
+    },
+    {
+      "file": "MA-J201_IMG-039.jpg",
+      "bytes": 686697,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "213dcc2764d6fbf412aef3b405ef2fda"
+    },
+    {
+      "file": "MA-J201_IMG-040.jpg",
+      "bytes": 561117,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "507a20e75afd6607173bfe96c8571368"
+    }
+  ]
+}

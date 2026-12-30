@@ -1,0 +1,79 @@
+{
+  "job": "MA-J201",
+  "batch": 5,
+  "status": "PARTIAL 9/10 \u2014 plate 050 pending (generation cap 10/turn incl. plate 040)",
+  "plates": [
+    {
+      "file": "MA-J201_IMG-041.jpg",
+      "bytes": 711389,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "4057d4627e49ebde4e25305c9007f599"
+    },
+    {
+      "file": "MA-J201_IMG-042.jpg",
+      "bytes": 665741,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "f4944c1edbfd58698104c435a1833c55"
+    },
+    {
+      "file": "MA-J201_IMG-043.jpg",
+      "bytes": 481854,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "d8491ae34a172b467560f74c7f283cd3"
+    },
+    {
+      "file": "MA-J201_IMG-044.jpg",
+      "bytes": 823083,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "7c6f0c54eb1ee5ac5e813573bd225ddc"
+    },
+    {
+      "file": "MA-J201_IMG-045.jpg",
+      "bytes": 712477,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "b61f0f3cff2ca81e0d503396d774a7c4"
+    },
+    {
+      "file": "MA-J201_IMG-046.jpg",
+      "bytes": 921560,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "123472dd305d71309fb0c0eab1f24e20"
+    },
+    {
+      "file": "MA-J201_IMG-047.jpg",
+      "bytes": 1021901,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "2c1b9849ea1366e7fabe5dabe91ff0c7"
+    },
+    {
+      "file": "MA-J201_IMG-048.jpg",
+      "bytes": 697724,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "85410c0fa410a7d27865514b017168e5"
+    },
+    {
+      "file": "MA-J201_IMG-049.jpg",
+      "bytes": 774635,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "a17f5f1b44a3b1f78e125fc8ab8cd6bc"
+    }
+  ]
+}
