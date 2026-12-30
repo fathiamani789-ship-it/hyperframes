@@ -1,0 +1,18 @@
+{
+  "job": "MA-J201",
+  "batch": 10,
+  "version": 2,
+  "status": "COMPLETE 10/10",
+  "plates": [
+    {"file": "MA-J201_IMG-091.jpg", "bytes": 653923, "width": 2720, "height": 1530, "format": "JPEG", "md5": "cfa241f6737204b084d22eadef6df112"},
+    {"file": "MA-J201_IMG-092.jpg", "bytes": 581367, "width": 2720, "height": 1530, "format": "JPEG", "md5": "5dbf62623247cbc82efcc60455980c22"},
+    {"file": "MA-J201_IMG-093.jpg", "bytes": 695679, "width": 2720, "height": 1530, "format": "JPEG", "md5": "6ed79d665f48c3a5d04303e43ac6e4ff"},
+    {"file": "MA-J201_IMG-094.jpg", "bytes": 369125, "width": 2720, "height": 1530, "format": "JPEG", "md5": "6c2e05d8d3626717d52a9cc801aeddc5"},
+    {"file": "MA-J201_IMG-095.jpg", "bytes": 585101, "width": 2720, "height": 1530, "format": "JPEG", "md5": "a3694c16bd1dfdf4d5a6c4f01511d5e2"},
+    {"file": "MA-J201_IMG-096.jpg", "bytes": 512746, "width": 2720, "height": 1530, "format": "JPEG", "md5": "8ffab06cc9c32b3a4b60c5f8163192f1"},
+    {"file": "MA-J201_IMG-097.jpg", "bytes": 598880, "width": 2720, "height": 1530, "format": "JPEG", "md5": "661e97a774fde31fc5319017e4206473"},
+    {"file": "MA-J201_IMG-098.jpg", "bytes": 835565, "width": 2720, "height": 1530, "format": "JPEG", "md5": "3531b93f4595e92749217f90451fc23d"},
+    {"file": "MA-J201_IMG-099.jpg", "bytes": 876178, "width": 2720, "height": 1530, "format": "JPEG", "md5": "f87813a3e51d935dc2e6df63c8d36091"},
+    {"file": "MA-J201_IMG-100.jpg", "bytes": 927092, "width": 2720, "height": 1530, "format": "JPEG", "md5": "0dde7b200b43b8fb269a257ae8018f06"}
+  ]
+}
