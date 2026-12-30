@@ -1,0 +1,68 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,'Times New Roman',serif;}
+.imgwrap{position:absolute;inset:0;overflow:hidden;}
+.imgwrap img{position:absolute;left:50%;top:50%;width:118%;height:118%;object-fit:cover;}
+.grade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,8,.18) 0%,rgba(5,6,8,0) 35%,rgba(5,6,8,.55) 100%);}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 52%,rgba(3,4,6,.55) 100%);}
+.sweep{position:absolute;top:-25%;bottom:-25%;left:-30%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,238,200,.07),transparent);}
+.rain{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background:repeating-linear-gradient(103deg,transparent 0 44px,rgba(220,230,240,.05) 44px 46px);}
+.dust{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background-image:radial-gradient(rgba(255,230,180,.16) 1.6px,transparent 2.4px);background-size:90px 90px;}
+.ember{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background-image:radial-gradient(rgba(255,160,60,.22) 1.8px,transparent 2.8px);background-size:70px 70px;}
+.cap{position:absolute;left:50%;bottom:44px;width:1280px;margin-left:-640px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:32px;line-height:1.32;color:#F5F1E8;background:rgba(4,5,8,.62);border-radius:8px;padding:12px 22px;}
+.label{position:absolute;font-family:Arial,Helvetica,sans-serif;color:#F2D28A;letter-spacing:.24em;opacity:0;}
+.title{position:absolute;left:0;right:0;text-align:center;color:#F2D28A;opacity:0;}
+.chapter{position:absolute;left:0;right:0;top:120px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:44px;letter-spacing:.30em;color:#F2D28A;opacity:0;text-shadow:0 2px 18px rgba(0,0,0,.7);}
+.tag{position:absolute;left:50%;top:170px;margin-left:-230px;width:460px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:38px;font-weight:bold;letter-spacing:.22em;color:#0B0D12;background:#C59A45;border-radius:8px;padding:16px 10px;opacity:0;}
+</style>
+<div id="root" data-composition-id="S060" data-width="1920" data-height="1080">
+  <div class="imgwrap clip" data-start="0" data-duration="19.83"><img id="S060-img" src="assets/img/MA-J201_IMG-060.jpg" style="margin-left:-59%;margin-top:-33%;"></div>
+  <div id="S060-atmo" class="dust" clip data-start="0" data-duration="19.83"></div>
+  <div class="grade clip" data-start="0" data-duration="19.83"></div>
+  <div id="S060-sweep" class="sweep clip" data-start="0" data-duration="19.83"></div>
+  <div class="vig clip" data-start="0" data-duration="19.83"></div>
+  
+  
+  <div id="S060-cap1" class="cap clip" data-start="0.21" data-duration="1.52">No breeding future.</div>
+<div id="S060-cap2" class="cap clip" data-start="1.73" data-duration="1.68">One feral with grief.</div>
+<div id="S060-cap3" class="cap clip" data-start="3.41" data-duration="2.00">One wild and never tamed.</div>
+<div id="S060-cap4" class="cap clip" data-start="5.41" data-duration="1.28">One hidden away.</div>
+<div id="S060-cap5" class="cap clip" data-start="6.70" data-duration="0.80">One child.</div>
+<div id="S060-cap6" class="cap clip" data-start="7.50" data-duration="1.36">And then silence.</div>
+<div id="S060-cap7" class="cap clip" data-start="8.86" data-duration="1.20">They flew away.</div>
+<div id="S060-cap8" class="cap clip" data-start="10.06" data-duration="2.64">Nobody can prove where they died.</div>
+<div id="S060-cap9" class="cap clip" data-start="12.70" data-duration="3.68">But shrinking had begun long before the Dance.</div>
+<div id="S060-cap10" class="cap clip" data-start="16.39" data-duration="2.08">So the cage had a partner.</div>
+<div id="S060-cap11" class="cap clip" data-start="18.47" data-duration="1.36">The blood itself.</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#S060-img",{scale:1.0},{scale:1.14,xPercent:-2,duration:19.83,ease:"none"},0);
+tl.fromTo("#S060-atmo",{opacity:0.0},{opacity:1,duration:0.8,ease:"power1.out"},0);
+tl.fromTo("#S060-atmo",{x:-60,y:-30},{x:60,y:30,duration:19.83,ease:"none"},0);
+tl.fromTo("#S060-sweep",{x:-500},{x:1900,duration:16.85,ease:"power1.inOut"},1.59);
+tl.fromTo("#S060-cap1",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},0.21);
+tl.to("#S060-cap1",{opacity:0,duration:0.2,ease:"power2.in"},1.48);
+tl.fromTo("#S060-cap2",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},1.73);
+tl.to("#S060-cap2",{opacity:0,duration:0.2,ease:"power2.in"},3.16);
+tl.fromTo("#S060-cap3",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},3.41);
+tl.to("#S060-cap3",{opacity:0,duration:0.2,ease:"power2.in"},5.16);
+tl.fromTo("#S060-cap4",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},5.41);
+tl.to("#S060-cap4",{opacity:0,duration:0.2,ease:"power2.in"},6.45);
+tl.fromTo("#S060-cap5",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},6.70);
+tl.to("#S060-cap5",{opacity:0,duration:0.2,ease:"power2.in"},7.25);
+tl.fromTo("#S060-cap6",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},7.50);
+tl.to("#S060-cap6",{opacity:0,duration:0.2,ease:"power2.in"},8.61);
+tl.fromTo("#S060-cap7",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},8.86);
+tl.to("#S060-cap7",{opacity:0,duration:0.2,ease:"power2.in"},9.81);
+tl.fromTo("#S060-cap8",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},10.06);
+tl.to("#S060-cap8",{opacity:0,duration:0.2,ease:"power2.in"},12.45);
+tl.fromTo("#S060-cap9",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},12.70);
+tl.to("#S060-cap9",{opacity:0,duration:0.2,ease:"power2.in"},16.14);
+tl.fromTo("#S060-cap10",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},16.39);
+tl.to("#S060-cap10",{opacity:0,duration:0.2,ease:"power2.in"},18.22);
+tl.fromTo("#S060-cap11",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},18.47);
+tl.to("#S060-cap11",{opacity:0,duration:0.2,ease:"power2.in"},19.58);
+window.__timelines["S060"] = tl;
+</script>
+</template>

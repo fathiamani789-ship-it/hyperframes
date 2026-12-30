@@ -1,6 +1,6 @@
 {
   "system": "mythic-archives-independent-production",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "session_branch": "arena/d5a37b80-hyperframes",
   "prior_session_branch_local_only": "arena/22d408ce-hyperframes (not present on origin remote; its Drive artifacts are adopted as prior verified work)",
   "channel": {
@@ -107,13 +107,13 @@
     "universe": "ASOIAF (book continuity primary)",
     "playlist": "Broken Crowns",
     "duration_tier": "10+ min (owner-selected 2026-12-30; exact runtime by research, no padding)",
-    "stage": "RESEARCH v0 complete (C01-C12); next: hooks + script v1 (Bible doctrine), owner approval gate before image batches",
+    "stage": "FILM COMPLETE 2026-12-30: research C01-C16, script v1, storyboard 120 plates, plates 120/120, narration 11/11 (668.71s), HyperFrames film rendered CRF17 in 3 parts + concat = 673.80s 1920x1080 master MD5 f9a7c54475db473ab6fa38e3df42767b, QC PASS. Delivered to Drive 13_Final_Exports as 10 byte-split parts (connector 100MB limit; no re-encode) + README + captions.srt. See 12_Quality_Control/MA-J201/PACKAGE.md. Next-topic/duration choice still awaiting owner.",
     "master_loop": "Dragons grow for life — how did they shrink to cat-size and vanish by 153 AC?",
     "structure": "Mandatory: cinematic-trailer cold open (Triple Hook) + end-of-intro title sequence; style rotation per playlists_and_viral_niches.md",
     "image_plan": "10-20 images/min => ~120-240 for ~12min, batches of 10 to Drive with MD5 manifests; quantity owner-approval gate at storyboard stage",
     "pending_owner": [
-      "script v1 approval",
-      "storyboard + image-count approval",
+      "MA-J201 title/thumbnail + YouTube upload (AI disclosure)",
+      "MA-J201 next-topic + duration selection (Númenor/Conquest/Infinity Stones/Ghidorah; 10+/20+/30+/50+ min)",
       "MA-J106 thumbnail/title/upload decisions",
       "MA-J001 disposition",
       "Supabase go-ahead"

@@ -1,0 +1,39 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,'Times New Roman',serif;}
+.imgwrap{position:absolute;inset:0;overflow:hidden;}
+.imgwrap img{position:absolute;left:50%;top:50%;width:118%;height:118%;object-fit:cover;}
+.grade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,8,.18) 0%,rgba(5,6,8,0) 35%,rgba(5,6,8,.55) 100%);}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 52%,rgba(3,4,6,.55) 100%);}
+.sweep{position:absolute;top:-25%;bottom:-25%;left:-30%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,238,200,.07),transparent);}
+.rain{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background:repeating-linear-gradient(103deg,transparent 0 44px,rgba(220,230,240,.05) 44px 46px);}
+.dust{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background-image:radial-gradient(rgba(255,230,180,.16) 1.6px,transparent 2.4px);background-size:90px 90px;}
+.ember{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background-image:radial-gradient(rgba(255,160,60,.22) 1.8px,transparent 2.8px);background-size:70px 70px;}
+.cap{position:absolute;left:50%;bottom:44px;width:1280px;margin-left:-640px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:32px;line-height:1.32;color:#F5F1E8;background:rgba(4,5,8,.62);border-radius:8px;padding:12px 22px;}
+.label{position:absolute;font-family:Arial,Helvetica,sans-serif;color:#F2D28A;letter-spacing:.24em;opacity:0;}
+.title{position:absolute;left:0;right:0;text-align:center;color:#F2D28A;opacity:0;}
+.chapter{position:absolute;left:0;right:0;top:120px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:44px;letter-spacing:.30em;color:#F2D28A;opacity:0;text-shadow:0 2px 18px rgba(0,0,0,.7);}
+.tag{position:absolute;left:50%;top:170px;margin-left:-230px;width:460px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:38px;font-weight:bold;letter-spacing:.22em;color:#0B0D12;background:#C59A45;border-radius:8px;padding:16px 10px;opacity:0;}
+</style>
+<div id="root" data-composition-id="S120" data-width="1920" data-height="1080">
+  <div class="imgwrap clip" data-start="0" data-duration="5.00"><img id="S120-img" src="assets/img/MA-J201_IMG-120.jpg" style="margin-left:-59%;margin-top:-33%;"></div>
+  <div id="S120-atmo" class="ember" clip data-start="0" data-duration="5.00"></div>
+  <div class="grade clip" data-start="0" data-duration="5.00"></div>
+  <div id="S120-sweep" class="sweep clip" data-start="0" data-duration="5.00"></div>
+  <div class="vig clip" data-start="0" data-duration="5.00"></div>
+  <div id="S120-end1" class="title clip" data-start="0.30" data-duration="4.70" style="top:300px;font-size:84px;letter-spacing:.16em;">MYTHIC ARCHIVES</div><div id="S120-end2" class="label clip" data-start="0.90" data-duration="4.10" style="left:0;right:0;top:440px;text-align:center;font-size:26px;color:#F5F1E8;">NEXT — THE EGGS THAT HATCHED: DAENERYS AND THE RETURN OF MAGIC</div><div id="S120-end3" class="label clip" data-start="1.40" data-duration="3.60" style="left:0;right:0;top:510px;text-align:center;font-size:24px;color:#C59A45;">SUBSCRIBE FOR THE NEXT DOCUMENTARY</div>
+  
+  
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#S120-img",{scale:1.0},{scale:1.14,xPercent:-2,duration:5.00,ease:"none"},0);
+tl.fromTo("#S120-atmo",{opacity:0.0},{opacity:1,duration:0.8,ease:"power1.out"},0);
+tl.fromTo("#S120-atmo",{y:50},{y:-90,duration:5.00,ease:"none"},0);
+tl.fromTo("#S120-sweep",{x:-500},{x:1900,duration:4.25,ease:"power1.inOut"},0.40);
+tl.to("#S120-end1",{opacity:1,duration:0.8,ease:"power2.out"},0.30);
+tl.to("#S120-end2",{opacity:1,duration:0.7,ease:"power2.out"},0.90);
+tl.to("#S120-end3",{opacity:1,duration:0.7,ease:"power2.out"},1.40);
+window.__timelines["S120"] = tl;
+</script>
+</template>

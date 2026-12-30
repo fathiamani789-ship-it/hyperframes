@@ -1,0 +1,332 @@
+#!/usr/bin/env python3
+"""MA-J201 The Death of Dragons — HyperFrames project generator.
+120 plates timed to measured narration units (ffprobe). 3 renderable part-projects.
+Run: python3 build_project.py  (needs ffprobe on PATH, gsap at /tmp/gsapdl/package/dist/gsap.min.js)
+"""
+import json, os, re, shutil, subprocess, sys
+
+NL = chr(10)
+ROOT = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.abspath(os.path.join(ROOT, '..', '..', '..'))
+AUD = os.path.join(REPO, 'independent-youtube-production-system/09_Audio_Assets/MA-J201/narration')
+IMGROOT = os.path.join(REPO, 'independent-youtube-production-system/08_Visual_Assets/MA-J201_Dragons')
+END_PAD = 5.0
+
+# audio units: key -> (mp3 file, txt file)
+UNITS = [
+    ('b0',  'beat0_part01', 'b0'),
+    ('b1',  'beat1_part02', 'b1'),
+    ('b2a', 'beat2_part03', 'b2'),
+    ('b2b', 'beat2_part04', 'b2'),
+    ('b3a', 'beat3_part05', 'b3'),
+    ('b3b', 'beat3_part06', 'b3'),
+    ('b4',  'beat4_part07', 'b4'),
+    ('b5a', 'beat5_part08', 'b5'),
+    ('b5b', 'beat5_part09', 'b5'),
+    ('b6a', 'beat6_part10', 'b6'),
+    ('b6b', 'beat6_part11', 'b6'),
+]
+
+def dur_of(mp3):
+    out = subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp3], text=True)
+    return float(out.strip())
+
+UDUR, UTEXT, UBEAT = {}, {}, {}
+for k, stem, bk in UNITS:
+    UDUR[k] = dur_of(os.path.join(AUD, stem + '.mp3'))
+    UTEXT[k] = open(os.path.join(AUD, 'text', stem + '.txt')).read().strip()
+    UBEAT[k] = bk
+
+USTART = {}
+_t = 0.0
+for k, _, _ in UNITS:
+    USTART[k] = _t; _t += UDUR[k]
+TOTAL_NARR = _t
+
+BEAT_UNITS = {}
+for k, _, bk in UNITS:
+    BEAT_UNITS.setdefault(bk, []).append(k)
+BSTART, BDUR = {}, {}
+for bk, ks in BEAT_UNITS.items():
+    BSTART[bk] = USTART[ks[0]]
+    BDUR[bk] = sum(UDUR[k] for k in ks)
+
+def sentences_of(text):
+    parts = re.split(r'(?<=[.!?])\s+', text.strip())
+    out = []
+    for p in parts:
+        p = p.strip()
+        while len(p) > 96:
+            cut = p.rfind(', ', 0, 96)
+            if cut < 40: cut = p.find(' ', 60)
+            out.append(p[:cut + 1]); p = p[cut + 1:].strip()
+        if p:
+            out.append(p if p.endswith(('.', '!', '?')) else p + '.')
+    return out
+
+SENT = []  # (start, end, text) global
+for k, _, _ in UNITS:
+    ss = sentences_of(UTEXT[k]); tot = sum(len(x) for x in ss) or 1
+    cur = USTART[k]
+    for x in ss:
+        d = UDUR[k] * len(x) / tot
+        SENT.append((cur, cur + d, x)); cur += d
+
+# ---- plate scenes: (beat, edit-order plate list, fraction boundaries) ----
+BEAT_SCENES = {
+    'b0': ([1,2,3,4,5,6,7,8,9,10],
+           [0,.034,.097,.189,.331,.449,.587,.787,.926,.946,1.0]),
+    'b1': ([11,12,13,14,15,16,17,18,19,20],
+           [0,.444,.576,.685,.772,.859,.895,.931,.966,.983,1.0]),
+    'b2': ([21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40],
+           [0,.039,.077,.116,.155,.193,.232,.270,.309,.348,.387,.425,.464,.503,.542,.580,.643,.701,.764,.839,1.0]),
+    'b3': ([41,42,43,44,45,46,47,48,49,51,53,52,54,56,55,50,57,58,59,60],
+           [0,.059,.120,.177,.205,.239,.293,.334,.374,.417,.437,.482,.521,.564,.590,.613,.671,.745,.777,.855,1.0]),
+    'b4': ([61,62,65,63,64,66,71,72,73,76,78,74,75,67,68,77,79,69,70,80],
+           [0,.054,.137,.245,.355,.538,.569,.594,.618,.646,.681,.701,.743,.772,.806,.865,.905,.940,.960,.975,1.0]),
+    'b5': ([81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100],
+           [0,.032,.065,.125,.145,.179,.216,.255,.310,.343,.429,.474,.516,.541,.581,.619,.673,.738,.798,.889,1.0]),
+    'b6': ([101,102,103,104,107,108,105,110,106,109,111,112,113,114,115,116,117,118,119],
+           [0,.032,.042,.073,.112,.169,.200,.330,.424,.491,.593,.668,.720,.761,.780,.841,.868,.920,.952,1.0]),
+}
+
+RAIN = {90, 105, 110}
+EMBER = {2, 41, 45, 49, 53, 54, 56, 106, 113, 115, 116, 117, 120}
+MOVES = ['push', 'pull', 'panR', 'panL', 'drift']
+
+# overlays per plate: list of (beat_fraction_start, html_id_suffix, css_class_extra_style, text, kind)
+# kind: 'label' (small gold), 'big' (huge center), 'tag' (verdict pill), 'title' handled specially
+OVERLAYS = {
+    9:   [(0.15, 'big', 'font-size:150px;', '153 AC')],
+    10:  [(0.10, 'label', 'font-size:30px;', 'FIVE SUSPECTS ARE WAITING')],
+    11:  [(0.885, 'label', 'font-size:34px;', 'SUSPECT ONE — THE CAGE')],
+    12:  [(0.06, 'label', 'font-size:34px;', 'SUSPECT TWO — THE BLOOD')],
+    13:  [(0.06, 'label', 'font-size:34px;', 'SUSPECT THREE — THE WAR')],
+    14:  [(0.06, 'label', 'font-size:34px;', 'SUSPECT FOUR — THE KING')],
+    15:  [(0.06, 'label', 'font-size:34px;', 'SUSPECT FIVE — THE MAESTERS')],
+    21:  [(0.02, 'chapter', '', 'CHAPTER ONE — THE CAGE')],
+    35:  [(0.30, 'big', 'font-size:120px;', 'BONSAI')],
+    36:  [(0.10, 'label', 'font-size:32px;', 'SMALL. TWISTED. STILL A TREE.')],
+    41:  [(0.05, 'chapter', '', 'CHAPTER TWO — THE WAR')],
+    50:  [(0.12, 'big', 'font-size:170px;', '20 &#8594; 4')],
+    61:  [(0.02, 'chapter', '', 'CHAPTER THREE — THE BLOOD')],
+    64:  [(0.20, 'big', 'font-size:110px;', 'THREE ROOTS')],
+    81:  [(0.02, 'chapter', '', 'CHAPTER FOUR — THE TRIAL')],
+    89:  [(0.30, 'tag', '', 'UNPROVEN')],
+    97:  [(0.55, 'tag', '', 'A THEORY — NOT A PROOF')],
+    101: [(0.05, 'big', 'font-size:170px;', '153 AC')],
+}
+
+CHAPTER = {21, 41, 61, 81}
+
+def plate_src(n):
+    b = (n - 1) // 10 + 1
+    d = os.path.join(IMGROOT, 'batch%02d' % b)
+    canon = 'MA-J201_IMG-%03d.jpg' % n
+    if n == 25: return os.path.join(d, 'MA-J201_IMG-025_v2.jpg'), canon
+    if n == 43: return os.path.join(d, 'MA-J201_IMG-043_v2.jpg'), canon
+    if n == 62: return os.path.join(d, 'MA-J201_IMG-062_v2.jpg'), canon
+    return os.path.join(d, canon), canon
+
+SCENES = []  # (sid, plate, beat, beat_frac_start, beat_frac_end)
+for bk in ['b0','b1','b2','b3','b4','b5','b6']:
+    plates, bounds = BEAT_SCENES[bk]
+    assert len(bounds) == len(plates) + 1, bk
+    for i, p in enumerate(plates):
+        SCENES.append(('S%03d' % p, p, bk, bounds[i], bounds[i + 1]))
+SCENES.append(('S120', 120, 'b6', 1.0, 1.0))  # end card appended after narration
+
+def scene_span(sc):
+    sid, plate, bk, f0, f1 = sc
+    if plate == 120:
+        s = BSTART['b6'] + BDUR['b6']
+        return s, s + END_PAD
+    return BSTART[bk] + f0 * BDUR[bk], BSTART[bk] + f1 * BDUR[bk]
+
+def srt_time(x):
+    h = int(x // 3600); m = int((x % 3600) // 60); s = int(x % 60); ms = int(round((x - int(x)) * 1000))
+    return "%02d:%02d:%02d,%03d" % (h, m, s, ms)
+
+def f2(x): return "%.2f" % x
+
+def captions_in(sid, gs, ge):
+    html, lines, n = [], [], 0
+    for (ss, se, txt) in SENT:
+        if se <= gs + 0.05 or ss >= ge - 0.05: continue
+        ls = max(ss, gs) - gs; le = min(se, ge) - gs
+        if le - ls < 0.4: continue
+        n += 1
+        cid = "%s-cap%d" % (sid, n)
+        html.append('<div id="%s" class="cap clip" data-start="%s" data-duration="%s">%s</div>' % (cid, f2(ls), f2(le - ls), txt))
+        lines.append('tl.fromTo("#%s",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power2.out"},%s);' % (cid, f2(ls)))
+        lines.append('tl.to("#%s",{opacity:0,duration:0.2,ease:"power2.in"},%s);' % (cid, f2(max(ls + 0.3, le - 0.25))))
+    return NL.join(html), lines
+
+COMMON_CSS = """
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,'Times New Roman',serif;}
+.imgwrap{position:absolute;inset:0;overflow:hidden;}
+.imgwrap img{position:absolute;left:50%;top:50%;width:118%;height:118%;object-fit:cover;}
+.grade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,8,.18) 0%,rgba(5,6,8,0) 35%,rgba(5,6,8,.55) 100%);}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 52%,rgba(3,4,6,.55) 100%);}
+.sweep{position:absolute;top:-25%;bottom:-25%;left:-30%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,238,200,.07),transparent);}
+.rain{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background:repeating-linear-gradient(103deg,transparent 0 44px,rgba(220,230,240,.05) 44px 46px);}
+.dust{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background-image:radial-gradient(rgba(255,230,180,.16) 1.6px,transparent 2.4px);background-size:90px 90px;}
+.ember{position:absolute;left:-60%;top:-60%;width:220%;height:220%;background-image:radial-gradient(rgba(255,160,60,.22) 1.8px,transparent 2.8px);background-size:70px 70px;}
+.cap{position:absolute;left:50%;bottom:44px;width:1280px;margin-left:-640px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:32px;line-height:1.32;color:#F5F1E8;background:rgba(4,5,8,.62);border-radius:8px;padding:12px 22px;}
+.label{position:absolute;font-family:Arial,Helvetica,sans-serif;color:#F2D28A;letter-spacing:.24em;opacity:0;}
+.title{position:absolute;left:0;right:0;text-align:center;color:#F2D28A;opacity:0;}
+.chapter{position:absolute;left:0;right:0;top:120px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:44px;letter-spacing:.30em;color:#F2D28A;opacity:0;text-shadow:0 2px 18px rgba(0,0,0,.7);}
+.tag{position:absolute;left:50%;top:170px;margin-left:-230px;width:460px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:38px;font-weight:bold;letter-spacing:.22em;color:#0B0D12;background:#C59A45;border-radius:8px;padding:16px 10px;opacity:0;}
+"""
+
+def overlays_for(sc, dur):
+    sid, plate = sc[0], sc[1]
+    html, lines = [], []
+    for (frac, kind, extra, text) in OVERLAYS.get(plate, []):
+        oid = "%s-ov" % sid
+        start = dur * frac
+        odur = max(0.6, dur * (0.97 - frac))
+        if kind == 'label':
+            html.append('<div id="%s" class="label clip" data-start="%s" data-duration="%s" style="left:0;right:0;top:150px;text-align:center;%s">%s</div>' % (oid, f2(start), f2(odur), extra, text))
+        elif kind == 'big':
+            html.append('<div id="%s" class="title clip" data-start="%s" data-duration="%s" style="top:400px;%s">%s</div>' % (oid, f2(start), f2(odur), extra, text))
+        elif kind == 'tag':
+            html.append('<div id="%s" class="tag clip" data-start="%s" data-duration="%s">%s</div>' % (oid, f2(start), f2(odur), text))
+        elif kind == 'chapter':
+            html.append('<div id="%s" class="chapter clip" data-start="%s" data-duration="%s">%s</div>' % (oid, f2(start), f2(odur), text))
+        lines.append('tl.to("#%s",{opacity:1,duration:0.6,ease:"power2.out"},%s);' % (oid, f2(start)))
+        lines.append('tl.to("#%s",{opacity:0,duration:0.5,ease:"power2.in"},%s);' % (oid, f2(start + max(0.4, odur - 0.55))))
+    return NL.join(html), lines
+
+def plate_scene(sc):
+    sid, plate, bk, f0, f1 = sc
+    gs, ge = scene_span(sc); dur = ge - gs
+    _, asset = plate_src(plate)
+    move = MOVES[plate % 5]
+    moves = {
+      'push': ('scale:1.0', 'scale:1.14,xPercent:-2'),
+      'pull': ('scale:1.16', 'scale:1.0,xPercent:1'),
+      'panR': ('scale:1.12,xPercent:-3.5', 'scale:1.12,xPercent:3.5'),
+      'panL': ('scale:1.12,xPercent:3.5', 'scale:1.12,xPercent:-3.5'),
+      'drift': ('scale:1.1,xPercent:-1,yPercent:-1', 'scale:1.13,xPercent:1.5,yPercent:1'),
+    }
+    a, b = moves[move]
+    cap_html, cap_lines = captions_in(sid, gs, ge)
+    ov_html, ov_lines = overlays_for(sc, dur)
+    if plate in RAIN: atmo_kind = 'rain'
+    elif plate in EMBER: atmo_kind = 'ember'
+    else: atmo_kind = 'dust'
+    if atmo_kind == 'rain':
+        atmo_tween = 'tl.fromTo("#%s-atmo",{y:-70},{y:70,duration:%s,ease:"none"},0);' % (sid, f2(dur))
+    elif atmo_kind == 'ember':
+        atmo_tween = 'tl.fromTo("#%s-atmo",{y:50},{y:-90,duration:%s,ease:"none"},0);' % (sid, f2(dur))
+    else:
+        atmo_tween = 'tl.fromTo("#%s-atmo",{x:-60,y:-30},{x:60,y:30,duration:%s,ease:"none"},0);' % (sid, f2(dur))
+    title_html, title_lines = '', []
+    if plate == 1:
+        title_html = ('<div id="%s-rule" class="clip" data-start="0.60" data-duration="%s" style="position:absolute;left:50%%;top:452px;width:560px;height:5px;margin-left:-280px;background:#C59A45;opacity:0;"></div>' % (sid, f2(dur - 0.6))
+          + '<div id="%s-ttl" class="title clip" data-start="0.35" data-duration="%s" style="top:310px;font-size:104px;letter-spacing:.08em;">THE DEATH OF DRAGONS</div>' % (sid, f2(dur - 0.35))
+          + '<div id="%s-sub" class="label clip" data-start="1.00" data-duration="%s" style="left:0;right:0;top:500px;text-align:center;font-size:28px;color:#F5F1E8;">WHY DID IMMORTAL GIANTS SHRINK?</div>' % (sid, f2(dur - 1.0)))
+        title_lines = [
+          'tl.to("#%s-ttl",{opacity:1,duration:0.7,ease:"power2.out"},0.35);' % sid,
+          'tl.to("#%s-rule",{opacity:1,duration:0.6,ease:"power2.out"},0.6);' % sid,
+          'tl.to("#%s-sub",{opacity:1,duration:0.6,ease:"power2.out"},1.0);' % sid,
+        ]
+    if plate == 120:
+        es = 0.3
+        title_html = ('<div id="%s-end1" class="title clip" data-start="%s" data-duration="%s" style="top:300px;font-size:84px;letter-spacing:.16em;">MYTHIC ARCHIVES</div>' % (sid, f2(es), f2(dur - es))
+          + '<div id="%s-end2" class="label clip" data-start="%s" data-duration="%s" style="left:0;right:0;top:440px;text-align:center;font-size:26px;color:#F5F1E8;">NEXT — THE EGGS THAT HATCHED: DAENERYS AND THE RETURN OF MAGIC</div>' % (sid, f2(es + 0.6), f2(dur - es - 0.6))
+          + '<div id="%s-end3" class="label clip" data-start="%s" data-duration="%s" style="left:0;right:0;top:510px;text-align:center;font-size:24px;color:#C59A45;">SUBSCRIBE FOR THE NEXT DOCUMENTARY</div>' % (sid, f2(es + 1.1), f2(dur - es - 1.1)))
+        title_lines = [
+          'tl.to("#%s-end1",{opacity:1,duration:0.8,ease:"power2.out"},%s);' % (sid, f2(es)),
+          'tl.to("#%s-end2",{opacity:1,duration:0.7,ease:"power2.out"},%s);' % (sid, f2(es + 0.6)),
+          'tl.to("#%s-end3",{opacity:1,duration:0.7,ease:"power2.out"},%s);' % (sid, f2(es + 1.1)),
+        ]
+    template = """<template>
+<style>{CSS}</style>
+<div id="root" data-composition-id="{SID}" data-width="1920" data-height="1080">
+  <div class="imgwrap clip" data-start="0" data-duration="{DUR}"><img id="{SID}-img" src="assets/img/{ASSET}" style="margin-left:-59%;margin-top:-33%;"></div>
+  <div id="{SID}-atmo" class="{ATMO}" clip data-start="0" data-duration="{DUR}"></div>
+  <div class="grade clip" data-start="0" data-duration="{DUR}"></div>
+  <div id="{SID}-sweep" class="sweep clip" data-start="0" data-duration="{DUR}"></div>
+  <div class="vig clip" data-start="0" data-duration="{DUR}"></div>
+  {TITLE}
+  {OV}
+  {CAPS}
+</div>
+<script>/*GEN*/</script>
+</template>"""
+    html = (template.replace('{CSS}', COMMON_CSS).replace('{SID}', sid).replace('{DUR}', f2(dur))
+            .replace('{ASSET}', asset).replace('{ATMO}', atmo_kind)
+            .replace('{TITLE}', title_html).replace('{OV}', ov_html).replace('{CAPS}', cap_html))
+    tween = 'tl.fromTo("#%s-img",{%s},{%s,duration:%s,ease:"none"},0);' % (sid, a, b, f2(dur))
+    script_lines = [tween,
+      'tl.fromTo("#%s-atmo",{opacity:0.0},{opacity:1,duration:0.8,ease:"power1.out"},0);' % sid,
+      atmo_tween,
+      'tl.fromTo("#%s-sweep",{x:-500},{x:1900,duration:%s,ease:"power1.inOut"},%s);' % (sid, f2(dur * 0.85), f2(dur * 0.08)),
+    ] + title_lines + ov_lines + cap_lines
+    script = '<script>' + NL + 'const tl = gsap.timeline({ paused: true });' + NL + NL.join(script_lines) + NL + 'window.__timelines["' + sid + '"] = tl;' + NL + '</script>'
+    html = re.sub(r'<script>/\*GEN\*/</script>', lambda m: script, html)
+    return html
+
+PARTS = [
+    ('part1', ['b0', 'b1', 'b2a', 'b2b']),
+    ('part2', ['b3a', 'b3b', 'b4', 'b5a', 'b5b']),
+    ('part3', ['b6a', 'b6b']),
+]
+
+def main():
+    print('TOTAL narration: %.2fs (%.2f min)' % (TOTAL_NARR, TOTAL_NARR / 60))
+    for bk in ['b0','b1','b2','b3','b4','b5','b6']:
+        print(bk, round(BSTART[bk], 2), round(BDUR[bk], 2))
+    srt = []
+    for i, (a, b, txt) in enumerate(SENT, 1):
+        srt.append("%d\n%s --> %s\n%s\n" % (i, srt_time(a), srt_time(b), txt))
+    proj_root = os.path.join(ROOT, 'project')
+    os.makedirs(proj_root, exist_ok=True)
+    open(os.path.join(proj_root, 'captions.srt'), 'w').write(NL.join(srt))
+    timing_json = {'total_narration_seconds': round(TOTAL_NARR, 2), 'end_pad': END_PAD,
+                   'beats': {bk: {'start': round(BSTART[bk], 2), 'duration': round(BDUR[bk], 2)} for bk in BSTART},
+                   'scenes': {}}
+    for sc in SCENES:
+        a, b = scene_span(sc)
+        timing_json['scenes'][sc[0]] = {'start': round(a, 2), 'end': round(b, 2), 'plate': sc[1], 'beat': sc[2]}
+    open(os.path.join(proj_root, 'timing.json'), 'w').write(json.dumps(timing_json, indent=2))
+    gsap_src = None
+    for cand in ['/tmp/gsapdl/package/dist/gsap.min.js', '/tmp/hf-proof/proj/assets/gsap.min.js']:
+        if os.path.exists(cand): gsap_src = cand; break
+    if not gsap_src:
+        sys.exit('GSAP not found')
+    for pname, unitkeys in PARTS:
+        pstart = USTART[unitkeys[0]]
+        pend = USTART[unitkeys[-1]] + UDUR[unitkeys[-1]] + (END_PAD if pname == 'part3' else 0)
+        pdur = pend - pstart
+        pdir = os.path.join(proj_root, pname)
+        comp_dir = os.path.join(pdir, 'compositions')
+        assets_img = os.path.join(pdir, 'assets/img'); assets_aud = os.path.join(pdir, 'assets/audio')
+        for d in [comp_dir, assets_img, assets_aud]: os.makedirs(d, exist_ok=True)
+        shutil.copy(gsap_src, os.path.join(pdir, 'assets/gsap.min.js'))
+        stem_of = {k: s for k, s, _ in UNITS}
+        for k in unitkeys:
+            shutil.copy(os.path.join(AUD, stem_of[k] + '.mp3'), os.path.join(assets_aud, stem_of[k] + '.mp3'))
+        hosts, auds = [], []
+        for sc in SCENES:
+            gs, ge = scene_span(sc)
+            if ge <= pstart + 0.01 or gs >= pend - 0.01: continue
+            src, canon = plate_src(sc[1])
+            if not os.path.exists(src): print('MISSING IMG', src); sys.exit(1)
+            shutil.copy(src, os.path.join(assets_img, canon))
+            open(os.path.join(comp_dir, sc[0] + '.html'), 'w').write(plate_scene(sc))
+            hosts.append('<div id="%s" data-composition-id="%s" data-composition-src="compositions/%s.html" data-start="%s" data-duration="%s" data-track-index="1" data-width="1920" data-height="1080"></div>' % (sc[0], sc[0], sc[0], f2(gs - pstart), f2(ge - gs)))
+        for k in unitkeys:
+            auds.append('<audio id="au-%s" src="assets/audio/%s.mp3" data-start="%s" data-duration="%s"></audio>' % (k, stem_of[k], f2(USTART[k] - pstart), f2(UDUR[k])))
+        index = ("<!doctype html>\n<html data-composition-variables='[]'>\n<head><meta charset=\"utf-8\"><script src=\"assets/gsap.min.js\"></script></head>\n<body>\n"
+          '<div id="root" data-composition-id="main" data-start="0" data-duration="' + f2(pdur) + '" data-width="1920" data-height="1080">\n'
+          + NL.join(hosts) + NL + NL.join(auds) + "\n</div>\n"
+          '<script>window.__timelines=window.__timelines||{};window.__timelines["main"]=gsap.timeline({paused:true});</script>\n</body>\n</html>\n')
+        open(os.path.join(pdir, 'index.html'), 'w').write(index)
+        print(pname, 'duration', round(pdur, 2), 'hosts', len(hosts))
+    print('DONE total=%.2f' % TOTAL_NARR)
+
+if __name__ == '__main__':
+    main()
