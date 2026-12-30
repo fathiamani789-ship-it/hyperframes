@@ -42,3 +42,9 @@ either of the two previous films; forms must differ. Rest any type that saturate
 - Narrator not yet auditioned; narration language unconfirmed (prior profile).
 - Supabase relay unused; SQLite-on-Drive is de facto DB. Decide deliberately (see STATE).
 - >2 GB Drive upload untested; Drive quota for this account unverified this session.
+
+## Lessons — style samples + Bible doctrine (2026-12-30, verified)
+- All 16 reference styles recreated in HyperFrames from MA-J106 plates; bugs found by frame-QC and fixed: GSAP immediateRender on later fromTo tweens (use .to() for hide tweens), literal `%%` in plain CSS strings silently dropped declarations (gallery wall, HUD radius) — generator now normalizes CSS percents.
+- Drive connector cannot decode video (base64), fetch_page rejects Drive thumbnails, sandbox egress blocks Drive hosts: reference-video "watching" must use owner-supplied stills/contact sheets. Never claim unwatched frames were watched.
+- Owner doctrine adopted: entertain-first storytelling; cinematic-trailer cold open + end-of-intro title sequence mandatory in every video; style rotation by situation (`playlists_and_viral_niches.md` §2); Bible honesty override retained (§0–1: accuracy > retention tricks).
+- Image rule upgraded: 10–20 images/min, batches of 10 to Drive with MD5 manifests; quantity remains an owner-approval gate with honest totals per duration tier.
