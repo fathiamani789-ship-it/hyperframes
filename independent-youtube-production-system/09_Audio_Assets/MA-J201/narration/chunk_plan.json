@@ -1,0 +1,79 @@
+[
+  {
+    "chunk": 1,
+    "beat": "0",
+    "file": "beat0_part01.txt",
+    "chars": 440,
+    "words": 83
+  },
+  {
+    "chunk": 2,
+    "beat": "1",
+    "file": "beat1_part02.txt",
+    "chars": 484,
+    "words": 84
+  },
+  {
+    "chunk": 3,
+    "beat": "2",
+    "file": "beat2_part03.txt",
+    "chars": 1390,
+    "words": 249
+  },
+  {
+    "chunk": 4,
+    "beat": "2",
+    "file": "beat2_part04.txt",
+    "chars": 488,
+    "words": 82
+  },
+  {
+    "chunk": 5,
+    "beat": "3",
+    "file": "beat3_part05.txt",
+    "chars": 1388,
+    "words": 235
+  },
+  {
+    "chunk": 6,
+    "beat": "3",
+    "file": "beat3_part06.txt",
+    "chars": 301,
+    "words": 54
+  },
+  {
+    "chunk": 7,
+    "beat": "4",
+    "file": "beat4_part07.txt",
+    "chars": 1133,
+    "words": 191
+  },
+  {
+    "chunk": 8,
+    "beat": "5",
+    "file": "beat5_part08.txt",
+    "chars": 1386,
+    "words": 244
+  },
+  {
+    "chunk": 9,
+    "beat": "5",
+    "file": "beat5_part09.txt",
+    "chars": 163,
+    "words": 28
+  },
+  {
+    "chunk": 10,
+    "beat": "6",
+    "file": "beat6_part10.txt",
+    "chars": 1385,
+    "words": 241
+  },
+  {
+    "chunk": 11,
+    "beat": "6",
+    "file": "beat6_part11.txt",
+    "chars": 175,
+    "words": 32
+  }
+]
