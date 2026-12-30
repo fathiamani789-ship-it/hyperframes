@@ -18,6 +18,12 @@
 - **C11 PRIMARY CANON:** Tyrion recalls the saying that the last dragons were "no larger than cats" [2/3]. Use as in-world saying, attributed.
 - **C12 PRIMARY CANON / PAYOFF TEASE:** No living dragon existed from 153 AC until Daenerys hatched three petrified eggs ~148–150 years later (c. 297–300 AC framing) [1][2]. End-card/next-video pull only; full story is a future film.
 
+
+- **C13 PRIMARY/Reconstruction (secondary-supported):** Aegon III kept Morning and later hatchlings cloistered in the ruined Dragonpit and backed attempts to hatch dragon eggs; none succeeded. Sources: Atlas of Ice and Fire blog (Second Dornish War map) + Targaryen family tree site, accessed 2026-12-30. Re-verify wording against Fire & Blood before lock.
+- **C14 SECONDARY:** The 19 Red Keep skulls did NOT mean only 19 dragons ever lived; many more existed. Later revival attempts failed for generations; the Tragedy of Summerhall (259 AC) is cited as a notable failed attempt. Source: GameRant explainer, accessed 2026-12-30.
+- **C15 SECONDARY (Storming detail):** The Shepherd (one-handed prophet) stirred the mob; attackers broke smaller doors/windows; chained dragons killed many attackers before dying; Syrax flew to the pit and died there by an unrecorded manner. Source: Nerdist Dragonpit history, accessed 2026-12-30. Script keeps Syrax manner explicitly unknown.
+- **C16 SECONDARY:** Maegor's motive framed as keeping Targaryen power close, which weakened it (pit as shrine/warning). Source: Nerdist, accessed 2026-12-30.
+
 ## Adaptation-continuity material (label on screen if used; prefer book text)
 - Varys/Qyburn Dragonpit dialogue (HBO): "dragons are not horses to be stabled," generations grew "less massive, less swift, less long-lived," "perhaps others intervened" [4]. ADAPTATION CONTINUITY — may paraphrase mechanism, never present as book quote.
 
