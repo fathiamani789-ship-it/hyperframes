@@ -1,0 +1,87 @@
+{
+  "job": "MA-J201",
+  "batch": 1,
+  "plates": [
+    {
+      "file": "MA-J201_IMG-001.jpg",
+      "bytes": 635794,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "2eb2f687405aef99718dac78416246e5"
+    },
+    {
+      "file": "MA-J201_IMG-002.jpg",
+      "bytes": 655937,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "c8a99023cb097a79ddd0e000b1e3c2c8"
+    },
+    {
+      "file": "MA-J201_IMG-003.jpg",
+      "bytes": 844640,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "e04d95eef3c9e0618af2ae8d4503b40b"
+    },
+    {
+      "file": "MA-J201_IMG-004.jpg",
+      "bytes": 745335,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "3606b4151663ecb6c1baba23f065bae1"
+    },
+    {
+      "file": "MA-J201_IMG-005.jpg",
+      "bytes": 666329,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "1aabefd227d4fdac339f9c7f65bb52af"
+    },
+    {
+      "file": "MA-J201_IMG-006.jpg",
+      "bytes": 760263,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "e880588d8075f716be93af749ca3c351"
+    },
+    {
+      "file": "MA-J201_IMG-007.jpg",
+      "bytes": 920034,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "be6a930bc23b60918edcb38d6b956b10"
+    },
+    {
+      "file": "MA-J201_IMG-008.jpg",
+      "bytes": 698540,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "9e19f81efb4f66ec8a928a655da7dd34"
+    },
+    {
+      "file": "MA-J201_IMG-009.jpg",
+      "bytes": 904068,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "89060a31d5a071164a391146f4354fdc"
+    },
+    {
+      "file": "MA-J201_IMG-010.jpg",
+      "bytes": 403944,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "b7635ff4668c2f63ee9c43de0475d3a3"
+    }
+  ],
+  "contact_sheet": "MA-J201_batch01_contact_sheet.jpg"
+}
