@@ -1,0 +1,88 @@
+{
+  "job": "MA-J201",
+  "batch": 6,
+  "version": 2,
+  "status": "COMPLETE 10/10",
+  "plates": [
+    {
+      "file": "MA-J201_IMG-051.jpg",
+      "bytes": 948064,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "6bc7935c2abd153bd7247796dab5b967"
+    },
+    {
+      "file": "MA-J201_IMG-052.jpg",
+      "bytes": 688449,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "56974edd18407c78abd70ca3d2d39209"
+    },
+    {
+      "file": "MA-J201_IMG-053.jpg",
+      "bytes": 937850,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "a1d94722b104830c853e8f28bb9056a5"
+    },
+    {
+      "file": "MA-J201_IMG-054.jpg",
+      "bytes": 819252,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "ab1f0b791feae8ea2c9c28244d0e70fe"
+    },
+    {
+      "file": "MA-J201_IMG-055.jpg",
+      "bytes": 908539,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "cfbb9a8260674f1b7454325c648a6cf1"
+    },
+    {
+      "file": "MA-J201_IMG-056.jpg",
+      "bytes": 683423,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "2de6698322b30d150be1283faa50547a"
+    },
+    {
+      "file": "MA-J201_IMG-057.jpg",
+      "bytes": 756925,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "7995bff5c552b4eca64b316e67623c70"
+    },
+    {
+      "file": "MA-J201_IMG-058.jpg",
+      "bytes": 877084,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "988e4ec69993a10f9b42c9324a5a6ec8"
+    },
+    {
+      "file": "MA-J201_IMG-059.jpg",
+      "bytes": 584158,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "971492760fa7bbd8e5ddd5acc9614644"
+    },
+    {
+      "file": "MA-J201_IMG-060.jpg",
+      "bytes": 833884,
+      "width": 2720,
+      "height": 1530,
+      "format": "JPEG",
+      "md5": "c4dbe7041b95bc99c9bb7dc4d11420f2"
+    }
+  ]
+}
