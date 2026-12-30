@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><script src="assets/gsap.min.js"></script>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,serif;}
+.scene{position:absolute;inset:0;overflow:hidden;}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.ov{position:absolute;inset:0;}
+.lab{position:absolute;font-family:Arial,Helvetica,sans-serif;}
+
+    .lb{position:absolute;left:0;right:0;height:135px;background:#000;z-index:20;}
+    .ttl{color:#F2D28A;text-align:center;left:0;right:0;z-index:15;}
+    .pres{top:430px;font-size:30px;letter-spacing:.5em;color:#F5F1E8;}
+    .big{top:350px;font-size:130px;letter-spacing:.08em;font-weight:bold;}
+    .sub{top:510px;font-size:34px;letter-spacing:.34em;}
+    .fade{position:absolute;inset:0;background:#000;opacity:0;z-index:12;}
+    </style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15.00" data-width="1920" data-height="1080">
+<div id="s1" class="scene clip" data-start="0.00" data-duration="4.00"><img id="s1-img" class="ph" src="assets/img/IMG-A_storm_wall.jpg"><div class="ov" style="background:linear-gradient(180deg,rgba(5,6,8,.28) 0%,rgba(5,6,8,0) 38%,rgba(5,6,8,.62) 100%);"></div><div id="pres" class="lab ttl pres clipx">MYTHIC ARCHIVES PRESENTS</div></div>
+<div id="s2" class="scene clip" data-start="4.00" data-duration="4.00"><img id="s2-img" class="ph" src="assets/img/IMG-E_kong_silhouette.jpg"><div class="ov" style="background:linear-gradient(180deg,rgba(5,6,8,.28) 0%,rgba(5,6,8,0) 38%,rgba(5,6,8,.62) 100%);"></div></div>
+<div id="s3" class="scene clip" data-start="8.00" data-duration="4.00"><img id="s3-img" class="ph" src="assets/img/IMG-L_kong_vs_devil.jpg"><div class="ov" style="background:linear-gradient(180deg,rgba(5,6,8,.28) 0%,rgba(5,6,8,0) 38%,rgba(5,6,8,.62) 100%);"></div></div>
+<div id="s4" class="scene clip" data-start="12.00" data-duration="3.00"><img id="s4-img" class="ph" src="assets/img/IMG-R_closing_portrait.jpg"><div class="ov" style="background:linear-gradient(180deg,rgba(5,6,8,.28) 0%,rgba(5,6,8,0) 38%,rgba(5,6,8,.62) 100%);"></div><div id="big" class="lab ttl big">SKULL ISLAND</div><div id="tsub" class="lab ttl sub">WHAT HAPPENED TO THE LOST WORLD?</div></div>
+<div id="lbT" class="lb clip" data-start="0" data-duration="15" style="top:0;"></div>
+<div id="lbB" class="lb clip" data-start="0" data-duration="15" style="bottom:0;"></div>
+<div id="fades" class="fade clip" data-start="0" data-duration="15"></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#s1-img",{scale:1.05},{scale:1.16,duration:4.00,ease:"none"},0.00);
+tl.fromTo("#s2-img",{scale:1.05},{scale:1.16,duration:4.00,ease:"none"},4.00);
+tl.fromTo("#s3-img",{scale:1.05},{scale:1.16,duration:4.00,ease:"none"},8.00);
+tl.fromTo("#s4-img",{scale:1.05},{scale:1.16,duration:3.00,ease:"none"},12.00);
+tl.fromTo("#lbT",{scaleY:0,transformOrigin:"top"},{scaleY:1,duration:1.0,ease:"power3.inOut"},0.2);
+tl.fromTo("#lbB",{scaleY:0,transformOrigin:"bottom"},{scaleY:1,duration:1.0,ease:"power3.inOut"},0.2);
+tl.fromTo("#pres",{opacity:0,y:10},{opacity:1,y:0,duration:1.20,ease:"power2.out"},0.70);
+tl.to("#pres",{opacity:0,duration:0.60,ease:"power2.in"},3.20);
+tl.fromTo("#fades",{opacity:0},{opacity:1,duration:0.2,ease:"power1.in"},3.60);
+tl.to("#fades",{opacity:0,duration:0.35,ease:"power1.out"},3.82);
+tl.fromTo("#fades",{opacity:0},{opacity:1,duration:0.2,ease:"power1.in"},7.60);
+tl.to("#fades",{opacity:0,duration:0.35,ease:"power1.out"},7.82);
+tl.fromTo("#fades",{opacity:0},{opacity:1,duration:0.2,ease:"power1.in"},11.60);
+tl.to("#fades",{opacity:0,duration:0.35,ease:"power1.out"},11.82);
+tl.fromTo("#big",{opacity:0,y:40,filter:"blur(10px)"},{opacity:1,y:0,filter:"blur(0px)",duration:1.1,ease:"power3.out"},12.3);
+tl.fromTo("#tsub",{opacity:0,y:14},{opacity:1,y:0,duration:0.90,ease:"power2.out"},13.10);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

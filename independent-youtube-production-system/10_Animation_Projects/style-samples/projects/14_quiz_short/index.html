@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><script src="assets/gsap.min.js"></script>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,serif;}
+.scene{position:absolute;inset:0;overflow:hidden;}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.ov{position:absolute;inset:0;}
+.lab{position:absolute;font-family:Arial,Helvetica,sans-serif;}
+
+    .qcard{position:absolute;left:60px;right:60px;top:110px;background:#F5F1E8;border-radius:24px;padding:34px 40px;z-index:8;box-shadow:0 16px 40px rgba(0,0,0,.5);}
+    .qcard .q{font-family:Arial;font-weight:bold;font-size:46px;color:#141414;text-align:center;line-height:1.2;}
+    .qimg{position:absolute;left:60px;right:60px;top:380px;height:640px;border-radius:24px;overflow:hidden;border:6px solid #F5F1E8;z-index:5;}
+    .opt{position:absolute;left:60px;right:60px;background:rgba(10,12,16,.82);border:3px solid #F2D28A;border-radius:18px;padding:26px 32px;font-family:Arial;font-weight:bold;font-size:36px;color:#F5F1E8;z-index:8;}
+    .cd{position:absolute;left:60px;right:60px;top:330px;height:12px;background:rgba(255,255,255,.25);border-radius:6px;z-index:9;overflow:hidden;}
+    .cdf{height:100%;width:100%;background:#e0483c;}
+    .win{position:absolute;left:60px;right:60px;bottom:120px;background:#2e7d46;color:#fff;font-family:Arial;font-weight:bold;font-size:40px;text-align:center;border-radius:18px;padding:28px;z-index:10;opacity:0;}
+    </style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="9.00" data-width="1080" data-height="1920">
+<div class="scene clip" data-start="0" data-duration="9"><div class="ov" style="background:linear-gradient(180deg,rgba(5,6,8,.28) 0%,rgba(5,6,8,0) 38%,rgba(5,6,8,.62) 100%);"></div><div id="qcard" class="qcard"><div class="q">WHAT HAPPENED<br>IN 1973?</div></div><div class="qimg"><img id="q-img" class="ph" src="assets/img/IMG-E_kong_silhouette.jpg"></div><div class="cd"><div id="cdf" class="cdf"></div></div><div id="optA" class="opt" style="top:1100px;opacity:0;">A &nbsp;Nothing changed</div><div id="optB" class="opt" style="top:1240px;opacity:0;">B &nbsp;The charges woke the island</div><div id="optC" class="opt" style="top:1380px;opacity:0;">C &nbsp;Kong left forever</div><div id="win" class="win">CORRECT — THE BELL RANG</div></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#q-img",{scale:1.08},{scale:1.18,duration:9,ease:"none"},0);
+tl.fromTo("#qcard",{opacity:0,y:-60},{opacity:1,y:0,duration:0.6,ease:"back.out(1.6)"},0.2);
+tl.fromTo("#cdf",{scaleX:1,transformOrigin:"left"},{scaleX:0,duration:5.2,ease:"none"},0.9);
+tl.fromTo("#optA",{opacity:0,y:26},{opacity:1,y:0,duration:0.45,ease:"power2.out"},1.20);
+tl.fromTo("#optB",{opacity:0,y:26},{opacity:1,y:0,duration:0.45,ease:"power2.out"},1.90);
+tl.fromTo("#optC",{opacity:0,y:26},{opacity:1,y:0,duration:0.45,ease:"power2.out"},2.60);
+tl.fromTo("#optB",{backgroundColor:"rgba(10,12,16,.82)"},{backgroundColor:"#2e7d46",duration:0.4},6.3);
+tl.fromTo("#win",{opacity:0,y:40},{opacity:1,y:0,duration:0.5,ease:"back.out(1.8)"},6.6);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

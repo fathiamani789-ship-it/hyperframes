@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><script src="assets/gsap.min.js"></script>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,serif;}
+.scene{position:absolute;inset:0;overflow:hidden;}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.ov{position:absolute;inset:0;}
+.lab{position:absolute;font-family:Arial,Helvetica,sans-serif;}
+
+    .hook{left:0;right:0;top:90px;text-align:center;font-size:52px;font-weight:bold;letter-spacing:.12em;color:#fff;text-shadow:0 3px 0 #000,0 6px 24px rgba(0,0,0,.7);z-index:8;}
+    .bigw{left:0;right:0;bottom:300px;text-align:center;font-size:104px;font-weight:bold;color:#F2D28A;letter-spacing:.04em;text-shadow:0 4px 0 #000,0 8px 30px rgba(0,0,0,.8);z-index:8;}
+    .pill{left:50%;bottom:150px;width:820px;margin-left:-410px;text-align:center;font-size:32px;color:#111;background:#F5F1E8;border-radius:999px;padding:16px 20px;z-index:8;font-weight:bold;}
+    .seg{position:absolute;top:36px;height:8px;background:rgba(255,255,255,.35);border-radius:4px;z-index:9;}
+    .segf{position:absolute;left:0;top:0;height:100%;width:100%;background:#F2D28A;border-radius:4px;}
+    </style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="10.00" data-width="1080" data-height="1920">
+<div id="s1" class="scene clip" data-start="0.00" data-duration="3.33"><img id="s1-img" class="ph" src="assets/img/IMG-E_kong_silhouette.jpg"><div class="ov" style="background:linear-gradient(180deg,rgba(5,6,8,.28) 0%,rgba(5,6,8,0) 38%,rgba(5,6,8,.62) 100%);"></div><div id="s1-hook" class="lab hook">SKULL ISLAND</div><div id="s1-w" class="lab bigw">THE GUARDIAN</div><div id="s1-p" class="lab pill">One hundred feet tall. One job.</div></div>
+<div id="s2" class="scene clip" data-start="3.33" data-duration="3.33"><img id="s2-img" class="ph" src="assets/img/IMG-K_skull_devil_lake.jpg"><div class="ov" style="background:linear-gradient(180deg,rgba(5,6,8,.28) 0%,rgba(5,6,8,0) 38%,rgba(5,6,8,.62) 100%);"></div><div id="s2-hook" class="lab hook">SKULL ISLAND</div><div id="s2-w" class="lab bigw">THE DEVIL</div><div id="s2-p" class="lab pill">The lake was never just a lake.</div></div>
+<div id="s3" class="scene clip" data-start="6.66" data-duration="3.34"><img id="s3-img" class="ph" src="assets/img/IMG-R_closing_portrait.jpg"><div class="ov" style="background:linear-gradient(180deg,rgba(5,6,8,.28) 0%,rgba(5,6,8,0) 38%,rgba(5,6,8,.62) 100%);"></div><div id="s3-hook" class="lab hook">SKULL ISLAND</div><div id="s3-w" class="lab bigw">THE EXILE</div><div id="s3-p" class="lab pill">He is still listening.</div></div>
+<div class="clip" data-start="0" data-duration="10" style="position:absolute;inset:0;z-index:20;"><div class="seg" style="left:40px;width:300px;"><div id="seg0" class="segf"></div></div><div class="seg" style="left:380px;width:300px;"><div id="seg1" class="segf"></div></div><div class="seg" style="left:720px;width:300px;"><div id="seg2" class="segf"></div></div></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#s1-img",{scale:1.12},{scale:1.26,duration:3.33,ease:"none"},0.00);
+tl.fromTo("#s1-w",{opacity:0,scale:1.7},{opacity:1,scale:1,duration:0.55,ease:"power3.out"},0.35);
+tl.fromTo("#s1-p",{opacity:0,y:22},{opacity:1,y:0,duration:0.50,ease:"power2.out"},0.90);
+tl.fromTo("#s1-hook",{opacity:0,y:0},{opacity:1,y:0,duration:0.50,ease:"power2.out"},0.10);
+tl.fromTo("#s2-img",{scale:1.12},{scale:1.26,duration:3.33,ease:"none"},3.33);
+tl.fromTo("#s2-w",{opacity:0,scale:1.7},{opacity:1,scale:1,duration:0.55,ease:"power3.out"},3.68);
+tl.fromTo("#s2-p",{opacity:0,y:22},{opacity:1,y:0,duration:0.50,ease:"power2.out"},4.23);
+tl.fromTo("#s2-hook",{opacity:0,y:0},{opacity:1,y:0,duration:0.50,ease:"power2.out"},3.43);
+tl.fromTo("#s3-img",{scale:1.12},{scale:1.26,duration:3.34,ease:"none"},6.66);
+tl.fromTo("#s3-w",{opacity:0,scale:1.7},{opacity:1,scale:1,duration:0.55,ease:"power3.out"},7.01);
+tl.fromTo("#s3-p",{opacity:0,y:22},{opacity:1,y:0,duration:0.50,ease:"power2.out"},7.56);
+tl.fromTo("#s3-hook",{opacity:0,y:0},{opacity:1,y:0,duration:0.50,ease:"power2.out"},6.76);
+tl.fromTo("#seg0",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:3.33,ease:"none"},0.00);
+tl.fromTo("#seg1",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:3.33,ease:"none"},3.33);
+tl.fromTo("#seg2",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:3.33,ease:"none"},6.66);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

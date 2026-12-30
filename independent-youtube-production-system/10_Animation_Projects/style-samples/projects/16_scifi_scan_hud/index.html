@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><script src="assets/gsap.min.js"></script>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,serif;}
+.scene{position:absolute;inset:0;overflow:hidden;}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.ov{position:absolute;inset:0;}
+.lab{position:absolute;font-family:Arial,Helvetica,sans-serif;}
+
+    .hudimg{filter:brightness(.72) saturate(1.05) hue-rotate(8deg);}
+    .gridov{position:absolute;inset:0;background-image:linear-gradient(rgba(80,220,255,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(80,220,255,.10) 1px,transparent 1px);background-size:96px 96px;z-index:5;}
+    .scan{position:absolute;left:0;right:0;height:90px;background:linear-gradient(180deg,transparent,rgba(110,235,255,.28),transparent);z-index:6;}
+    .cor{position:absolute;width:90px;height:90px;border:5px solid #7ce8ff;z-index:7;}
+    .data{font-family:'Courier New',monospace;color:#9fefff;font-size:27px;line-height:1.55;z-index:8;text-shadow:0 0 12px rgba(80,220,255,.6);}
+    .ret{position:absolute;width:300px;height:300px;border:4px dashed #7ce8ff;border-radius:50%;z-index:7;}
+    .ht{left:0;right:0;top:44px;text-align:center;font-family:'Courier New',monospace;font-size:30px;letter-spacing:.4em;color:#9fefff;z-index:9;}
+    </style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12.00" data-width="1920" data-height="1080">
+<div id="s1" class="scene clip" data-start="0.00" data-duration="4.00"><img id="s1-img" class="ph hudimg" src="assets/img/IMG-O_drowned_island.jpg"><div class="gridov"></div><div class="cor" style="left:36px;top:36px;border-right:none;border-bottom:none;"></div><div class="cor" style="right:36px;top:36px;border-left:none;border-bottom:none;"></div><div class="cor" style="left:36px;bottom:36px;border-right:none;border-top:none;"></div><div class="cor" style="right:36px;bottom:36px;border-left:none;border-top:none;"></div><div class="ov" style="background:linear-gradient(180deg,rgba(5,6,8,.28) 0%,rgba(5,6,8,0) 38%,rgba(5,6,8,.62) 100%);background:linear-gradient(90deg,rgba(0,40,55,.55),transparent 55%);"></div><div id="s1-ret" class="ret" style="right:180px;top:330px;"></div><div id="s1-d1" class="lab data" style="left:70px;top:300px;">TARGET: SKULL ISLAND<br>STORM CELL: PERMANENT<br>SIGNAL: DEGRADING</div><div id="s1-d2" class="lab data" style="left:70px;bottom:110px;font-size:22px;">LAT — · LON — · AUTO-SCAN</div></div>
+<div id="s2" class="scene clip" data-start="4.00" data-duration="4.00"><img id="s2-img" class="ph hudimg" src="assets/img/IMG-Q_hollow_earth.jpg"><div class="gridov"></div><div class="cor" style="left:36px;top:36px;border-right:none;border-bottom:none;"></div><div class="cor" style="right:36px;top:36px;border-left:none;border-bottom:none;"></div><div class="cor" style="left:36px;bottom:36px;border-right:none;border-top:none;"></div><div class="cor" style="right:36px;bottom:36px;border-left:none;border-top:none;"></div><div class="ov" style="background:linear-gradient(180deg,rgba(5,6,8,.28) 0%,rgba(5,6,8,0) 38%,rgba(5,6,8,.62) 100%);background:linear-gradient(90deg,rgba(0,40,55,.55),transparent 55%);"></div><div id="s2-ret" class="ret" style="right:180px;top:330px;"></div><div id="s2-d1" class="lab data" style="left:70px;top:300px;">DEPTH: HOLLOW EARTH<br>ACCESS: GUARDIAN PRESENT<br>ROUTE: DESCENT</div><div id="s2-d2" class="lab data" style="left:70px;bottom:110px;font-size:22px;">LAT — · LON — · AUTO-SCAN</div></div>
+<div id="s3" class="scene clip" data-start="8.00" data-duration="4.00"><img id="s3-img" class="ph hudimg" src="assets/img/IMG-P_biodome.jpg"><div class="gridov"></div><div class="cor" style="left:36px;top:36px;border-right:none;border-bottom:none;"></div><div class="cor" style="right:36px;top:36px;border-left:none;border-bottom:none;"></div><div class="cor" style="left:36px;bottom:36px;border-right:none;border-top:none;"></div><div class="cor" style="right:36px;bottom:36px;border-left:none;border-top:none;"></div><div class="ov" style="background:linear-gradient(180deg,rgba(5,6,8,.28) 0%,rgba(5,6,8,0) 38%,rgba(5,6,8,.62) 100%);background:linear-gradient(90deg,rgba(0,40,55,.55),transparent 55%);"></div><div id="s3-ret" class="ret" style="right:180px;top:330px;"></div><div id="s3-d1" class="lab data" style="left:70px;top:300px;">CONTAINMENT: DOME 01<br>SUBJECT: EXILE<br>STATUS: LISTENING</div><div id="s3-d2" class="lab data" style="left:70px;bottom:110px;font-size:22px;">LAT — · LON — · AUTO-SCAN</div></div>
+<div id="scan" class="scan clip" data-start="0" data-duration="12" style="z-index:6;"></div>
+<div id="ht" class="lab ht clip" data-start="0" data-duration="12">MYTHIC ARCHIVES // FIELD SCAN</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#s1-img",{scale:1.08},{scale:1.18,duration:4.00,ease:"none"},0.00);
+tl.fromTo("#s1-ret",{rotation:0},{rotation:180,duration:4,ease:"none"},0.00);
+tl.fromTo("#s1-d1",{opacity:0,y:10},{opacity:1,y:0,duration:0.50,ease:"power2.out"},0.40);
+tl.fromTo("#s1-d2",{opacity:0,y:10},{opacity:1,y:0,duration:0.50,ease:"power2.out"},1.20);
+tl.fromTo("#s2-img",{scale:1.08},{scale:1.18,duration:4.00,ease:"none"},4.00);
+tl.fromTo("#s2-ret",{rotation:0},{rotation:180,duration:4,ease:"none"},4.00);
+tl.fromTo("#s2-d1",{opacity:0,y:10},{opacity:1,y:0,duration:0.50,ease:"power2.out"},4.40);
+tl.fromTo("#s2-d2",{opacity:0,y:10},{opacity:1,y:0,duration:0.50,ease:"power2.out"},5.20);
+tl.fromTo("#s3-img",{scale:1.08},{scale:1.18,duration:4.00,ease:"none"},8.00);
+tl.fromTo("#s3-ret",{rotation:0},{rotation:180,duration:4,ease:"none"},8.00);
+tl.fromTo("#s3-d1",{opacity:0,y:10},{opacity:1,y:0,duration:0.50,ease:"power2.out"},8.40);
+tl.fromTo("#s3-d2",{opacity:0,y:10},{opacity:1,y:0,duration:0.50,ease:"power2.out"},9.20);
+tl.fromTo("#scan",{y:-120},{y:1180,duration:3.0,ease:"sine.inOut",yoyo:true,repeat:3},0);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><script src="assets/gsap.min.js"></script>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,serif;}
+.scene{position:absolute;inset:0;overflow:hidden;}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.ov{position:absolute;inset:0;}
+.lab{position:absolute;font-family:Arial,Helvetica,sans-serif;}
+
+    .bgmg{position:absolute;inset:0;background:#0c1220;background-image:linear-gradient(rgba(120,160,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(120,160,255,.07) 1px,transparent 1px);background-size:80px 80px;}
+    .wipe{position:absolute;top:0;bottom:0;background:#132238;z-index:2;}
+    .stat{position:absolute;width:440px;background:#101a2c;border-top:6px solid #C59A45;padding:30px 34px;z-index:5;}
+    .stat .n{font-family:Arial;font-weight:bold;font-size:84px;color:#F2D28A;}
+    .stat .t{font-family:Arial;font-size:26px;color:#cfe0f2;letter-spacing:.14em;margin-top:8px;}
+    .bar{height:14px;background:#26456e;margin-top:20px;position:relative;}
+    .barf{position:absolute;left:0;top:0;height:100%;background:#4f9dd8;}
+    .mttl{left:0;right:0;top:80px;text-align:center;font-family:Arial;font-weight:bold;font-size:40px;letter-spacing:.3em;color:#F5F1E8;z-index:6;}
+    </style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="11.00" data-width="1920" data-height="1080">
+<div class="scene clip" data-start="0" data-duration="11"><div class="bgmg"></div><div id="wipe0" class="wipe" style="left:0px;width:640px;"></div><div id="wipe1" class="wipe" style="left:640px;width:640px;"></div><div id="wipe2" class="wipe" style="left:1280px;width:640px;"></div><div id="mttl" class="lab mttl">SKULL ISLAND — BY THE NUMBERS</div><div id="st0" class="stat" style="left:110px;top:330px;opacity:0;"><div class="n">1973</div><div class="t">THE EXPEDITION</div><div class="bar"><div id="bf0" class="barf"></div></div></div><div id="st1" class="stat" style="left:690px;top:330px;opacity:0;"><div class="n">100 FT</div><div class="t">THE GUARDIAN</div><div class="bar"><div id="bf1" class="barf"></div></div></div><div id="st2" class="stat" style="left:1270px;top:330px;opacity:0;"><div class="n">30 YRS</div><div class="t">MARLOW WAITED</div><div class="bar"><div id="bf2" class="barf"></div></div></div><svg width="340" height="340" viewBox="0 0 340 340" style="position:absolute;right:120px;top:640px;z-index:5;"><circle cx="170" cy="170" r="130" fill="none" stroke="#4f9dd8" stroke-width="5" pathLength="100" style="stroke-dasharray:100 100;stroke-dashoffset:100;" id="mgc"/><circle cx="170" cy="170" r="14" fill="#C59A45"/></svg><div id="msrc" class="lab" style="left:0;right:0;bottom:52px;text-align:center;font-family:Arial;font-size:22px;color:#7d93ad;z-index:6;">FILM CANON 2017–2021 · SAMPLE GRAPHIC</div></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#mttl",{opacity:0,y:14},{opacity:1,y:0,duration:0.80,ease:"power2.out"},0.40);
+tl.fromTo("#wipe0",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:0.6,ease:"power3.inOut"},0.60);
+tl.fromTo("#wipe1",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:0.6,ease:"power3.inOut"},0.95);
+tl.fromTo("#wipe2",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:0.6,ease:"power3.inOut"},1.30);
+tl.fromTo("#st0",{opacity:0,y:70},{opacity:1,y:0,duration:0.7,ease:"power3.out"},1.80);
+tl.fromTo("#bf0",{scaleX:0,transformOrigin:"left"},{scaleX:0.72,duration:1.0,ease:"power2.out"},2.10);
+tl.fromTo("#st1",{opacity:0,y:70},{opacity:1,y:0,duration:0.7,ease:"power3.out"},3.40);
+tl.fromTo("#bf1",{scaleX:0,transformOrigin:"left"},{scaleX:0.88,duration:1.0,ease:"power2.out"},3.70);
+tl.fromTo("#st2",{opacity:0,y:70},{opacity:1,y:0,duration:0.7,ease:"power3.out"},5.00);
+tl.fromTo("#bf2",{scaleX:0,transformOrigin:"left"},{scaleX:0.55,duration:1.0,ease:"power2.out"},5.30);
+tl.to("#mgc",{strokeDashoffset:0,duration:1.6,ease:"power2.inOut"},6.4);
+tl.fromTo("#msrc",{opacity:0,y:10},{opacity:1,y:0,duration:0.80,ease:"power2.out"},8.40);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

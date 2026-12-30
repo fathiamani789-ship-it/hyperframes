@@ -7,3 +7,5 @@
 **/node_modules/
 !10_Animation_Projects/MA-J106/project/*/compositions/
 !10_Animation_Projects/MA-J106/project/*/compositions/**
+10_Animation_Projects/style-samples/out/
+10_Animation_Projects/style-samples/projects/*/assets/

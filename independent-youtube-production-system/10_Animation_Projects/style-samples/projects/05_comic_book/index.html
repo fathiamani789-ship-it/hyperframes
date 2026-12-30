@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><script src="assets/gsap.min.js"></script>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,serif;}
+.scene{position:absolute;inset:0;overflow:hidden;}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.ov{position:absolute;inset:0;}
+.lab{position:absolute;font-family:Arial,Helvetica,sans-serif;}
+
+    .panel{position:absolute;inset:56px;border:12px solid #0d0d0d;overflow:hidden;background:#000;}
+    .halftone{position:absolute;inset:0;background-image:radial-gradient(rgba(0,0,0,.28) 2.4px,transparent 3.2px);background-size:15px 15px;z-index:4;mix-blend-mode:multiply;}
+    .burst{position:absolute;width:430px;height:430px;background:#F2D28A;z-index:6;
+      clip-path:polygon(50% 0%,61% 12%,76% 4%,80% 20%,96% 18%,92% 34%,100% 44%,90% 56%,99% 69%,84% 74%,86% 90%,70% 88%,66% 100%,53% 90%,38% 100%,34% 86%,17% 92%,16% 76%,0% 74%,8% 60%,0% 46%,14% 40%,8% 24%,25% 26%,28% 10%,42% 16%);}
+    .burst span{position:absolute;left:0;right:0;top:165px;text-align:center;font-family:Arial;font-weight:bold;font-size:52px;color:#a51f14;}
+    .capbox{position:absolute;left:96px;bottom:96px;max-width:760px;background:#fff8dc;border:6px solid #0d0d0d;padding:16px 22px;font-family:Arial;font-size:31px;font-weight:bold;color:#111;z-index:6;}
+    </style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="14.00" data-width="1920" data-height="1080">
+<div id="s1" class="scene clip" data-start="0.00" data-duration="3.5"><div class="panel"><img id="s1-img" class="ph" src="assets/img/IMG-L_kong_vs_devil.jpg" style="filter:saturate(1.45) contrast(1.12);"></div><div class="halftone"></div><div id="s1-b" class="burst" style="right:60px;top:30px;opacity:0;"><span>ROAR!</span></div><div id="s1-c" class="capbox" style="opacity:0;">Kong fought the devil in the shallows.</div></div>
+<div id="s2" class="scene clip" data-start="3.50" data-duration="3.5"><div class="panel"><img id="s2-img" class="ph" src="assets/img/IMG-K_skull_devil_lake.jpg" style="filter:saturate(1.45) contrast(1.12);"></div><div class="halftone"></div><div id="s2-b" class="burst" style="right:60px;top:30px;opacity:0;"><span>1973!</span></div><div id="s2-c" class="capbox" style="opacity:0;">Then the lake erupted.</div></div>
+<div id="s3" class="scene clip" data-start="7.00" data-duration="3.5"><div class="panel"><img id="s3-img" class="ph" src="assets/img/IMG-E_kong_silhouette.jpg" style="filter:saturate(1.45) contrast(1.12);"></div><div class="halftone"></div><div id="s3-b" class="burst" style="right:60px;top:30px;opacity:0;"><span>100 FT!</span></div><div id="s3-c" class="capbox" style="opacity:0;">Something much bigger noticed them.</div></div>
+<div id="s4" class="scene clip" data-start="10.50" data-duration="3.5"><div class="panel"><img id="s4-img" class="ph" src="assets/img/IMG-J_helicopters.jpg" style="filter:saturate(1.45) contrast(1.12);"></div><div class="halftone"></div><div id="s4-b" class="burst" style="right:60px;top:30px;opacity:0;"><span>WHIRRR!</span></div><div id="s4-c" class="capbox" style="opacity:0;">Every helicopter came down.</div></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#s1-img",{scale:1.08},{scale:1.2,duration:3.50,ease:"none"},0.00);
+tl.fromTo("#s1-b",{opacity:0,scale:0.2,rotation:-24},{opacity:1,scale:1,rotation:-8,duration:0.45,ease:"back.out(2.2)"},0.70);
+tl.fromTo("#s1-c",{opacity:0,y:26},{opacity:1,y:0,duration:0.40,ease:"power2.out"},1.10);
+tl.fromTo("#s2-img",{scale:1.08},{scale:1.2,duration:3.50,ease:"none"},3.50);
+tl.fromTo("#s2-b",{opacity:0,scale:0.2,rotation:-24},{opacity:1,scale:1,rotation:-8,duration:0.45,ease:"back.out(2.2)"},4.20);
+tl.fromTo("#s2-c",{opacity:0,y:26},{opacity:1,y:0,duration:0.40,ease:"power2.out"},4.60);
+tl.fromTo("#s3-img",{scale:1.08},{scale:1.2,duration:3.50,ease:"none"},7.00);
+tl.fromTo("#s3-b",{opacity:0,scale:0.2,rotation:-24},{opacity:1,scale:1,rotation:-8,duration:0.45,ease:"back.out(2.2)"},7.70);
+tl.fromTo("#s3-c",{opacity:0,y:26},{opacity:1,y:0,duration:0.40,ease:"power2.out"},8.10);
+tl.fromTo("#s4-img",{scale:1.08},{scale:1.2,duration:3.50,ease:"none"},10.50);
+tl.fromTo("#s4-b",{opacity:0,scale:0.2,rotation:-24},{opacity:1,scale:1,rotation:-8,duration:0.45,ease:"back.out(2.2)"},11.20);
+tl.fromTo("#s4-c",{opacity:0,y:26},{opacity:1,y:0,duration:0.40,ease:"power2.out"},11.60);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

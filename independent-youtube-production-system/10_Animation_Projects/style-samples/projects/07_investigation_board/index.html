@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><script src="assets/gsap.min.js"></script>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#0B0D12;font-family:Georgia,serif;}
+.scene{position:absolute;inset:0;overflow:hidden;}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.ov{position:absolute;inset:0;}
+.lab{position:absolute;font-family:Arial,Helvetica,sans-serif;}
+
+    .board{position:absolute;inset:0;background:#232620;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:64px 64px;}
+    .photo{position:absolute;width:480px;background:#efe9da;padding:12px 12px 46px;box-shadow:0 18px 40px rgba(0,0,0,.55);z-index:5;}
+    .photo img{width:100%;height:270px;object-fit:cover;display:block;}
+    .photo .t{font-family:'Courier New',monospace;font-size:21px;color:#222;text-align:center;margin-top:10px;}
+    .pin{position:absolute;left:50%;top:-12px;margin-left:-11px;width:22px;height:22px;border-radius:50%;background:#b3231b;border:3px solid #6d130d;z-index:9;}
+    .stamp{position:absolute;right:120px;bottom:110px;border:6px solid #b3231b;color:#e0483c;font-family:Arial;font-weight:bold;font-size:44px;letter-spacing:.22em;padding:14px 26px;transform:rotate(-9deg);z-index:10;opacity:0;}
+    .bttl{left:0;right:0;top:56px;text-align:center;font-family:'Courier New',monospace;font-size:34px;letter-spacing:.3em;color:#e8e2d2;z-index:9;}
+    </style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="14.00" data-width="1920" data-height="1080">
+<div class="scene clip" data-start="0" data-duration="14"><div class="board"></div><div id="bttl" class="lab bttl">SKULL ISLAND — THE FILE</div><svg width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;inset:0;z-index:7;"><path id="str1" d="M330 320 L940 290 L1540 330 L1750 700 L660 740 Z" fill="none" stroke="#d8402e" stroke-width="4" pathLength="100" style="stroke-dasharray:100 100;stroke-dashoffset:100;"/><path id="str2" d="M940 290 L660 740" fill="none" stroke="#d8402e" stroke-width="3" pathLength="100" style="stroke-dasharray:100 100;stroke-dashoffset:100;"/></svg><div id="p1" class="photo" style="left:90px;top:180px;opacity:0;"><div class="pin"></div><img src="assets/img/IMG-C_dossier_plate.jpg"><div class="t">EXHIBIT 01 — THE DOSSIER</div></div><div id="p2" class="photo" style="left:700px;top:150px;opacity:0;"><div class="pin"></div><img src="assets/img/IMG-D_beach_1944.jpg"><div class="t">EXHIBIT 02 — 1944 BEACH</div></div><div id="p3" class="photo" style="left:1300px;top:190px;opacity:0;"><div class="pin"></div><img src="assets/img/IMG-M_cave_paintings.jpg"><div class="t">EXHIBIT 03 — CAVE PAINTINGS</div></div><div id="p4" class="photo" style="left:420px;top:600px;opacity:0;"><div class="pin"></div><img src="assets/img/IMG-N_outpost.jpg"><div class="t">EXHIBIT 04 — OUTPOST 33 (SILENT)</div></div><div id="stamp" class="stamp">CASE OPEN</div></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#bttl",{opacity:0,y:8},{opacity:1,y:0,duration:0.70,ease:"power2.out"},0.30);
+tl.fromTo("#p1",{opacity:0,y:-260,rotation:-12},{opacity:1,y:0,rotation:-4,duration:0.8,ease:"power2.out"},0.80);
+tl.fromTo("#p2",{opacity:0,y:-260,rotation:-5},{opacity:1,y:0,rotation:3,duration:0.8,ease:"power2.out"},3.00);
+tl.fromTo("#p3",{opacity:0,y:-260,rotation:-10},{opacity:1,y:0,rotation:-2,duration:0.8,ease:"power2.out"},5.20);
+tl.fromTo("#p4",{opacity:0,y:-260,rotation:-6},{opacity:1,y:0,rotation:2,duration:0.8,ease:"power2.out"},7.40);
+tl.to("#str1",{strokeDashoffset:0,duration:3.2,ease:"power2.inOut"},2.2);
+tl.to("#str2",{strokeDashoffset:0,duration:1.6,ease:"power2.inOut"},4.6);
+tl.fromTo("#stamp",{opacity:0,scale:2.4},{opacity:1,scale:1,duration:0.35,ease:"power4.in"},10.2);
+tl.to("#stamp",{opacity:1,duration:0.1},10.6);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
