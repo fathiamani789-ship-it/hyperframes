@@ -124,3 +124,33 @@ timeline scrubber (623.233→627.933 s). 128 synthesized SFX cues (peaks ≤ −
 - Owner review preview: `MA-J201_TheDeathOfDragons_v2_PREVIEW_720p.mp4` (35,931,301 B,
   MD5 `6ee188e9042c73b4349a52e8b581f56f`, Drive `1CD_Gek03jMMiZ9Rm9sMe0Mokz5GLnVUr`) —
   playback-only downscale of the master; publish from the CRF17 master chunks.
+
+## v3 QC record (2026-12-31) — alignment rebuild
+
+- Owner rejected v2: captions/visuals not aligning with narration. Root cause MEASURED:
+  v1/v2 timings were char-proportional estimates (v2 captions.srt vs real audio pauses:
+  median boundary error 0.36 s, p90 0.86 s, max 1.36 s; anchors up to +0.84 s late).
+- Fix: `align_narration.py` force-aligns 318 sentence boundaries to measured audio pauses
+  (silencedetect −42 dB/50 ms, DP monotonic match; 296 snapped to real pauses, 22 interpolated;
+  1,498 word times warped around internal pauses ≥0.15 s). Output `project_v3_time/aligned.json`.
+  Scene cuts snap to aligned sentence starts; captions are karaoke word-reveal at aligned word
+  starts; counter (start 291.706 s landed 294.315 s), stamps (466.771 s / 517.310 s), timeline
+  (622.53 s) anchor to aligned word times; overlay labels anchor to their spoken sentences;
+  camera/transition amplitudes +~40% vs v2. `hyperframes check` part1: 0 errors.
+- Proof renders (/tmp/v3test) + final-render frame checks PASS: counter mid-count (17) on spoken
+  "Twenty.", karaoke gold word mid-sentence ("dragon", "theory.", "stop"), both stamps landed,
+  timeline running at 625.3 s.
+- Renders CRF17: part1 290,194,955 B MD5 `a73bfe07bd7ecab01accc2d8f1f4c211` (27m33s);
+  part2 500,188,528 B MD5 `5d2f5c1803f7fec4d9c49d40184285cf` (48m13s);
+  part3 169,939,254 B MD5 `0522955c08a1bc2d2302f30010311f86` (15m12s).
+- Master `MA-J201_TheDeathOfDragons_v3_MASTER.mp4`: 959,568,215 B,
+  MD5 `515fee64b3ce744d9bc0dc7c1e2a9868`; 20,212 frames exact (6249+10200+3763);
+  full decode 0 errors; freezedetect ZERO windows >2 s; joins at 208.3 s / 548.3 s
+  verified distinct frames; loudness integrated −20.1 LUFS, true peak −2.65 dBTP;
+  SFX bus peak −3.1 dBFS (128 cues, `sfx/cue_sheet_v3.md`).
+- Drive `13_Final_Exports`: 24 v3 files listed and size-verified — master chunks .00–.09,
+  part1 .00–.02, part2 .00–.05, part3 .00–.01, captions `1FrE8GTkfs1R2Ibz3eiCDei31Axg9VRR-`,
+  README `1ZBGjiN0Mquh9V_ycERkIBUm7b0WAbw_h`. Preview `MA-J201_TheDeathOfDragons_v3_PREVIEW_720p.mp4`
+  (39,337,189 B, MD5 `8698e9e84711311175d391be5c651586`, Drive `1YikqFmAd2aTlMwQeYpfd_qenzMlW_G2h`) —
+  playback-only 720p; publish from the CRF17 master chunks. v1/v2 masters retained on Drive.
+- PENDING OWNER: approve v3; title/thumbnail; YouTube upload + AI-content disclosure.
