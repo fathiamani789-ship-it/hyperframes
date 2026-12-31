@@ -1,0 +1,10842 @@
+{
+ "units": [
+  {
+   "key": "b0",
+   "start": 0.0,
+   "end": 31.582
+  },
+  {
+   "key": "b1",
+   "start": 31.582,
+   "end": 67.082
+  },
+  {
+   "key": "b2a",
+   "start": 67.082,
+   "end": 170.005
+  },
+  {
+   "key": "b2b",
+   "start": 170.005,
+   "end": 208.3
+  },
+  {
+   "key": "b3a",
+   "start": 208.3,
+   "end": 321.907
+  },
+  {
+   "key": "b3b",
+   "start": 321.907,
+   "end": 345.051
+  },
+  {
+   "key": "b4",
+   "start": 345.051,
+   "end": 430.237
+  },
+  {
+   "key": "b5a",
+   "start": 430.237,
+   "end": 535.327
+  },
+  {
+   "key": "b5b",
+   "start": 535.327,
+   "end": 548.284
+  },
+  {
+   "key": "b6a",
+   "start": 548.284,
+   "end": 656.562
+  },
+  {
+   "key": "b6b",
+   "start": 656.562,
+   "end": 668.709
+  }
+ ],
+ "total": 668.709,
+ "sentences": [
+  {
+   "text": "Dragons never stop growing.",
+   "unit": "b0",
+   "start": 0.0,
+   "end": 2.205,
+   "speech_start": 0.0,
+   "speech_end": 1.731,
+   "words": [
+    {
+     "t": "Dragons",
+     "start": 0.0,
+     "end": 0.496
+    },
+    {
+     "t": "never",
+     "start": 0.496,
+     "end": 0.968
+    },
+    {
+     "t": "stop",
+     "start": 0.968,
+     "end": 1.223
+    },
+    {
+     "t": "growing.",
+     "start": 1.223,
+     "end": 1.731
+    }
+   ]
+  },
+  {
+   "text": "Feed a dragon.",
+   "unit": "b0",
+   "start": 2.205,
+   "end": 3.31,
+   "speech_start": 2.205,
+   "speech_end": 2.993,
+   "words": [
+    {
+     "t": "Feed",
+     "start": 2.205,
+     "end": 2.412
+    },
+    {
+     "t": "a",
+     "start": 2.412,
+     "end": 2.589
+    },
+    {
+     "t": "dragon.",
+     "start": 2.589,
+     "end": 2.993
+    }
+   ]
+  },
+  {
+   "text": "Free it.",
+   "unit": "b0",
+   "start": 3.31,
+   "end": 4.252,
+   "speech_start": 3.31,
+   "speech_end": 3.81,
+   "words": [
+    {
+     "t": "Free",
+     "start": 3.31,
+     "end": 3.566
+    },
+    {
+     "t": "it.",
+     "start": 3.566,
+     "end": 3.81
+    }
+   ]
+  },
+  {
+   "text": "It grows for life.",
+   "unit": "b0",
+   "start": 4.252,
+   "end": 5.605,
+   "speech_start": 4.252,
+   "speech_end": 5.265,
+   "words": [
+    {
+     "t": "It",
+     "start": 4.252,
+     "end": 4.483
+    },
+    {
+     "t": "grows",
+     "start": 4.483,
+     "end": 4.752
+    },
+    {
+     "t": "for",
+     "start": 4.752,
+     "end": 4.996
+    },
+    {
+     "t": "life.",
+     "start": 4.996,
+     "end": 5.265
+    }
+   ]
+  },
+  {
+   "text": "That is the rule.",
+   "unit": "b0",
+   "start": 5.605,
+   "end": 6.818,
+   "speech_start": 5.605,
+   "speech_end": 6.375,
+   "words": [
+    {
+     "t": "That",
+     "start": 5.605,
+     "end": 5.802
+    },
+    {
+     "t": "is",
+     "start": 5.802,
+     "end": 5.98
+    },
+    {
+     "t": "the",
+     "start": 5.98,
+     "end": 6.168
+    },
+    {
+     "t": "rule.",
+     "start": 6.168,
+     "end": 6.375
+    }
+   ]
+  },
+  {
+   "text": "No exceptions.",
+   "unit": "b0",
+   "start": 6.818,
+   "end": 8.108,
+   "speech_start": 6.818,
+   "speech_end": 7.707,
+   "words": [
+    {
+     "t": "No",
+     "start": 6.818,
+     "end": 7.027
+    },
+    {
+     "t": "exceptions.",
+     "start": 7.027,
+     "end": 7.707
+    }
+   ]
+  },
+  {
+   "text": "So explain the last dragon.",
+   "unit": "b0",
+   "start": 8.108,
+   "end": 10.081,
+   "speech_start": 8.108,
+   "speech_end": 9.779,
+   "words": [
+    {
+     "t": "So",
+     "start": 8.108,
+     "end": 8.331
+    },
+    {
+     "t": "explain",
+     "start": 8.331,
+     "end": 8.814
+    },
+    {
+     "t": "the",
+     "start": 8.814,
+     "end": 9.049
+    },
+    {
+     "t": "last",
+     "start": 9.049,
+     "end": 9.296
+    },
+    {
+     "t": "dragon.",
+     "start": 9.296,
+     "end": 9.779
+    }
+   ]
+  },
+  {
+   "text": "In 153 AC, it died in King's Landing.",
+   "unit": "b0",
+   "start": 10.081,
+   "end": 12.176,
+   "speech_start": 10.081,
+   "speech_end": 11.861,
+   "words": [
+    {
+     "t": "In",
+     "start": 10.081,
+     "end": 10.207
+    },
+    {
+     "t": "153",
+     "start": 10.207,
+     "end": 10.903
+    },
+    {
+     "t": "AC,",
+     "start": 10.903,
+     "end": 11.036
+    },
+    {
+     "t": "it",
+     "start": 11.036,
+     "end": 11.162
+    },
+    {
+     "t": "died",
+     "start": 11.162,
+     "end": 11.302
+    },
+    {
+     "t": "in",
+     "start": 11.302,
+     "end": 11.428
+    },
+    {
+     "t": "King's",
+     "start": 11.428,
+     "end": 11.581
+    },
+    {
+     "t": "Landing.",
+     "start": 11.581,
+     "end": 11.861
+    }
+   ]
+  },
+  {
+   "text": "Small.",
+   "unit": "b0",
+   "start": 12.176,
+   "end": 12.961,
+   "speech_start": 12.176,
+   "speech_end": 12.781,
+   "words": [
+    {
+     "t": "Small.",
+     "start": 12.176,
+     "end": 12.781
+    }
+   ]
+  },
+  {
+   "text": "Sickly.",
+   "unit": "b0",
+   "start": 12.961,
+   "end": 13.878,
+   "speech_start": 12.961,
+   "speech_end": 13.581,
+   "words": [
+    {
+     "t": "Sickly.",
+     "start": 12.961,
+     "end": 13.581
+    }
+   ]
+  },
+  {
+   "text": "Wings withered.",
+   "unit": "b0",
+   "start": 13.878,
+   "end": 14.751,
+   "speech_start": 13.878,
+   "speech_end": 14.361,
+   "words": [
+    {
+     "t": "Wings",
+     "start": 13.878,
+     "end": 14.007
+    },
+    {
+     "t": "withered.",
+     "start": 14.007,
+     "end": 14.361
+    }
+   ]
+  },
+  {
+   "text": "People said it was no bigger than a cat.",
+   "unit": "b0",
+   "start": 14.751,
+   "end": 17.02,
+   "speech_start": 14.751,
+   "speech_end": 16.603,
+   "words": [
+    {
+     "t": "People",
+     "start": 14.751,
+     "end": 14.893
+    },
+    {
+     "t": "said",
+     "start": 14.893,
+     "end": 15.022
+    },
+    {
+     "t": "it",
+     "start": 15.022,
+     "end": 15.138
+    },
+    {
+     "t": "was",
+     "start": 15.138,
+     "end": 15.261
+    },
+    {
+     "t": "no",
+     "start": 15.805,
+     "end": 15.932
+    },
+    {
+     "t": "bigger",
+     "start": 15.932,
+     "end": 16.2
+    },
+    {
+     "t": "than",
+     "start": 16.2,
+     "end": 16.341
+    },
+    {
+     "t": "a",
+     "start": 16.341,
+     "end": 16.462
+    },
+    {
+     "t": "cat.",
+     "start": 16.462,
+     "end": 16.603
+    }
+   ]
+  },
+  {
+   "text": "No dragon would ever cross that sky again.",
+   "unit": "b0",
+   "start": 17.02,
+   "end": 20.553,
+   "speech_start": 17.02,
+   "speech_end": 20.373,
+   "words": [
+    {
+     "t": "No",
+     "start": 17.02,
+     "end": 17.261
+    },
+    {
+     "t": "dragon",
+     "start": 17.261,
+     "end": 17.767
+    },
+    {
+     "t": "would",
+     "start": 17.767,
+     "end": 18.046
+    },
+    {
+     "t": "ever",
+     "start": 18.046,
+     "end": 18.526
+    },
+    {
+     "t": "cross",
+     "start": 18.526,
+     "end": 18.805
+    },
+    {
+     "t": "that",
+     "start": 19.26,
+     "end": 19.548
+    },
+    {
+     "t": "sky",
+     "start": 19.548,
+     "end": 19.823
+    },
+    {
+     "t": "again.",
+     "start": 19.823,
+     "end": 20.373
+    }
+   ]
+  },
+  {
+   "text": "A creature built to grow forever ended tiny.",
+   "unit": "b0",
+   "start": 20.553,
+   "end": 24.253,
+   "speech_start": 20.553,
+   "speech_end": 24.193,
+   "words": [
+    {
+     "t": "A",
+     "start": 20.553,
+     "end": 20.752
+    },
+    {
+     "t": "creature",
+     "start": 20.752,
+     "end": 21.219
+    },
+    {
+     "t": "built",
+     "start": 21.219,
+     "end": 21.463
+    },
+    {
+     "t": "to",
+     "start": 21.463,
+     "end": 21.674
+    },
+    {
+     "t": "grow",
+     "start": 22.097,
+     "end": 22.379
+    },
+    {
+     "t": "forever",
+     "start": 22.379,
+     "end": 23.155
+    },
+    {
+     "t": "ended",
+     "start": 23.155,
+     "end": 23.677
+    },
+    {
+     "t": "tiny.",
+     "start": 23.857,
+     "end": 24.193
+    }
+   ]
+  },
+  {
+   "text": "This is not the death of one dragon.",
+   "unit": "b0",
+   "start": 24.253,
+   "end": 27.126,
+   "speech_start": 24.253,
+   "speech_end": 26.809,
+   "words": [
+    {
+     "t": "This",
+     "start": 24.253,
+     "end": 24.492
+    },
+    {
+     "t": "is",
+     "start": 24.492,
+     "end": 24.707
+    },
+    {
+     "t": "not",
+     "start": 25.134,
+     "end": 25.37
+    },
+    {
+     "t": "the",
+     "start": 25.37,
+     "end": 25.606
+    },
+    {
+     "t": "death",
+     "start": 25.606,
+     "end": 25.866
+    },
+    {
+     "t": "of",
+     "start": 25.866,
+     "end": 26.09
+    },
+    {
+     "t": "one",
+     "start": 26.09,
+     "end": 26.326
+    },
+    {
+     "t": "dragon.",
+     "start": 26.326,
+     "end": 26.809
+    }
+   ]
+  },
+  {
+   "text": "It is the unmaking of a species.",
+   "unit": "b0",
+   "start": 27.126,
+   "end": 29.356,
+   "speech_start": 27.126,
+   "speech_end": 28.906,
+   "words": [
+    {
+     "t": "It",
+     "start": 27.126,
+     "end": 27.299
+    },
+    {
+     "t": "is",
+     "start": 27.299,
+     "end": 27.471
+    },
+    {
+     "t": "the",
+     "start": 27.471,
+     "end": 27.653
+    },
+    {
+     "t": "unmaking",
+     "start": 27.653,
+     "end": 28.189
+    },
+    {
+     "t": "of",
+     "start": 28.189,
+     "end": 28.361
+    },
+    {
+     "t": "a",
+     "start": 28.361,
+     "end": 28.524
+    },
+    {
+     "t": "species.",
+     "start": 28.524,
+     "end": 28.906
+    }
+   ]
+  },
+  {
+   "text": "And five suspects are waiting.",
+   "unit": "b0",
+   "start": 29.356,
+   "end": 31.582,
+   "speech_start": 29.356,
+   "speech_end": 31.582,
+   "words": [
+    {
+     "t": "And",
+     "start": 29.356,
+     "end": 29.663
+    },
+    {
+     "t": "five",
+     "start": 29.663,
+     "end": 29.985
+    },
+    {
+     "t": "suspects",
+     "start": 29.985,
+     "end": 30.63
+    },
+    {
+     "t": "are",
+     "start": 30.63,
+     "end": 30.937
+    },
+    {
+     "t": "waiting.",
+     "start": 30.937,
+     "end": 31.582
+    }
+   ]
+  },
+  {
+   "text": "There is a dome in King's Landing.",
+   "unit": "b1",
+   "start": 31.582,
+   "end": 33.8,
+   "speech_start": 31.582,
+   "speech_end": 33.417,
+   "words": [
+    {
+     "t": "There",
+     "start": 31.582,
+     "end": 31.828
+    },
+    {
+     "t": "is",
+     "start": 31.828,
+     "end": 32.041
+    },
+    {
+     "t": "a",
+     "start": 32.041,
+     "end": 32.242
+    },
+    {
+     "t": "dome",
+     "start": 32.242,
+     "end": 32.477
+    },
+    {
+     "t": "in",
+     "start": 32.477,
+     "end": 32.689
+    },
+    {
+     "t": "King's",
+     "start": 32.689,
+     "end": 32.947
+    },
+    {
+     "t": "Landing.",
+     "start": 32.947,
+     "end": 33.417
+    }
+   ]
+  },
+  {
+   "text": "Inside it, dragons used to sleep in cells.",
+   "unit": "b1",
+   "start": 33.8,
+   "end": 37.1,
+   "speech_start": 33.8,
+   "speech_end": 36.728,
+   "words": [
+    {
+     "t": "Inside",
+     "start": 33.8,
+     "end": 34.263
+    },
+    {
+     "t": "it,",
+     "start": 34.263,
+     "end": 34.495
+    },
+    {
+     "t": "dragons",
+     "start": 34.799,
+     "end": 35.287
+    },
+    {
+     "t": "used",
+     "start": 35.287,
+     "end": 35.739
+    },
+    {
+     "t": "to",
+     "start": 35.739,
+     "end": 35.965
+    },
+    {
+     "t": "sleep",
+     "start": 35.965,
+     "end": 36.228
+    },
+    {
+     "t": "in",
+     "start": 36.228,
+     "end": 36.454
+    },
+    {
+     "t": "cells.",
+     "start": 36.454,
+     "end": 36.728
+    }
+   ]
+  },
+  {
+   "text": "Chains.",
+   "unit": "b1",
+   "start": 37.1,
+   "end": 38.039,
+   "speech_start": 37.1,
+   "speech_end": 37.688,
+   "words": [
+    {
+     "t": "Chains.",
+     "start": 37.1,
+     "end": 37.688
+    }
+   ]
+  },
+  {
+   "text": "Feedings.",
+   "unit": "b1",
+   "start": 38.039,
+   "end": 38.978,
+   "speech_start": 38.039,
+   "speech_end": 38.696,
+   "words": [
+    {
+     "t": "Feedings.",
+     "start": 38.039,
+     "end": 38.696
+    }
+   ]
+  },
+  {
+   "text": "Small doors.",
+   "unit": "b1",
+   "start": 38.978,
+   "end": 40.317,
+   "speech_start": 38.978,
+   "speech_end": 39.922,
+   "words": [
+    {
+     "t": "Small",
+     "start": 38.978,
+     "end": 39.439
+    },
+    {
+     "t": "doors.",
+     "start": 39.439,
+     "end": 39.922
+    }
+   ]
+  },
+  {
+   "text": "Lock an animal up for a century.",
+   "unit": "b1",
+   "start": 40.317,
+   "end": 42.172,
+   "speech_start": 40.317,
+   "speech_end": 41.849,
+   "words": [
+    {
+     "t": "Lock",
+     "start": 40.317,
+     "end": 40.468
+    },
+    {
+     "t": "an",
+     "start": 40.468,
+     "end": 40.605
+    },
+    {
+     "t": "animal",
+     "start": 40.605,
+     "end": 41.015
+    },
+    {
+     "t": "up",
+     "start": 41.015,
+     "end": 41.151
+    },
+    {
+     "t": "for",
+     "start": 41.151,
+     "end": 41.295
+    },
+    {
+     "t": "a",
+     "start": 41.295,
+     "end": 41.425
+    },
+    {
+     "t": "century.",
+     "start": 41.425,
+     "end": 41.849
+    }
+   ]
+  },
+  {
+   "text": "See what happens to its children.",
+   "unit": "b1",
+   "start": 42.172,
+   "end": 44.226,
+   "speech_start": 42.172,
+   "speech_end": 43.84,
+   "words": [
+    {
+     "t": "See",
+     "start": 42.172,
+     "end": 42.376
+    },
+    {
+     "t": "what",
+     "start": 42.376,
+     "end": 42.589
+    },
+    {
+     "t": "happens",
+     "start": 42.589,
+     "end": 43.006
+    },
+    {
+     "t": "to",
+     "start": 43.006,
+     "end": 43.199
+    },
+    {
+     "t": "its",
+     "start": 43.199,
+     "end": 43.402
+    },
+    {
+     "t": "children.",
+     "start": 43.402,
+     "end": 43.84
+    }
+   ]
+  },
+  {
+   "text": "Suspect one.",
+   "unit": "b1",
+   "start": 44.226,
+   "end": 45.512,
+   "speech_start": 44.226,
+   "speech_end": 45.039,
+   "words": [
+    {
+     "t": "Suspect",
+     "start": 44.226,
+     "end": 44.764
+    },
+    {
+     "t": "one.",
+     "start": 44.764,
+     "end": 45.039
+    }
+   ]
+  },
+  {
+   "text": "The Cage.",
+   "unit": "b1",
+   "start": 45.512,
+   "end": 46.855,
+   "speech_start": 45.512,
+   "speech_end": 46.251,
+   "words": [
+    {
+     "t": "The",
+     "start": 45.512,
+     "end": 45.863
+    },
+    {
+     "t": "Cage.",
+     "start": 45.863,
+     "end": 46.251
+    }
+   ]
+  },
+  {
+   "text": "Suspect two.",
+   "unit": "b1",
+   "start": 46.855,
+   "end": 47.404,
+   "speech_start": 46.855,
+   "speech_end": 47.344,
+   "words": [
+    {
+     "t": "Suspect",
+     "start": 46.855,
+     "end": 47.178
+    },
+    {
+     "t": "two.",
+     "start": 47.178,
+     "end": 47.344
+    }
+   ]
+  },
+  {
+   "text": "The Blood.",
+   "unit": "b1",
+   "start": 47.404,
+   "end": 48.352,
+   "speech_start": 47.404,
+   "speech_end": 47.779,
+   "words": [
+    {
+     "t": "The",
+     "start": 47.404,
+     "end": 47.578
+    },
+    {
+     "t": "Blood.",
+     "start": 47.578,
+     "end": 47.779
+    }
+   ]
+  },
+  {
+   "text": "Three dragons became every dragon.",
+   "unit": "b1",
+   "start": 48.352,
+   "end": 51.437,
+   "speech_start": 48.352,
+   "speech_end": 51.07,
+   "words": [
+    {
+     "t": "Three",
+     "start": 48.352,
+     "end": 48.553
+    },
+    {
+     "t": "dragons",
+     "start": 48.553,
+     "end": 48.927
+    },
+    {
+     "t": "became",
+     "start": 49.299,
+     "end": 49.816
+    },
+    {
+     "t": "every",
+     "start": 49.816,
+     "end": 50.539
+    },
+    {
+     "t": "dragon.",
+     "start": 50.539,
+     "end": 51.07
+    }
+   ]
+  },
+  {
+   "text": "Suspect three.",
+   "unit": "b1",
+   "start": 51.437,
+   "end": 52.596,
+   "speech_start": 51.437,
+   "speech_end": 52.241,
+   "words": [
+    {
+     "t": "Suspect",
+     "start": 51.437,
+     "end": 51.952
+    },
+    {
+     "t": "three.",
+     "start": 51.952,
+     "end": 52.241
+    }
+   ]
+  },
+  {
+   "text": "The War.",
+   "unit": "b1",
+   "start": 52.596,
+   "end": 53.481,
+   "speech_start": 52.596,
+   "speech_end": 53.091,
+   "words": [
+    {
+     "t": "The",
+     "start": 52.596,
+     "end": 52.837
+    },
+    {
+     "t": "War.",
+     "start": 52.837,
+     "end": 53.091
+    }
+   ]
+  },
+  {
+   "text": "Fire set fire to itself.",
+   "unit": "b1",
+   "start": 53.481,
+   "end": 54.752,
+   "speech_start": 53.481,
+   "speech_end": 54.572,
+   "words": [
+    {
+     "t": "Fire",
+     "start": 53.481,
+     "end": 53.669
+    },
+    {
+     "t": "set",
+     "start": 53.669,
+     "end": 53.848
+    },
+    {
+     "t": "fire",
+     "start": 53.848,
+     "end": 54.035
+    },
+    {
+     "t": "to",
+     "start": 54.035,
+     "end": 54.205
+    },
+    {
+     "t": "itself.",
+     "start": 54.205,
+     "end": 54.572
+    }
+   ]
+  },
+  {
+   "text": "Suspect four.",
+   "unit": "b1",
+   "start": 54.752,
+   "end": 55.44,
+   "speech_start": 54.752,
+   "speech_end": 55.125,
+   "words": [
+    {
+     "t": "Suspect",
+     "start": 54.752,
+     "end": 54.995
+    },
+    {
+     "t": "four.",
+     "start": 54.995,
+     "end": 55.125
+    }
+   ]
+  },
+  {
+   "text": "The King who hated them.",
+   "unit": "b1",
+   "start": 55.44,
+   "end": 58.184,
+   "speech_start": 55.44,
+   "speech_end": 57.79,
+   "words": [
+    {
+     "t": "The",
+     "start": 55.44,
+     "end": 55.708
+    },
+    {
+     "t": "King",
+     "start": 55.708,
+     "end": 55.989
+    },
+    {
+     "t": "who",
+     "start": 55.989,
+     "end": 56.257
+    },
+    {
+     "t": "hated",
+     "start": 56.665,
+     "end": 57.384
+    },
+    {
+     "t": "them.",
+     "start": 57.384,
+     "end": 57.79
+    }
+   ]
+  },
+  {
+   "text": "Suspect five.",
+   "unit": "b1",
+   "start": 58.184,
+   "end": 59.463,
+   "speech_start": 58.184,
+   "speech_end": 59.079,
+   "words": [
+    {
+     "t": "Suspect",
+     "start": 58.184,
+     "end": 58.766
+    },
+    {
+     "t": "five.",
+     "start": 58.766,
+     "end": 59.079
+    }
+   ]
+  },
+  {
+   "text": "The Maesters of Oldtown.",
+   "unit": "b1",
+   "start": 59.463,
+   "end": 60.972,
+   "speech_start": 59.463,
+   "speech_end": 60.599,
+   "words": [
+    {
+     "t": "The",
+     "start": 59.463,
+     "end": 59.648
+    },
+    {
+     "t": "Maesters",
+     "start": 59.648,
+     "end": 60.036
+    },
+    {
+     "t": "of",
+     "start": 60.036,
+     "end": 60.211
+    },
+    {
+     "t": "Oldtown.",
+     "start": 60.211,
+     "end": 60.599
+    }
+   ]
+  },
+  {
+   "text": "One of these killed the dragons.",
+   "unit": "b1",
+   "start": 60.972,
+   "end": 63.284,
+   "speech_start": 60.972,
+   "speech_end": 62.537,
+   "words": [
+    {
+     "t": "One",
+     "start": 60.972,
+     "end": 61.164
+    },
+    {
+     "t": "of",
+     "start": 61.164,
+     "end": 61.346
+    },
+    {
+     "t": "these",
+     "start": 61.346,
+     "end": 61.557
+    },
+    {
+     "t": "killed",
+     "start": 61.557,
+     "end": 61.941
+    },
+    {
+     "t": "the",
+     "start": 61.941,
+     "end": 62.133
+    },
+    {
+     "t": "dragons.",
+     "start": 62.133,
+     "end": 62.537
+    }
+   ]
+  },
+  {
+   "text": "Or maybe something worse did.",
+   "unit": "b1",
+   "start": 63.284,
+   "end": 65.231,
+   "speech_start": 63.284,
+   "speech_end": 64.905,
+   "words": [
+    {
+     "t": "Or",
+     "start": 63.284,
+     "end": 63.497
+    },
+    {
+     "t": "maybe",
+     "start": 63.497,
+     "end": 63.745
+    },
+    {
+     "t": "something",
+     "start": 63.745,
+     "end": 64.421
+    },
+    {
+     "t": "worse",
+     "start": 64.421,
+     "end": 64.669
+    },
+    {
+     "t": "did.",
+     "start": 64.669,
+     "end": 64.905
+    }
+   ]
+  },
+  {
+   "text": "It let everyone help.",
+   "unit": "b1",
+   "start": 65.231,
+   "end": 67.082,
+   "speech_start": 65.231,
+   "speech_end": 67.082,
+   "words": [
+    {
+     "t": "It",
+     "start": 65.231,
+     "end": 65.524
+    },
+    {
+     "t": "let",
+     "start": 65.524,
+     "end": 65.833
+    },
+    {
+     "t": "everyone",
+     "start": 65.833,
+     "end": 66.743
+    },
+    {
+     "t": "help.",
+     "start": 66.743,
+     "end": 67.082
+    }
+   ]
+  },
+  {
+   "text": "Start with the rule.",
+   "unit": "b2a",
+   "start": 67.082,
+   "end": 68.568,
+   "speech_start": 67.082,
+   "speech_end": 68.174,
+   "words": [
+    {
+     "t": "Start",
+     "start": 67.082,
+     "end": 67.365
+    },
+    {
+     "t": "with",
+     "start": 67.365,
+     "end": 67.635
+    },
+    {
+     "t": "the",
+     "start": 67.635,
+     "end": 67.891
+    },
+    {
+     "t": "rule.",
+     "start": 67.891,
+     "end": 68.174
+    }
+   ]
+  },
+  {
+   "text": "A dragon grows as long as it lives.",
+   "unit": "b2a",
+   "start": 68.568,
+   "end": 71.306,
+   "speech_start": 68.568,
+   "speech_end": 71.255,
+   "words": [
+    {
+     "t": "A",
+     "start": 68.568,
+     "end": 68.781
+    },
+    {
+     "t": "dragon",
+     "start": 68.781,
+     "end": 69.256
+    },
+    {
+     "t": "grows",
+     "start": 69.256,
+     "end": 69.517
+    },
+    {
+     "t": "as",
+     "start": 69.517,
+     "end": 69.742
+    },
+    {
+     "t": "long",
+     "start": 69.742,
+     "end": 69.991
+    },
+    {
+     "t": "as",
+     "start": 69.991,
+     "end": 70.216
+    },
+    {
+     "t": "it",
+     "start": 70.216,
+     "end": 70.441
+    },
+    {
+     "t": "lives.",
+     "start": 70.852,
+     "end": 71.255
+    }
+   ]
+  },
+  {
+   "text": "Food and freedom are the only limits.",
+   "unit": "b2a",
+   "start": 71.306,
+   "end": 73.523,
+   "speech_start": 71.306,
+   "speech_end": 73.157,
+   "words": [
+    {
+     "t": "Food",
+     "start": 71.306,
+     "end": 71.499
+    },
+    {
+     "t": "and",
+     "start": 71.499,
+     "end": 71.683
+    },
+    {
+     "t": "freedom",
+     "start": 71.683,
+     "end": 72.061
+    },
+    {
+     "t": "are",
+     "start": 72.061,
+     "end": 72.245
+    },
+    {
+     "t": "the",
+     "start": 72.245,
+     "end": 72.429
+    },
+    {
+     "t": "only",
+     "start": 72.429,
+     "end": 72.779
+    },
+    {
+     "t": "limits.",
+     "start": 72.779,
+     "end": 73.157
+    }
+   ]
+  },
+  {
+   "text": "A free dragon can span twenty feet in a year and a half.",
+   "unit": "b2a",
+   "start": 73.523,
+   "end": 78.785,
+   "speech_start": 73.523,
+   "speech_end": 78.733,
+   "words": [
+    {
+     "t": "A",
+     "start": 73.523,
+     "end": 73.802
+    },
+    {
+     "t": "free",
+     "start": 73.802,
+     "end": 74.128
+    },
+    {
+     "t": "dragon",
+     "start": 74.128,
+     "end": 74.749
+    },
+    {
+     "t": "can",
+     "start": 74.749,
+     "end": 75.059
+    },
+    {
+     "t": "span",
+     "start": 75.059,
+     "end": 75.385
+    },
+    {
+     "t": "twenty",
+     "start": 75.385,
+     "end": 76.005
+    },
+    {
+     "t": "feet",
+     "start": 76.005,
+     "end": 76.331
+    },
+    {
+     "t": "in",
+     "start": 76.331,
+     "end": 76.626
+    },
+    {
+     "t": "a",
+     "start": 76.626,
+     "end": 76.904
+    },
+    {
+     "t": "year",
+     "start": 77.535,
+     "end": 77.846
+    },
+    {
+     "t": "and",
+     "start": 77.846,
+     "end": 78.142
+    },
+    {
+     "t": "a",
+     "start": 78.142,
+     "end": 78.407
+    },
+    {
+     "t": "half.",
+     "start": 78.407,
+     "end": 78.733
+    }
+   ]
+  },
+  {
+   "text": "Then the Targaryens built a cage.",
+   "unit": "b2a",
+   "start": 78.785,
+   "end": 80.064,
+   "speech_start": 78.785,
+   "speech_end": 79.541,
+   "words": [
+    {
+     "t": "Then",
+     "start": 78.785,
+     "end": 78.882
+    },
+    {
+     "t": "the",
+     "start": 78.882,
+     "end": 78.974
+    },
+    {
+     "t": "Targaryens",
+     "start": 78.974,
+     "end": 79.255
+    },
+    {
+     "t": "built",
+     "start": 79.255,
+     "end": 79.357
+    },
+    {
+     "t": "a",
+     "start": 79.357,
+     "end": 79.439
+    },
+    {
+     "t": "cage.",
+     "start": 79.439,
+     "end": 79.541
+    }
+   ]
+  },
+  {
+   "text": "Maegor raised the Dragonpit at King's Landing.",
+   "unit": "b2a",
+   "start": 80.064,
+   "end": 85.598,
+   "speech_start": 80.064,
+   "speech_end": 85.168,
+   "words": [
+    {
+     "t": "Maegor",
+     "start": 80.064,
+     "end": 80.697
+    },
+    {
+     "t": "raised",
+     "start": 80.697,
+     "end": 81.331
+    },
+    {
+     "t": "the",
+     "start": 81.331,
+     "end": 81.648
+    },
+    {
+     "t": "Dragonpit",
+     "start": 81.648,
+     "end": 82.599
+    },
+    {
+     "t": "at",
+     "start": 83.075,
+     "end": 83.547
+    },
+    {
+     "t": "King's",
+     "start": 83.547,
+     "end": 84.121
+    },
+    {
+     "t": "Landing.",
+     "start": 84.121,
+     "end": 85.168
+    }
+   ]
+  },
+  {
+   "text": "Its cells could hold forty dragons.",
+   "unit": "b2a",
+   "start": 85.598,
+   "end": 88.334,
+   "speech_start": 85.598,
+   "speech_end": 87.969,
+   "words": [
+    {
+     "t": "Its",
+     "start": 85.598,
+     "end": 85.884
+    },
+    {
+     "t": "cells",
+     "start": 85.884,
+     "end": 86.198
+    },
+    {
+     "t": "could",
+     "start": 86.198,
+     "end": 86.513
+    },
+    {
+     "t": "hold",
+     "start": 86.513,
+     "end": 86.813
+    },
+    {
+     "t": "forty",
+     "start": 86.813,
+     "end": 87.369
+    },
+    {
+     "t": "dragons.",
+     "start": 87.369,
+     "end": 87.969
+    }
+   ]
+  },
+  {
+   "text": "Maegor the Cruel built it after his wars.",
+   "unit": "b2a",
+   "start": 88.334,
+   "end": 91.128,
+   "speech_start": 88.334,
+   "speech_end": 90.701,
+   "words": [
+    {
+     "t": "Maegor",
+     "start": 88.334,
+     "end": 88.798
+    },
+    {
+     "t": "the",
+     "start": 88.798,
+     "end": 89.03
+    },
+    {
+     "t": "Cruel",
+     "start": 89.03,
+     "end": 89.286
+    },
+    {
+     "t": "built",
+     "start": 89.286,
+     "end": 89.541
+    },
+    {
+     "t": "it",
+     "start": 89.541,
+     "end": 89.762
+    },
+    {
+     "t": "after",
+     "start": 89.762,
+     "end": 90.214
+    },
+    {
+     "t": "his",
+     "start": 90.214,
+     "end": 90.446
+    },
+    {
+     "t": "wars.",
+     "start": 90.446,
+     "end": 90.701
+    }
+   ]
+  },
+  {
+   "text": "A dome strong enough to hold fire itself.",
+   "unit": "b2a",
+   "start": 91.128,
+   "end": 93.534,
+   "speech_start": 91.128,
+   "speech_end": 93.059,
+   "words": [
+    {
+     "t": "A",
+     "start": 91.128,
+     "end": 91.298
+    },
+    {
+     "t": "dome",
+     "start": 91.298,
+     "end": 91.497
+    },
+    {
+     "t": "strong",
+     "start": 91.497,
+     "end": 91.715
+    },
+    {
+     "t": "enough",
+     "start": 91.715,
+     "end": 92.093
+    },
+    {
+     "t": "to",
+     "start": 92.093,
+     "end": 92.273
+    },
+    {
+     "t": "hold",
+     "start": 92.273,
+     "end": 92.472
+    },
+    {
+     "t": "fire",
+     "start": 92.472,
+     "end": 92.671
+    },
+    {
+     "t": "itself.",
+     "start": 92.671,
+     "end": 93.059
+    }
+   ]
+  },
+  {
+   "text": "A dragon in chains still eats.",
+   "unit": "b2a",
+   "start": 93.534,
+   "end": 95.152,
+   "speech_start": 93.534,
+   "speech_end": 94.806,
+   "words": [
+    {
+     "t": "A",
+     "start": 93.534,
+     "end": 93.693
+    },
+    {
+     "t": "dragon",
+     "start": 93.693,
+     "end": 94.046
+    },
+    {
+     "t": "in",
+     "start": 94.046,
+     "end": 94.214
+    },
+    {
+     "t": "chains",
+     "start": 94.214,
+     "end": 94.417
+    },
+    {
+     "t": "still",
+     "start": 94.417,
+     "end": 94.612
+    },
+    {
+     "t": "eats.",
+     "start": 94.612,
+     "end": 94.806
+    }
+   ]
+  },
+  {
+   "text": "Still breathes fire.",
+   "unit": "b2a",
+   "start": 95.152,
+   "end": 97.342,
+   "speech_start": 95.152,
+   "speech_end": 96.928,
+   "words": [
+    {
+     "t": "Still",
+     "start": 95.152,
+     "end": 95.607
+    },
+    {
+     "t": "breathes",
+     "start": 95.607,
+     "end": 96.474
+    },
+    {
+     "t": "fire.",
+     "start": 96.474,
+     "end": 96.928
+    }
+   ]
+  },
+  {
+   "text": "Still dreams of open sky.",
+   "unit": "b2a",
+   "start": 97.342,
+   "end": 99.558,
+   "speech_start": 97.342,
+   "speech_end": 99.225,
+   "words": [
+    {
+     "t": "Still",
+     "start": 97.342,
+     "end": 97.656
+    },
+    {
+     "t": "dreams",
+     "start": 97.656,
+     "end": 97.986
+    },
+    {
+     "t": "of",
+     "start": 98.32,
+     "end": 98.541
+    },
+    {
+     "t": "open",
+     "start": 98.541,
+     "end": 98.981
+    },
+    {
+     "t": "sky.",
+     "start": 98.981,
+     "end": 99.225
+    }
+   ]
+  },
+  {
+   "text": "Imagine it.",
+   "unit": "b2a",
+   "start": 99.558,
+   "end": 100.531,
+   "speech_start": 99.558,
+   "speech_end": 100.351,
+   "words": [
+    {
+     "t": "Imagine",
+     "start": 99.558,
+     "end": 100.148
+    },
+    {
+     "t": "it.",
+     "start": 100.148,
+     "end": 100.351
+    }
+   ]
+  },
+  {
+   "text": "A great dome.",
+   "unit": "b2a",
+   "start": 100.531,
+   "end": 101.68,
+   "speech_start": 100.531,
+   "speech_end": 101.272,
+   "words": [
+    {
+     "t": "A",
+     "start": 100.531,
+     "end": 100.746
+    },
+    {
+     "t": "great",
+     "start": 100.746,
+     "end": 101.009
+    },
+    {
+     "t": "dome.",
+     "start": 101.009,
+     "end": 101.272
+    }
+   ]
+  },
+  {
+   "text": "Lit at night by dragonfire.",
+   "unit": "b2a",
+   "start": 101.68,
+   "end": 103.824,
+   "speech_start": 101.68,
+   "speech_end": 103.337,
+   "words": [
+    {
+     "t": "Lit",
+     "start": 101.68,
+     "end": 101.844
+    },
+    {
+     "t": "at",
+     "start": 101.844,
+     "end": 101.999
+    },
+    {
+     "t": "night",
+     "start": 101.999,
+     "end": 102.179
+    },
+    {
+     "t": "by",
+     "start": 102.5,
+     "end": 102.696
+    },
+    {
+     "t": "dragonfire.",
+     "start": 102.696,
+     "end": 103.337
+    }
+   ]
+  },
+  {
+   "text": "Beautiful.",
+   "unit": "b2a",
+   "start": 103.824,
+   "end": 104.68,
+   "speech_start": 103.824,
+   "speech_end": 104.495,
+   "words": [
+    {
+     "t": "Beautiful.",
+     "start": 103.824,
+     "end": 104.495
+    }
+   ]
+  },
+  {
+   "text": "And a prison.",
+   "unit": "b2a",
+   "start": 104.68,
+   "end": 106.171,
+   "speech_start": 104.68,
+   "speech_end": 105.765,
+   "words": [
+    {
+     "t": "And",
+     "start": 104.68,
+     "end": 104.955
+    },
+    {
+     "t": "a",
+     "start": 104.955,
+     "end": 105.202
+    },
+    {
+     "t": "prison.",
+     "start": 105.202,
+     "end": 105.765
+    }
+   ]
+  },
+  {
+   "text": "Inside, dragons were chained.",
+   "unit": "b2a",
+   "start": 106.171,
+   "end": 107.568,
+   "speech_start": 106.171,
+   "speech_end": 107.189,
+   "words": [
+    {
+     "t": "Inside,",
+     "start": 106.171,
+     "end": 106.459
+    },
+    {
+     "t": "dragons",
+     "start": 106.459,
+     "end": 106.747
+    },
+    {
+     "t": "were",
+     "start": 106.747,
+     "end": 106.894
+    },
+    {
+     "t": "chained.",
+     "start": 106.894,
+     "end": 107.189
+    }
+   ]
+  },
+  {
+   "text": "Fed by hand.",
+   "unit": "b2a",
+   "start": 107.568,
+   "end": 109.055,
+   "speech_start": 107.568,
+   "speech_end": 108.7,
+   "words": [
+    {
+     "t": "Fed",
+     "start": 107.568,
+     "end": 107.939
+    },
+    {
+     "t": "by",
+     "start": 107.939,
+     "end": 108.291
+    },
+    {
+     "t": "hand.",
+     "start": 108.291,
+     "end": 108.7
+    }
+   ]
+  },
+  {
+   "text": "Summoned when needed.",
+   "unit": "b2a",
+   "start": 109.055,
+   "end": 111.459,
+   "speech_start": 109.055,
+   "speech_end": 110.585,
+   "words": [
+    {
+     "t": "Summoned",
+     "start": 109.055,
+     "end": 109.801
+    },
+    {
+     "t": "when",
+     "start": 109.801,
+     "end": 110.067
+    },
+    {
+     "t": "needed.",
+     "start": 110.067,
+     "end": 110.585
+    }
+   ]
+  },
+  {
+   "text": "They spent their lives waiting.",
+   "unit": "b2a",
+   "start": 111.459,
+   "end": 112.608,
+   "speech_start": 111.459,
+   "speech_end": 112.41,
+   "words": [
+    {
+     "t": "They",
+     "start": 111.459,
+     "end": 111.595
+    },
+    {
+     "t": "spent",
+     "start": 111.595,
+     "end": 111.739
+    },
+    {
+     "t": "their",
+     "start": 111.739,
+     "end": 111.882
+    },
+    {
+     "t": "lives",
+     "start": 111.882,
+     "end": 112.136
+    },
+    {
+     "t": "waiting.",
+     "start": 112.136,
+     "end": 112.41
+    }
+   ]
+  },
+  {
+   "text": "In the first days, dragons roamed Dragonstone.",
+   "unit": "b2a",
+   "start": 112.608,
+   "end": 116.495,
+   "speech_start": 112.608,
+   "speech_end": 116.434,
+   "words": [
+    {
+     "t": "In",
+     "start": 112.608,
+     "end": 112.878
+    },
+    {
+     "t": "the",
+     "start": 112.878,
+     "end": 113.162
+    },
+    {
+     "t": "first",
+     "start": 113.162,
+     "end": 113.475
+    },
+    {
+     "t": "days,",
+     "start": 113.475,
+     "end": 113.789
+    },
+    {
+     "t": "dragons",
+     "start": 113.789,
+     "end": 114.372
+    },
+    {
+     "t": "roamed",
+     "start": 115.176,
+     "end": 115.664
+    },
+    {
+     "t": "Dragonstone.",
+     "start": 115.664,
+     "end": 116.434
+    }
+   ]
+  },
+  {
+   "text": "They nested in volcanic caves.",
+   "unit": "b2a",
+   "start": 116.495,
+   "end": 119.2,
+   "speech_start": 116.495,
+   "speech_end": 118.83,
+   "words": [
+    {
+     "t": "They",
+     "start": 116.495,
+     "end": 116.683
+    },
+    {
+     "t": "nested",
+     "start": 116.683,
+     "end": 117.039
+    },
+    {
+     "t": "in",
+     "start": 117.537,
+     "end": 117.745
+    },
+    {
+     "t": "volcanic",
+     "start": 117.745,
+     "end": 118.391
+    },
+    {
+     "t": "caves.",
+     "start": 118.391,
+     "end": 118.83
+    }
+   ]
+  },
+  {
+   "text": "They hunted the sea.",
+   "unit": "b2a",
+   "start": 119.2,
+   "end": 120.736,
+   "speech_start": 119.2,
+   "speech_end": 120.394,
+   "words": [
+    {
+     "t": "They",
+     "start": 119.2,
+     "end": 119.446
+    },
+    {
+     "t": "hunted",
+     "start": 119.446,
+     "end": 119.914
+    },
+    {
+     "t": "the",
+     "start": 119.914,
+     "end": 120.148
+    },
+    {
+     "t": "sea.",
+     "start": 120.148,
+     "end": 120.394
+    }
+   ]
+  },
+  {
+   "text": "They grew enormous.",
+   "unit": "b2a",
+   "start": 120.736,
+   "end": 121.541,
+   "speech_start": 120.736,
+   "speech_end": 121.258,
+   "words": [
+    {
+     "t": "They",
+     "start": 120.736,
+     "end": 120.844
+    },
+    {
+     "t": "grew",
+     "start": 120.844,
+     "end": 120.951
+    },
+    {
+     "t": "enormous.",
+     "start": 120.951,
+     "end": 121.258
+    }
+   ]
+  },
+  {
+   "text": "The pit changed the bargain.",
+   "unit": "b2a",
+   "start": 121.541,
+   "end": 124.365,
+   "speech_start": 121.541,
+   "speech_end": 124.085,
+   "words": [
+    {
+     "t": "The",
+     "start": 121.541,
+     "end": 121.799
+    },
+    {
+     "t": "pit",
+     "start": 121.799,
+     "end": 122.057
+    },
+    {
+     "t": "changed",
+     "start": 122.057,
+     "end": 122.585
+    },
+    {
+     "t": "the",
+     "start": 122.932,
+     "end": 123.304
+    },
+    {
+     "t": "bargain.",
+     "start": 123.304,
+     "end": 124.085
+    }
+   ]
+  },
+  {
+   "text": "Safety for the city.",
+   "unit": "b2a",
+   "start": 124.365,
+   "end": 125.791,
+   "speech_start": 124.365,
+   "speech_end": 125.477,
+   "words": [
+    {
+     "t": "Safety",
+     "start": 124.365,
+     "end": 124.831
+    },
+    {
+     "t": "for",
+     "start": 124.831,
+     "end": 124.995
+    },
+    {
+     "t": "the",
+     "start": 124.995,
+     "end": 125.159
+    },
+    {
+     "t": "city.",
+     "start": 125.159,
+     "end": 125.477
+    }
+   ]
+  },
+  {
+   "text": "Chains for the dragon.",
+   "unit": "b2a",
+   "start": 125.791,
+   "end": 128.293,
+   "speech_start": 125.791,
+   "speech_end": 127.901,
+   "words": [
+    {
+     "t": "Chains",
+     "start": 125.791,
+     "end": 126.258
+    },
+    {
+     "t": "for",
+     "start": 126.258,
+     "end": 126.664
+    },
+    {
+     "t": "the",
+     "start": 126.664,
+     "end": 127.069
+    },
+    {
+     "t": "dragon.",
+     "start": 127.069,
+     "end": 127.901
+    }
+   ]
+  },
+  {
+   "text": "Power kept like a sword in a scabbard.",
+   "unit": "b2a",
+   "start": 128.293,
+   "end": 130.358,
+   "speech_start": 128.293,
+   "speech_end": 129.996,
+   "words": [
+    {
+     "t": "Power",
+     "start": 128.293,
+     "end": 128.568
+    },
+    {
+     "t": "kept",
+     "start": 128.568,
+     "end": 128.716
+    },
+    {
+     "t": "like",
+     "start": 128.716,
+     "end": 128.864
+    },
+    {
+     "t": "a",
+     "start": 129.147,
+     "end": 129.274
+    },
+    {
+     "t": "sword",
+     "start": 129.274,
+     "end": 129.43
+    },
+    {
+     "t": "in",
+     "start": 129.43,
+     "end": 129.564
+    },
+    {
+     "t": "a",
+     "start": 129.564,
+     "end": 129.691
+    },
+    {
+     "t": "scabbard.",
+     "start": 129.691,
+     "end": 129.996
+    }
+   ]
+  },
+  {
+   "text": "A sword does not grow.",
+   "unit": "b2a",
+   "start": 130.358,
+   "end": 132.207,
+   "speech_start": 130.358,
+   "speech_end": 131.696,
+   "words": [
+    {
+     "t": "A",
+     "start": 130.358,
+     "end": 130.549
+    },
+    {
+     "t": "sword",
+     "start": 130.549,
+     "end": 130.784
+    },
+    {
+     "t": "does",
+     "start": 130.784,
+     "end": 131.008
+    },
+    {
+     "t": "not",
+     "start": 131.178,
+     "end": 131.425
+    },
+    {
+     "t": "grow.",
+     "start": 131.425,
+     "end": 131.696
+    }
+   ]
+  },
+  {
+   "text": "A dragon must.",
+   "unit": "b2a",
+   "start": 132.207,
+   "end": 133.618,
+   "speech_start": 132.207,
+   "speech_end": 133.298,
+   "words": [
+    {
+     "t": "A",
+     "start": 132.207,
+     "end": 132.452
+    },
+    {
+     "t": "dragon",
+     "start": 132.452,
+     "end": 132.997
+    },
+    {
+     "t": "must.",
+     "start": 132.997,
+     "end": 133.298
+    }
+   ]
+  },
+  {
+   "text": "The record is blunt.",
+   "unit": "b2a",
+   "start": 133.618,
+   "end": 134.848,
+   "speech_start": 133.618,
+   "speech_end": 134.668,
+   "words": [
+    {
+     "t": "The",
+     "start": 133.618,
+     "end": 133.823
+    },
+    {
+     "t": "record",
+     "start": 133.823,
+     "end": 134.235
+    },
+    {
+     "t": "is",
+     "start": 134.235,
+     "end": 134.431
+    },
+    {
+     "t": "blunt.",
+     "start": 134.431,
+     "end": 134.668
+    }
+   ]
+  },
+  {
+   "text": "Pit dragons never grew as large.",
+   "unit": "b2a",
+   "start": 134.848,
+   "end": 136.816,
+   "speech_start": 134.848,
+   "speech_end": 136.498,
+   "words": [
+    {
+     "t": "Pit",
+     "start": 134.848,
+     "end": 135.032
+    },
+    {
+     "t": "dragons",
+     "start": 135.032,
+     "end": 135.411
+    },
+    {
+     "t": "never",
+     "start": 135.726,
+     "end": 136.021
+    },
+    {
+     "t": "grew",
+     "start": 136.021,
+     "end": 136.18
+    },
+    {
+     "t": "as",
+     "start": 136.18,
+     "end": 136.323
+    },
+    {
+     "t": "large.",
+     "start": 136.323,
+     "end": 136.498
+    }
+   ]
+  },
+  {
+   "text": "Not poisoned.",
+   "unit": "b2a",
+   "start": 136.816,
+   "end": 138.765,
+   "speech_start": 136.816,
+   "speech_end": 138.39,
+   "words": [
+    {
+     "t": "Not",
+     "start": 136.816,
+     "end": 137.209
+    },
+    {
+     "t": "poisoned.",
+     "start": 137.209,
+     "end": 138.39
+    }
+   ]
+  },
+  {
+   "text": "Stunted by the cage itself.",
+   "unit": "b2a",
+   "start": 138.765,
+   "end": 139.758,
+   "speech_start": 138.765,
+   "speech_end": 139.489,
+   "words": [
+    {
+     "t": "Stunted",
+     "start": 138.765,
+     "end": 138.974
+    },
+    {
+     "t": "by",
+     "start": 138.974,
+     "end": 139.071
+    },
+    {
+     "t": "the",
+     "start": 139.071,
+     "end": 139.173
+    },
+    {
+     "t": "cage",
+     "start": 139.173,
+     "end": 139.28
+    },
+    {
+     "t": "itself.",
+     "start": 139.28,
+     "end": 139.489
+    }
+   ]
+  },
+  {
+   "text": "In other words, a dragon grows like a tree.",
+   "unit": "b2a",
+   "start": 139.758,
+   "end": 143.417,
+   "speech_start": 139.758,
+   "speech_end": 143.115,
+   "words": [
+    {
+     "t": "In",
+     "start": 139.758,
+     "end": 139.974
+    },
+    {
+     "t": "other",
+     "start": 139.974,
+     "end": 140.418
+    },
+    {
+     "t": "words,",
+     "start": 140.418,
+     "end": 140.681
+    },
+    {
+     "t": "a",
+     "start": 140.681,
+     "end": 140.886
+    },
+    {
+     "t": "dragon",
+     "start": 140.886,
+     "end": 141.342
+    },
+    {
+     "t": "grows",
+     "start": 141.827,
+     "end": 142.169
+    },
+    {
+     "t": "like",
+     "start": 142.169,
+     "end": 142.495
+    },
+    {
+     "t": "a",
+     "start": 142.495,
+     "end": 142.774
+    },
+    {
+     "t": "tree.",
+     "start": 142.774,
+     "end": 143.115
+    }
+   ]
+  },
+  {
+   "text": "Give it space and food.",
+   "unit": "b2a",
+   "start": 143.417,
+   "end": 145.435,
+   "speech_start": 143.417,
+   "speech_end": 144.917,
+   "words": [
+    {
+     "t": "Give",
+     "start": 143.417,
+     "end": 143.72
+    },
+    {
+     "t": "it",
+     "start": 143.72,
+     "end": 143.994
+    },
+    {
+     "t": "space",
+     "start": 143.994,
+     "end": 144.311
+    },
+    {
+     "t": "and",
+     "start": 144.311,
+     "end": 144.6
+    },
+    {
+     "t": "food.",
+     "start": 144.6,
+     "end": 144.917
+    }
+   ]
+  },
+  {
+   "text": "It becomes a forest giant.",
+   "unit": "b2a",
+   "start": 145.435,
+   "end": 147.808,
+   "speech_start": 145.435,
+   "speech_end": 147.321,
+   "words": [
+    {
+     "t": "It",
+     "start": 145.435,
+     "end": 145.661
+    },
+    {
+     "t": "becomes",
+     "start": 145.661,
+     "end": 146.354
+    },
+    {
+     "t": "a",
+     "start": 146.354,
+     "end": 146.568
+    },
+    {
+     "t": "forest",
+     "start": 146.568,
+     "end": 147.046
+    },
+    {
+     "t": "giant.",
+     "start": 147.046,
+     "end": 147.321
+    }
+   ]
+  },
+  {
+   "text": "Keep it in a pot for a hundred years.",
+   "unit": "b2a",
+   "start": 147.808,
+   "end": 149.897,
+   "speech_start": 147.808,
+   "speech_end": 149.555,
+   "words": [
+    {
+     "t": "Keep",
+     "start": 147.808,
+     "end": 147.963
+    },
+    {
+     "t": "it",
+     "start": 147.963,
+     "end": 148.102
+    },
+    {
+     "t": "in",
+     "start": 148.102,
+     "end": 148.242
+    },
+    {
+     "t": "a",
+     "start": 148.242,
+     "end": 148.374
+    },
+    {
+     "t": "pot",
+     "start": 148.374,
+     "end": 148.521
+    },
+    {
+     "t": "for",
+     "start": 148.521,
+     "end": 148.668
+    },
+    {
+     "t": "a",
+     "start": 149.044,
+     "end": 149.156
+    },
+    {
+     "t": "hundred",
+     "start": 149.156,
+     "end": 149.411
+    },
+    {
+     "t": "years.",
+     "start": 149.411,
+     "end": 149.555
+    }
+   ]
+  },
+  {
+   "text": "You get a bonsai.",
+   "unit": "b2a",
+   "start": 149.897,
+   "end": 150.752,
+   "speech_start": 149.897,
+   "speech_end": 150.368,
+   "words": [
+    {
+     "t": "You",
+     "start": 149.897,
+     "end": 149.992
+    },
+    {
+     "t": "get",
+     "start": 149.992,
+     "end": 150.087
+    },
+    {
+     "t": "a",
+     "start": 150.087,
+     "end": 150.173
+    },
+    {
+     "t": "bonsai.",
+     "start": 150.173,
+     "end": 150.368
+    }
+   ]
+  },
+  {
+   "text": "Small.",
+   "unit": "b2a",
+   "start": 150.752,
+   "end": 152.051,
+   "speech_start": 150.752,
+   "speech_end": 151.561,
+   "words": [
+    {
+     "t": "Small.",
+     "start": 150.752,
+     "end": 151.561
+    }
+   ]
+  },
+  {
+   "text": "Twisted.",
+   "unit": "b2a",
+   "start": 152.051,
+   "end": 152.735,
+   "speech_start": 152.051,
+   "speech_end": 152.596,
+   "words": [
+    {
+     "t": "Twisted.",
+     "start": 152.051,
+     "end": 152.596
+    }
+   ]
+  },
+  {
+   "text": "Still a tree.",
+   "unit": "b2a",
+   "start": 152.735,
+   "end": 153.385,
+   "speech_start": 152.735,
+   "speech_end": 153.205,
+   "words": [
+    {
+     "t": "Still",
+     "start": 152.735,
+     "end": 152.902
+    },
+    {
+     "t": "a",
+     "start": 152.902,
+     "end": 153.038
+    },
+    {
+     "t": "tree.",
+     "start": 153.038,
+     "end": 153.205
+    }
+   ]
+  },
+  {
+   "text": "The pit did that to dragons.",
+   "unit": "b2a",
+   "start": 153.385,
+   "end": 154.784,
+   "speech_start": 153.385,
+   "speech_end": 153.76,
+   "words": [
+    {
+     "t": "The",
+     "start": 153.385,
+     "end": 153.438
+    },
+    {
+     "t": "pit",
+     "start": 153.438,
+     "end": 153.49
+    },
+    {
+     "t": "did",
+     "start": 153.49,
+     "end": 153.543
+    },
+    {
+     "t": "that",
+     "start": 153.543,
+     "end": 153.599
+    },
+    {
+     "t": "to",
+     "start": 153.599,
+     "end": 153.649
+    },
+    {
+     "t": "dragons.",
+     "start": 153.649,
+     "end": 153.76
+    }
+   ]
+  },
+  {
+   "text": "Generation after generation.",
+   "unit": "b2a",
+   "start": 154.784,
+   "end": 156.88,
+   "speech_start": 154.784,
+   "speech_end": 156.528,
+   "words": [
+    {
+     "t": "Generation",
+     "start": 154.784,
+     "end": 155.478
+    },
+    {
+     "t": "after",
+     "start": 155.478,
+     "end": 155.825
+    },
+    {
+     "t": "generation.",
+     "start": 155.825,
+     "end": 156.528
+    }
+   ]
+  },
+  {
+   "text": "Each one smaller.",
+   "unit": "b2a",
+   "start": 156.88,
+   "end": 158.912,
+   "speech_start": 156.88,
+   "speech_end": 158.068,
+   "words": [
+    {
+     "t": "Each",
+     "start": 156.88,
+     "end": 157.181
+    },
+    {
+     "t": "one",
+     "start": 157.181,
+     "end": 157.467
+    },
+    {
+     "t": "smaller.",
+     "start": 157.467,
+     "end": 158.068
+    }
+   ]
+  },
+  {
+   "text": "Shorter lived.",
+   "unit": "b2a",
+   "start": 158.912,
+   "end": 160.745,
+   "speech_start": 158.912,
+   "speech_end": 160.105,
+   "words": [
+    {
+     "t": "Shorter",
+     "start": 158.912,
+     "end": 159.493
+    },
+    {
+     "t": "lived.",
+     "start": 159.647,
+     "end": 160.105
+    }
+   ]
+  },
+  {
+   "text": "Less strong.",
+   "unit": "b2a",
+   "start": 160.745,
+   "end": 161.333,
+   "speech_start": 160.745,
+   "speech_end": 161.236,
+   "words": [
+    {
+     "t": "Less",
+     "start": 160.745,
+     "end": 160.974
+    },
+    {
+     "t": "strong.",
+     "start": 160.974,
+     "end": 161.236
+    }
+   ]
+  },
+  {
+   "text": "Before the pit, the oldest dragons were landscapes with wings.",
+   "unit": "b2a",
+   "start": 161.333,
+   "end": 167.038,
+   "speech_start": 161.333,
+   "speech_end": 166.581,
+   "words": [
+    {
+     "t": "Before",
+     "start": 161.333,
+     "end": 161.723
+    },
+    {
+     "t": "the",
+     "start": 161.723,
+     "end": 161.918
+    },
+    {
+     "t": "pit,",
+     "start": 162.894,
+     "end": 163.104
+    },
+    {
+     "t": "the",
+     "start": 163.104,
+     "end": 163.304
+    },
+    {
+     "t": "oldest",
+     "start": 163.304,
+     "end": 163.705
+    },
+    {
+     "t": "dragons",
+     "start": 163.92,
+     "end": 164.573
+    },
+    {
+     "t": "were",
+     "start": 164.573,
+     "end": 164.908
+    },
+    {
+     "t": "landscapes",
+     "start": 164.908,
+     "end": 165.879
+    },
+    {
+     "t": "with",
+     "start": 165.879,
+     "end": 166.214
+    },
+    {
+     "t": "wings.",
+     "start": 166.214,
+     "end": 166.581
+    }
+   ]
+  },
+  {
+   "text": "Vhagar carried riders across generations of kings.",
+   "unit": "b2a",
+   "start": 167.038,
+   "end": 170.005,
+   "speech_start": 167.038,
+   "speech_end": 170.005,
+   "words": [
+    {
+     "t": "Vhagar",
+     "start": 167.038,
+     "end": 167.459
+    },
+    {
+     "t": "carried",
+     "start": 167.459,
+     "end": 167.891
+    },
+    {
+     "t": "riders",
+     "start": 167.891,
+     "end": 168.311
+    },
+    {
+     "t": "across",
+     "start": 168.311,
+     "end": 168.732
+    },
+    {
+     "t": "generations",
+     "start": 168.732,
+     "end": 169.563
+    },
+    {
+     "t": "of",
+     "start": 169.563,
+     "end": 169.762
+    },
+    {
+     "t": "kings.",
+     "start": 169.762,
+     "end": 170.005
+    }
+   ]
+  },
+  {
+   "text": "Balerion outlived conquerors.",
+   "unit": "b2b",
+   "start": 170.005,
+   "end": 172.219,
+   "speech_start": 170.005,
+   "speech_end": 171.851,
+   "words": [
+    {
+     "t": "Balerion",
+     "start": 170.005,
+     "end": 170.61
+    },
+    {
+     "t": "outlived",
+     "start": 170.61,
+     "end": 171.215
+    },
+    {
+     "t": "conquerors.",
+     "start": 171.215,
+     "end": 171.851
+    }
+   ]
+  },
+  {
+   "text": "Maegor wanted his family's power close at hand.",
+   "unit": "b2b",
+   "start": 172.219,
+   "end": 176.718,
+   "speech_start": 172.219,
+   "speech_end": 176.349,
+   "words": [
+    {
+     "t": "Maegor",
+     "start": 172.219,
+     "end": 172.87
+    },
+    {
+     "t": "wanted",
+     "start": 172.87,
+     "end": 173.522
+    },
+    {
+     "t": "his",
+     "start": 173.522,
+     "end": 173.847
+    },
+    {
+     "t": "family's",
+     "start": 173.847,
+     "end": 174.808
+    },
+    {
+     "t": "power",
+     "start": 175.245,
+     "end": 175.667
+    },
+    {
+     "t": "close",
+     "start": 175.667,
+     "end": 175.905
+    },
+    {
+     "t": "at",
+     "start": 175.905,
+     "end": 176.111
+    },
+    {
+     "t": "hand.",
+     "start": 176.111,
+     "end": 176.349
+    }
+   ]
+  },
+  {
+   "text": "Close enough to chain.",
+   "unit": "b2b",
+   "start": 176.718,
+   "end": 179.002,
+   "speech_start": 176.718,
+   "speech_end": 178.336,
+   "words": [
+    {
+     "t": "Close",
+     "start": 176.718,
+     "end": 177.061
+    },
+    {
+     "t": "enough",
+     "start": 177.061,
+     "end": 177.683
+    },
+    {
+     "t": "to",
+     "start": 177.683,
+     "end": 177.978
+    },
+    {
+     "t": "chain.",
+     "start": 177.978,
+     "end": 178.336
+    }
+   ]
+  },
+  {
+   "text": "Close enough to forget they grow.",
+   "unit": "b2b",
+   "start": 179.002,
+   "end": 181.176,
+   "speech_start": 179.002,
+   "speech_end": 180.813,
+   "words": [
+    {
+     "t": "Close",
+     "start": 179.002,
+     "end": 179.163
+    },
+    {
+     "t": "enough",
+     "start": 179.163,
+     "end": 179.455
+    },
+    {
+     "t": "to",
+     "start": 179.642,
+     "end": 179.86
+    },
+    {
+     "t": "forget",
+     "start": 179.86,
+     "end": 180.319
+    },
+    {
+     "t": "they",
+     "start": 180.319,
+     "end": 180.56
+    },
+    {
+     "t": "grow.",
+     "start": 180.56,
+     "end": 180.813
+    }
+   ]
+  },
+  {
+   "text": "The pit was meant as a shrine.",
+   "unit": "b2b",
+   "start": 181.176,
+   "end": 182.807,
+   "speech_start": 181.176,
+   "speech_end": 182.317,
+   "words": [
+    {
+     "t": "The",
+     "start": 181.176,
+     "end": 181.335
+    },
+    {
+     "t": "pit",
+     "start": 181.335,
+     "end": 181.495
+    },
+    {
+     "t": "was",
+     "start": 181.495,
+     "end": 181.654
+    },
+    {
+     "t": "meant",
+     "start": 181.654,
+     "end": 181.83
+    },
+    {
+     "t": "as",
+     "start": 181.83,
+     "end": 181.982
+    },
+    {
+     "t": "a",
+     "start": 181.982,
+     "end": 182.125
+    },
+    {
+     "t": "shrine.",
+     "start": 182.125,
+     "end": 182.317
+    }
+   ]
+  },
+  {
+   "text": "A warning in stone.",
+   "unit": "b2b",
+   "start": 182.807,
+   "end": 184.648,
+   "speech_start": 182.807,
+   "speech_end": 184.108,
+   "words": [
+    {
+     "t": "A",
+     "start": 182.807,
+     "end": 183.039
+    },
+    {
+     "t": "warning",
+     "start": 183.039,
+     "end": 183.567
+    },
+    {
+     "t": "in",
+     "start": 183.567,
+     "end": 183.811
+    },
+    {
+     "t": "stone.",
+     "start": 183.811,
+     "end": 184.108
+    }
+   ]
+  },
+  {
+   "text": "Targaryen strength, kept indoors.",
+   "unit": "b2b",
+   "start": 184.648,
+   "end": 187.53,
+   "speech_start": 184.648,
+   "speech_end": 187.209,
+   "words": [
+    {
+     "t": "Targaryen",
+     "start": 184.648,
+     "end": 185.427
+    },
+    {
+     "t": "strength,",
+     "start": 185.427,
+     "end": 185.767
+    },
+    {
+     "t": "kept",
+     "start": 186.388,
+     "end": 186.661
+    },
+    {
+     "t": "indoors.",
+     "start": 186.661,
+     "end": 187.209
+    }
+   ]
+  },
+  {
+   "text": "But a shrine became a cage.",
+   "unit": "b2b",
+   "start": 187.53,
+   "end": 188.955,
+   "speech_start": 187.53,
+   "speech_end": 188.553,
+   "words": [
+    {
+     "t": "But",
+     "start": 187.53,
+     "end": 187.675
+    },
+    {
+     "t": "a",
+     "start": 187.675,
+     "end": 187.805
+    },
+    {
+     "t": "shrine",
+     "start": 187.805,
+     "end": 187.972
+    },
+    {
+     "t": "became",
+     "start": 187.972,
+     "end": 188.263
+    },
+    {
+     "t": "a",
+     "start": 188.263,
+     "end": 188.393
+    },
+    {
+     "t": "cage.",
+     "start": 188.393,
+     "end": 188.553
+    }
+   ]
+  },
+  {
+   "text": "And cages collect.",
+   "unit": "b2b",
+   "start": 188.955,
+   "end": 191.113,
+   "speech_start": 188.955,
+   "speech_end": 190.613,
+   "words": [
+    {
+     "t": "And",
+     "start": 188.955,
+     "end": 189.283
+    },
+    {
+     "t": "cages",
+     "start": 189.283,
+     "end": 189.923
+    },
+    {
+     "t": "collect.",
+     "start": 189.923,
+     "end": 190.613
+    }
+   ]
+  },
+  {
+   "text": "But wait.",
+   "unit": "b2b",
+   "start": 191.113,
+   "end": 192.048,
+   "speech_start": 191.113,
+   "speech_end": 191.601,
+   "words": [
+    {
+     "t": "But",
+     "start": 191.113,
+     "end": 191.345
+    },
+    {
+     "t": "wait.",
+     "start": 191.345,
+     "end": 191.601
+    }
+   ]
+  },
+  {
+   "text": "Cages explain shrinking.",
+   "unit": "b2b",
+   "start": 192.048,
+   "end": 194.178,
+   "speech_start": 192.048,
+   "speech_end": 193.832,
+   "words": [
+    {
+     "t": "Cages",
+     "start": 192.048,
+     "end": 192.608
+    },
+    {
+     "t": "explain",
+     "start": 192.608,
+     "end": 193.198
+    },
+    {
+     "t": "shrinking.",
+     "start": 193.198,
+     "end": 193.832
+    }
+   ]
+  },
+  {
+   "text": "They do not explain everything.",
+   "unit": "b2b",
+   "start": 194.178,
+   "end": 196.736,
+   "speech_start": 194.178,
+   "speech_end": 195.824,
+   "words": [
+    {
+     "t": "They",
+     "start": 194.178,
+     "end": 194.37
+    },
+    {
+     "t": "do",
+     "start": 194.37,
+     "end": 194.543
+    },
+    {
+     "t": "not",
+     "start": 194.543,
+     "end": 194.726
+    },
+    {
+     "t": "explain",
+     "start": 194.726,
+     "end": 195.102
+    },
+    {
+     "t": "everything.",
+     "start": 195.102,
+     "end": 195.824
+    }
+   ]
+  },
+  {
+   "text": "Balerion the Black Dread grew vast in that same age.",
+   "unit": "b2b",
+   "start": 196.736,
+   "end": 200.741,
+   "speech_start": 196.736,
+   "speech_end": 200.007,
+   "words": [
+    {
+     "t": "Balerion",
+     "start": 196.736,
+     "end": 197.516
+    },
+    {
+     "t": "the",
+     "start": 197.516,
+     "end": 197.781
+    },
+    {
+     "t": "Black",
+     "start": 197.781,
+     "end": 198.073
+    },
+    {
+     "t": "Dread",
+     "start": 198.073,
+     "end": 198.365
+    },
+    {
+     "t": "grew",
+     "start": 198.365,
+     "end": 198.643
+    },
+    {
+     "t": "vast",
+     "start": 198.643,
+     "end": 198.921
+    },
+    {
+     "t": "in",
+     "start": 198.921,
+     "end": 199.172
+    },
+    {
+     "t": "that",
+     "start": 199.172,
+     "end": 199.451
+    },
+    {
+     "t": "same",
+     "start": 199.451,
+     "end": 199.729
+    },
+    {
+     "t": "age.",
+     "start": 199.729,
+     "end": 200.007
+    }
+   ]
+  },
+  {
+   "text": "The mechanism is real.",
+   "unit": "b2b",
+   "start": 200.741,
+   "end": 201.726,
+   "speech_start": 200.741,
+   "speech_end": 201.575,
+   "words": [
+    {
+     "t": "The",
+     "start": 200.741,
+     "end": 200.879
+    },
+    {
+     "t": "mechanism",
+     "start": 200.879,
+     "end": 201.292
+    },
+    {
+     "t": "is",
+     "start": 201.292,
+     "end": 201.423
+    },
+    {
+     "t": "real.",
+     "start": 201.423,
+     "end": 201.575
+    }
+   ]
+  },
+  {
+   "text": "It is not the whole murder.",
+   "unit": "b2b",
+   "start": 201.726,
+   "end": 203.776,
+   "speech_start": 201.726,
+   "speech_end": 203.72,
+   "words": [
+    {
+     "t": "It",
+     "start": 201.726,
+     "end": 201.874
+    },
+    {
+     "t": "is",
+     "start": 201.874,
+     "end": 202.022
+    },
+    {
+     "t": "not",
+     "start": 202.022,
+     "end": 202.177
+    },
+    {
+     "t": "the",
+     "start": 202.177,
+     "end": 202.333
+    },
+    {
+     "t": "whole",
+     "start": 203.056,
+     "end": 203.288
+    },
+    {
+     "t": "murder.",
+     "start": 203.288,
+     "end": 203.72
+    }
+   ]
+  },
+  {
+   "text": "Something else was shrinking the bloodline itself.",
+   "unit": "b2b",
+   "start": 203.776,
+   "end": 208.3,
+   "speech_start": 203.776,
+   "speech_end": 208.3,
+   "words": [
+    {
+     "t": "Something",
+     "start": 203.776,
+     "end": 204.683
+    },
+    {
+     "t": "else",
+     "start": 205.175,
+     "end": 205.524
+    },
+    {
+     "t": "was",
+     "start": 205.524,
+     "end": 205.857
+    },
+    {
+     "t": "shrinking",
+     "start": 205.857,
+     "end": 206.572
+    },
+    {
+     "t": "the",
+     "start": 206.572,
+     "end": 206.904
+    },
+    {
+     "t": "bloodline",
+     "start": 206.904,
+     "end": 207.619
+    },
+    {
+     "t": "itself.",
+     "start": 207.619,
+     "end": 208.3
+    }
+   ]
+  },
+  {
+   "text": "Then the family turned its fire inward.",
+   "unit": "b3a",
+   "start": 208.3,
+   "end": 211.226,
+   "speech_start": 208.3,
+   "speech_end": 210.688,
+   "words": [
+    {
+     "t": "Then",
+     "start": 208.3,
+     "end": 208.529
+    },
+    {
+     "t": "the",
+     "start": 208.529,
+     "end": 208.746
+    },
+    {
+     "t": "family",
+     "start": 208.746,
+     "end": 209.364
+    },
+    {
+     "t": "turned",
+     "start": 209.364,
+     "end": 209.798
+    },
+    {
+     "t": "its",
+     "start": 209.798,
+     "end": 210.015
+    },
+    {
+     "t": "fire",
+     "start": 210.015,
+     "end": 210.243
+    },
+    {
+     "t": "inward.",
+     "start": 210.243,
+     "end": 210.688
+    }
+   ]
+  },
+  {
+   "text": "The Dance of the Dragons.",
+   "unit": "b3a",
+   "start": 211.226,
+   "end": 213.224,
+   "speech_start": 211.226,
+   "speech_end": 212.659,
+   "words": [
+    {
+     "t": "The",
+     "start": 211.226,
+     "end": 211.459
+    },
+    {
+     "t": "Dance",
+     "start": 211.459,
+     "end": 211.716
+    },
+    {
+     "t": "of",
+     "start": 211.716,
+     "end": 211.937
+    },
+    {
+     "t": "the",
+     "start": 211.937,
+     "end": 212.17
+    },
+    {
+     "t": "Dragons.",
+     "start": 212.17,
+     "end": 212.659
+    }
+   ]
+  },
+  {
+   "text": "Targaryen against Targaryen.",
+   "unit": "b3a",
+   "start": 213.224,
+   "end": 216.295,
+   "speech_start": 213.224,
+   "speech_end": 216.093,
+   "words": [
+    {
+     "t": "Targaryen",
+     "start": 213.224,
+     "end": 214.362
+    },
+    {
+     "t": "against",
+     "start": 214.362,
+     "end": 215.139
+    },
+    {
+     "t": "Targaryen.",
+     "start": 215.579,
+     "end": 216.093
+    }
+   ]
+  },
+  {
+   "text": "Dragon against dragon.",
+   "unit": "b3a",
+   "start": 216.295,
+   "end": 218.098,
+   "speech_start": 216.295,
+   "speech_end": 217.149,
+   "words": [
+    {
+     "t": "Dragon",
+     "start": 216.295,
+     "end": 216.575
+    },
+    {
+     "t": "against",
+     "start": 216.575,
+     "end": 216.862
+    },
+    {
+     "t": "dragon.",
+     "start": 216.862,
+     "end": 217.149
+    }
+   ]
+  },
+  {
+   "text": "At the start, twenty dragons lived.",
+   "unit": "b3a",
+   "start": 218.098,
+   "end": 221.547,
+   "speech_start": 218.098,
+   "speech_end": 220.819,
+   "words": [
+    {
+     "t": "At",
+     "start": 218.098,
+     "end": 218.345
+    },
+    {
+     "t": "the",
+     "start": 218.345,
+     "end": 218.605
+    },
+    {
+     "t": "start,",
+     "start": 218.605,
+     "end": 218.904
+    },
+    {
+     "t": "twenty",
+     "start": 219.33,
+     "end": 219.822
+    },
+    {
+     "t": "dragons",
+     "start": 219.822,
+     "end": 220.327
+    },
+    {
+     "t": "lived.",
+     "start": 220.327,
+     "end": 220.819
+    }
+   ]
+  },
+  {
+   "text": "More than ever before.",
+   "unit": "b3a",
+   "start": 221.547,
+   "end": 223.344,
+   "speech_start": 221.547,
+   "speech_end": 222.714,
+   "words": [
+    {
+     "t": "More",
+     "start": 221.547,
+     "end": 221.75
+    },
+    {
+     "t": "than",
+     "start": 221.75,
+     "end": 221.952
+    },
+    {
+     "t": "ever",
+     "start": 221.952,
+     "end": 222.318
+    },
+    {
+     "t": "before.",
+     "start": 222.318,
+     "end": 222.714
+    }
+   ]
+  },
+  {
+   "text": "Or ever again.",
+   "unit": "b3a",
+   "start": 223.344,
+   "end": 224.069,
+   "speech_start": 223.344,
+   "speech_end": 223.708,
+   "words": [
+    {
+     "t": "Or",
+     "start": 223.344,
+     "end": 223.415
+    },
+    {
+     "t": "ever",
+     "start": 223.415,
+     "end": 223.558
+    },
+    {
+     "t": "again.",
+     "start": 223.558,
+     "end": 223.708
+    }
+   ]
+  },
+  {
+   "text": "In 129 AC it began.",
+   "unit": "b3a",
+   "start": 224.069,
+   "end": 225.388,
+   "speech_start": 224.069,
+   "speech_end": 224.907,
+   "words": [
+    {
+     "t": "In",
+     "start": 224.069,
+     "end": 224.148
+    },
+    {
+     "t": "129",
+     "start": 224.148,
+     "end": 224.583
+    },
+    {
+     "t": "AC",
+     "start": 224.583,
+     "end": 224.662
+    },
+    {
+     "t": "it",
+     "start": 224.662,
+     "end": 224.741
+    },
+    {
+     "t": "began.",
+     "start": 224.741,
+     "end": 224.907
+    }
+   ]
+  },
+  {
+   "text": "By mid 131, it ended.",
+   "unit": "b3a",
+   "start": 225.388,
+   "end": 227.674,
+   "speech_start": 225.388,
+   "speech_end": 227.554,
+   "words": [
+    {
+     "t": "By",
+     "start": 225.388,
+     "end": 225.59
+    },
+    {
+     "t": "mid",
+     "start": 225.59,
+     "end": 225.803
+    },
+    {
+     "t": "131,",
+     "start": 225.803,
+     "end": 226.927
+    },
+    {
+     "t": "it",
+     "start": 226.927,
+     "end": 227.129
+    },
+    {
+     "t": "ended.",
+     "start": 227.129,
+     "end": 227.554
+    }
+   ]
+  },
+  {
+   "text": "Riders burned armies.",
+   "unit": "b3a",
+   "start": 227.674,
+   "end": 228.723,
+   "speech_start": 227.674,
+   "speech_end": 228.307,
+   "words": [
+    {
+     "t": "Riders",
+     "start": 227.674,
+     "end": 227.883
+    },
+    {
+     "t": "burned",
+     "start": 227.883,
+     "end": 228.092
+    },
+    {
+     "t": "armies.",
+     "start": 228.092,
+     "end": 228.307
+    }
+   ]
+  },
+  {
+   "text": "Dragons burned each other.",
+   "unit": "b3a",
+   "start": 228.723,
+   "end": 231.886,
+   "speech_start": 228.723,
+   "speech_end": 231.264,
+   "words": [
+    {
+     "t": "Dragons",
+     "start": 228.723,
+     "end": 229.46
+    },
+    {
+     "t": "burned",
+     "start": 229.46,
+     "end": 230.179
+    },
+    {
+     "t": "each",
+     "start": 230.179,
+     "end": 230.556
+    },
+    {
+     "t": "other.",
+     "start": 230.751,
+     "end": 231.264
+    }
+   ]
+  },
+  {
+   "text": "They fell over fields.",
+   "unit": "b3a",
+   "start": 231.886,
+   "end": 233.587,
+   "speech_start": 231.886,
+   "speech_end": 233.27,
+   "words": [
+    {
+     "t": "They",
+     "start": 231.886,
+     "end": 232.165
+    },
+    {
+     "t": "fell",
+     "start": 232.165,
+     "end": 232.445
+    },
+    {
+     "t": "over",
+     "start": 232.445,
+     "end": 232.95
+    },
+    {
+     "t": "fields.",
+     "start": 232.95,
+     "end": 233.27
+    }
+   ]
+  },
+  {
+   "text": "They fell into lakes.",
+   "unit": "b3a",
+   "start": 233.587,
+   "end": 235.285,
+   "speech_start": 233.587,
+   "speech_end": 234.87,
+   "words": [
+    {
+     "t": "They",
+     "start": 233.587,
+     "end": 233.811
+    },
+    {
+     "t": "fell",
+     "start": 233.811,
+     "end": 234.036
+    },
+    {
+     "t": "into",
+     "start": 234.036,
+     "end": 234.442
+    },
+    {
+     "t": "lakes.",
+     "start": 234.442,
+     "end": 234.87
+    }
+   ]
+  },
+  {
+   "text": "Add dragonfire to dragonfire, and victory means ashes.",
+   "unit": "b3a",
+   "start": 235.285,
+   "end": 240.674,
+   "speech_start": 235.285,
+   "speech_end": 240.384,
+   "words": [
+    {
+     "t": "Add",
+     "start": 235.285,
+     "end": 235.577
+    },
+    {
+     "t": "dragonfire",
+     "start": 235.577,
+     "end": 236.469
+    },
+    {
+     "t": "to",
+     "start": 236.7,
+     "end": 237.292
+    },
+    {
+     "t": "dragonfire,",
+     "start": 237.467,
+     "end": 238.02
+    },
+    {
+     "t": "and",
+     "start": 238.02,
+     "end": 238.199
+    },
+    {
+     "t": "victory",
+     "start": 238.663,
+     "end": 239.494
+    },
+    {
+     "t": "means",
+     "start": 239.494,
+     "end": 239.81
+    },
+    {
+     "t": "ashes.",
+     "start": 239.81,
+     "end": 240.384
+    }
+   ]
+  },
+  {
+   "text": "The winners inherited a throne over corpses.",
+   "unit": "b3a",
+   "start": 240.674,
+   "end": 242.907,
+   "speech_start": 240.674,
+   "speech_end": 242.285,
+   "words": [
+    {
+     "t": "The",
+     "start": 240.674,
+     "end": 240.798
+    },
+    {
+     "t": "winners",
+     "start": 240.798,
+     "end": 241.053
+    },
+    {
+     "t": "inherited",
+     "start": 241.053,
+     "end": 241.532
+    },
+    {
+     "t": "a",
+     "start": 241.532,
+     "end": 241.644
+    },
+    {
+     "t": "throne",
+     "start": 241.644,
+     "end": 241.787
+    },
+    {
+     "t": "over",
+     "start": 241.787,
+     "end": 242.023
+    },
+    {
+     "t": "corpses.",
+     "start": 242.023,
+     "end": 242.285
+    }
+   ]
+  },
+  {
+   "text": "And a sky with almost nothing left in it.",
+   "unit": "b3a",
+   "start": 242.907,
+   "end": 248.131,
+   "speech_start": 242.907,
+   "speech_end": 247.738,
+   "words": [
+    {
+     "t": "And",
+     "start": 242.907,
+     "end": 243.293
+    },
+    {
+     "t": "a",
+     "start": 243.293,
+     "end": 243.64
+    },
+    {
+     "t": "sky",
+     "start": 243.64,
+     "end": 244.027
+    },
+    {
+     "t": "with",
+     "start": 244.027,
+     "end": 244.433
+    },
+    {
+     "t": "almost",
+     "start": 244.433,
+     "end": 245.206
+    },
+    {
+     "t": "nothing",
+     "start": 245.665,
+     "end": 246.507
+    },
+    {
+     "t": "left",
+     "start": 246.507,
+     "end": 246.938
+    },
+    {
+     "t": "in",
+     "start": 246.938,
+     "end": 247.328
+    },
+    {
+     "t": "it.",
+     "start": 247.328,
+     "end": 247.738
+    }
+   ]
+  },
+  {
+   "text": "The mob in King's Landing rose too.",
+   "unit": "b3a",
+   "start": 248.131,
+   "end": 250.471,
+   "speech_start": 248.131,
+   "speech_end": 250.048,
+   "words": [
+    {
+     "t": "The",
+     "start": 248.131,
+     "end": 248.363
+    },
+    {
+     "t": "mob",
+     "start": 248.363,
+     "end": 248.595
+    },
+    {
+     "t": "in",
+     "start": 248.595,
+     "end": 248.816
+    },
+    {
+     "t": "King's",
+     "start": 248.816,
+     "end": 249.084
+    },
+    {
+     "t": "Landing",
+     "start": 249.084,
+     "end": 249.56
+    },
+    {
+     "t": "rose",
+     "start": 249.56,
+     "end": 249.804
+    },
+    {
+     "t": "too.",
+     "start": 249.804,
+     "end": 250.048
+    }
+   ]
+  },
+  {
+   "text": "Hungry.",
+   "unit": "b3a",
+   "start": 250.471,
+   "end": 251.214,
+   "speech_start": 250.471,
+   "speech_end": 250.942,
+   "words": [
+    {
+     "t": "Hungry.",
+     "start": 250.471,
+     "end": 250.942
+    }
+   ]
+  },
+  {
+   "text": "Desperate.",
+   "unit": "b3a",
+   "start": 251.214,
+   "end": 251.928,
+   "speech_start": 251.214,
+   "speech_end": 251.67,
+   "words": [
+    {
+     "t": "Desperate.",
+     "start": 251.214,
+     "end": 251.67
+    }
+   ]
+  },
+  {
+   "text": "Terrified.",
+   "unit": "b3a",
+   "start": 251.928,
+   "end": 252.984,
+   "speech_start": 251.928,
+   "speech_end": 252.562,
+   "words": [
+    {
+     "t": "Terrified.",
+     "start": 251.928,
+     "end": 252.562
+    }
+   ]
+  },
+  {
+   "text": "A one handed prophet stirred them.",
+   "unit": "b3a",
+   "start": 252.984,
+   "end": 255.908,
+   "speech_start": 252.984,
+   "speech_end": 255.731,
+   "words": [
+    {
+     "t": "A",
+     "start": 252.984,
+     "end": 253.247
+    },
+    {
+     "t": "one",
+     "start": 253.247,
+     "end": 253.541
+    },
+    {
+     "t": "handed",
+     "start": 253.541,
+     "end": 254.127
+    },
+    {
+     "t": "prophet",
+     "start": 254.127,
+     "end": 254.729
+    },
+    {
+     "t": "stirred",
+     "start": 255.135,
+     "end": 255.523
+    },
+    {
+     "t": "them.",
+     "start": 255.523,
+     "end": 255.731
+    }
+   ]
+  },
+  {
+   "text": "The Shepherd, he was called.",
+   "unit": "b3a",
+   "start": 255.908,
+   "end": 258.495,
+   "speech_start": 255.908,
+   "speech_end": 258.439,
+   "words": [
+    {
+     "t": "The",
+     "start": 255.908,
+     "end": 256.098
+    },
+    {
+     "t": "Shepherd,",
+     "start": 256.098,
+     "end": 256.506
+    },
+    {
+     "t": "he",
+     "start": 256.947,
+     "end": 257.301
+    },
+    {
+     "t": "was",
+     "start": 257.301,
+     "end": 257.674
+    },
+    {
+     "t": "called.",
+     "start": 257.674,
+     "end": 258.439
+    }
+   ]
+  },
+  {
+   "text": "He told the city the dragons were evil.",
+   "unit": "b3a",
+   "start": 258.495,
+   "end": 261.876,
+   "speech_start": 258.495,
+   "speech_end": 260.879,
+   "words": [
+    {
+     "t": "He",
+     "start": 258.495,
+     "end": 258.622
+    },
+    {
+     "t": "told",
+     "start": 258.622,
+     "end": 258.764
+    },
+    {
+     "t": "the",
+     "start": 258.764,
+     "end": 258.898
+    },
+    {
+     "t": "city",
+     "start": 259.32,
+     "end": 259.693
+    },
+    {
+     "t": "the",
+     "start": 259.693,
+     "end": 259.889
+    },
+    {
+     "t": "dragons",
+     "start": 259.889,
+     "end": 260.291
+    },
+    {
+     "t": "were",
+     "start": 260.291,
+     "end": 260.497
+    },
+    {
+     "t": "evil.",
+     "start": 260.497,
+     "end": 260.879
+    }
+   ]
+  },
+  {
+   "text": "The source of every sorrow.",
+   "unit": "b3a",
+   "start": 261.876,
+   "end": 264.527,
+   "speech_start": 261.876,
+   "speech_end": 263.62,
+   "words": [
+    {
+     "t": "The",
+     "start": 261.876,
+     "end": 262.095
+    },
+    {
+     "t": "source",
+     "start": 262.095,
+     "end": 262.348
+    },
+    {
+     "t": "of",
+     "start": 262.348,
+     "end": 262.557
+    },
+    {
+     "t": "every",
+     "start": 262.557,
+     "end": 263.17
+    },
+    {
+     "t": "sorrow.",
+     "start": 263.17,
+     "end": 263.62
+    }
+   ]
+  },
+  {
+   "text": "So the crowd marched on the pit.",
+   "unit": "b3a",
+   "start": 264.527,
+   "end": 267.119,
+   "speech_start": 264.527,
+   "speech_end": 266.166,
+   "words": [
+    {
+     "t": "So",
+     "start": 264.527,
+     "end": 264.719
+    },
+    {
+     "t": "the",
+     "start": 264.719,
+     "end": 264.922
+    },
+    {
+     "t": "crowd",
+     "start": 264.922,
+     "end": 265.144
+    },
+    {
+     "t": "marched",
+     "start": 265.144,
+     "end": 265.559
+    },
+    {
+     "t": "on",
+     "start": 265.559,
+     "end": 265.751
+    },
+    {
+     "t": "the",
+     "start": 265.751,
+     "end": 265.954
+    },
+    {
+     "t": "pit.",
+     "start": 265.954,
+     "end": 266.166
+    }
+   ]
+  },
+  {
+   "text": "They broke its smaller doors.",
+   "unit": "b3a",
+   "start": 267.119,
+   "end": 270.379,
+   "speech_start": 267.119,
+   "speech_end": 269.499,
+   "words": [
+    {
+     "t": "They",
+     "start": 267.119,
+     "end": 267.512
+    },
+    {
+     "t": "broke",
+     "start": 267.512,
+     "end": 267.925
+    },
+    {
+     "t": "its",
+     "start": 267.925,
+     "end": 268.3
+    },
+    {
+     "t": "smaller",
+     "start": 268.3,
+     "end": 269.068
+    },
+    {
+     "t": "doors.",
+     "start": 269.068,
+     "end": 269.499
+    }
+   ]
+  },
+  {
+   "text": "Chained dragons fought from their cells.",
+   "unit": "b3a",
+   "start": 270.379,
+   "end": 272.456,
+   "speech_start": 270.379,
+   "speech_end": 271.993,
+   "words": [
+    {
+     "t": "Chained",
+     "start": 270.379,
+     "end": 270.628
+    },
+    {
+     "t": "dragons",
+     "start": 270.628,
+     "end": 270.878
+    },
+    {
+     "t": "fought",
+     "start": 270.878,
+     "end": 271.019
+    },
+    {
+     "t": "from",
+     "start": 271.514,
+     "end": 271.666
+    },
+    {
+     "t": "their",
+     "start": 271.666,
+     "end": 271.826
+    },
+    {
+     "t": "cells.",
+     "start": 271.826,
+     "end": 271.993
+    }
+   ]
+  },
+  {
+   "text": "Tails.",
+   "unit": "b3a",
+   "start": 272.456,
+   "end": 273.471,
+   "speech_start": 272.456,
+   "speech_end": 273.062,
+   "words": [
+    {
+     "t": "Tails.",
+     "start": 272.456,
+     "end": 273.062
+    }
+   ]
+  },
+  {
+   "text": "Teeth.",
+   "unit": "b3a",
+   "start": 273.471,
+   "end": 273.837,
+   "speech_start": 273.471,
+   "speech_end": 273.657,
+   "words": [
+    {
+     "t": "Teeth.",
+     "start": 273.471,
+     "end": 273.657
+    }
+   ]
+  },
+  {
+   "text": "Wings.",
+   "unit": "b3a",
+   "start": 273.837,
+   "end": 274.202,
+   "speech_start": 273.837,
+   "speech_end": 274.022,
+   "words": [
+    {
+     "t": "Wings.",
+     "start": 273.837,
+     "end": 274.022
+    }
+   ]
+  },
+  {
+   "text": "Flame.",
+   "unit": "b3a",
+   "start": 274.202,
+   "end": 274.568,
+   "speech_start": 274.202,
+   "speech_end": 274.352,
+   "words": [
+    {
+     "t": "Flame.",
+     "start": 274.202,
+     "end": 274.352
+    }
+   ]
+  },
+  {
+   "text": "They killed many before they fell.",
+   "unit": "b3a",
+   "start": 274.568,
+   "end": 278.045,
+   "speech_start": 274.568,
+   "speech_end": 277.986,
+   "words": [
+    {
+     "t": "They",
+     "start": 274.568,
+     "end": 274.958
+    },
+    {
+     "t": "killed",
+     "start": 274.958,
+     "end": 275.702
+    },
+    {
+     "t": "many",
+     "start": 275.702,
+     "end": 276.407
+    },
+    {
+     "t": "before",
+     "start": 276.922,
+     "end": 277.434
+    },
+    {
+     "t": "they",
+     "start": 277.434,
+     "end": 277.703
+    },
+    {
+     "t": "fell.",
+     "start": 277.703,
+     "end": 277.986
+    }
+   ]
+  },
+  {
+   "text": "Unable to escape, unable to fly.",
+   "unit": "b3a",
+   "start": 278.045,
+   "end": 279.579,
+   "speech_start": 278.045,
+   "speech_end": 279.221,
+   "words": [
+    {
+     "t": "Unable",
+     "start": 278.045,
+     "end": 278.306
+    },
+    {
+     "t": "to",
+     "start": 278.306,
+     "end": 278.43
+    },
+    {
+     "t": "escape,",
+     "start": 278.43,
+     "end": 278.698
+    },
+    {
+     "t": "unable",
+     "start": 278.698,
+     "end": 278.959
+    },
+    {
+     "t": "to",
+     "start": 278.959,
+     "end": 279.083
+    },
+    {
+     "t": "fly.",
+     "start": 279.083,
+     "end": 279.221
+    }
+   ]
+  },
+  {
+   "text": "Rhaenyra's own dragon came to help.",
+   "unit": "b3a",
+   "start": 279.579,
+   "end": 283.001,
+   "speech_start": 279.579,
+   "speech_end": 282.928,
+   "words": [
+    {
+     "t": "Rhaenyra's",
+     "start": 279.579,
+     "end": 280.558
+    },
+    {
+     "t": "own",
+     "start": 280.558,
+     "end": 280.879
+    },
+    {
+     "t": "dragon",
+     "start": 280.879,
+     "end": 281.521
+    },
+    {
+     "t": "came",
+     "start": 281.935,
+     "end": 282.272
+    },
+    {
+     "t": "to",
+     "start": 282.272,
+     "end": 282.576
+    },
+    {
+     "t": "help.",
+     "start": 282.576,
+     "end": 282.928
+    }
+   ]
+  },
+  {
+   "text": "No one knows exactly what happened next.",
+   "unit": "b3a",
+   "start": 283.001,
+   "end": 287.104,
+   "speech_start": 283.001,
+   "speech_end": 286.559,
+   "words": [
+    {
+     "t": "No",
+     "start": 283.001,
+     "end": 283.359
+    },
+    {
+     "t": "one",
+     "start": 283.359,
+     "end": 283.737
+    },
+    {
+     "t": "knows",
+     "start": 283.737,
+     "end": 284.152
+    },
+    {
+     "t": "exactly",
+     "start": 284.56,
+     "end": 285.284
+    },
+    {
+     "t": "what",
+     "start": 285.284,
+     "end": 285.547
+    },
+    {
+     "t": "happened",
+     "start": 285.547,
+     "end": 286.283
+    },
+    {
+     "t": "next.",
+     "start": 286.283,
+     "end": 286.559
+    }
+   ]
+  },
+  {
+   "text": "Only that she died in the fire below.",
+   "unit": "b3a",
+   "start": 287.104,
+   "end": 290.298,
+   "speech_start": 287.104,
+   "speech_end": 289.882,
+   "words": [
+    {
+     "t": "Only",
+     "start": 287.104,
+     "end": 287.592
+    },
+    {
+     "t": "that",
+     "start": 287.592,
+     "end": 287.863
+    },
+    {
+     "t": "she",
+     "start": 287.863,
+     "end": 288.12
+    },
+    {
+     "t": "died",
+     "start": 288.12,
+     "end": 288.39
+    },
+    {
+     "t": "in",
+     "start": 288.39,
+     "end": 288.634
+    },
+    {
+     "t": "the",
+     "start": 288.634,
+     "end": 288.891
+    },
+    {
+     "t": "fire",
+     "start": 289.376,
+     "end": 289.55
+    },
+    {
+     "t": "below.",
+     "start": 289.55,
+     "end": 289.882
+    }
+   ]
+  },
+  {
+   "text": "Twenty dragons became four.",
+   "unit": "b3a",
+   "start": 290.298,
+   "end": 291.656,
+   "speech_start": 290.298,
+   "speech_end": 291.058,
+   "words": [
+    {
+     "t": "Twenty",
+     "start": 290.298,
+     "end": 290.51
+    },
+    {
+     "t": "dragons",
+     "start": 290.51,
+     "end": 290.728
+    },
+    {
+     "t": "became",
+     "start": 290.728,
+     "end": 290.941
+    },
+    {
+     "t": "four.",
+     "start": 290.941,
+     "end": 291.058
+    }
+   ]
+  },
+  {
+   "text": "Twenty.",
+   "unit": "b3a",
+   "start": 291.656,
+   "end": 293.76,
+   "speech_start": 291.656,
+   "speech_end": 293.211,
+   "words": [
+    {
+     "t": "Twenty.",
+     "start": 291.656,
+     "end": 293.211
+    }
+   ]
+  },
+  {
+   "text": "Then four.",
+   "unit": "b3a",
+   "start": 293.76,
+   "end": 294.382,
+   "speech_start": 293.76,
+   "speech_end": 294.315,
+   "words": [
+    {
+     "t": "Then",
+     "start": 293.76,
+     "end": 294.031
+    },
+    {
+     "t": "four.",
+     "start": 294.031,
+     "end": 294.315
+    }
+   ]
+  },
+  {
+   "text": "That is not a decline.",
+   "unit": "b3a",
+   "start": 294.382,
+   "end": 295.781,
+   "speech_start": 294.382,
+   "speech_end": 295.18,
+   "words": [
+    {
+     "t": "That",
+     "start": 294.382,
+     "end": 294.522
+    },
+    {
+     "t": "is",
+     "start": 294.522,
+     "end": 294.648
+    },
+    {
+     "t": "not",
+     "start": 294.648,
+     "end": 294.781
+    },
+    {
+     "t": "a",
+     "start": 294.781,
+     "end": 294.901
+    },
+    {
+     "t": "decline.",
+     "start": 294.901,
+     "end": 295.18
+    }
+   ]
+  },
+  {
+   "text": "That is an execution.",
+   "unit": "b3a",
+   "start": 295.781,
+   "end": 297.867,
+   "speech_start": 295.781,
+   "speech_end": 297.801,
+   "words": [
+    {
+     "t": "That",
+     "start": 295.781,
+     "end": 296.186
+    },
+    {
+     "t": "is",
+     "start": 296.186,
+     "end": 296.552
+    },
+    {
+     "t": "an",
+     "start": 296.552,
+     "end": 296.918
+    },
+    {
+     "t": "execution.",
+     "start": 297.335,
+     "end": 297.801
+    }
+   ]
+  },
+  {
+   "text": "In two years, the sky emptied.",
+   "unit": "b3a",
+   "start": 297.867,
+   "end": 300.978,
+   "speech_start": 297.867,
+   "speech_end": 300.449,
+   "words": [
+    {
+     "t": "In",
+     "start": 297.867,
+     "end": 298.104
+    },
+    {
+     "t": "two",
+     "start": 298.104,
+     "end": 298.355
+    },
+    {
+     "t": "years,",
+     "start": 298.906,
+     "end": 299.245
+    },
+    {
+     "t": "the",
+     "start": 299.245,
+     "end": 299.538
+    },
+    {
+     "t": "sky",
+     "start": 299.538,
+     "end": 299.832
+    },
+    {
+     "t": "emptied.",
+     "start": 299.832,
+     "end": 300.449
+    }
+   ]
+  },
+  {
+   "text": "Four dragons remained.",
+   "unit": "b3a",
+   "start": 300.978,
+   "end": 302.142,
+   "speech_start": 300.978,
+   "speech_end": 301.602,
+   "words": [
+    {
+     "t": "Four",
+     "start": 300.978,
+     "end": 301.085
+    },
+    {
+     "t": "dragons",
+     "start": 301.085,
+     "end": 301.295
+    },
+    {
+     "t": "remained.",
+     "start": 301.295,
+     "end": 301.602
+    }
+   ]
+  },
+  {
+   "text": "The Cannibal.",
+   "unit": "b3a",
+   "start": 302.142,
+   "end": 303.202,
+   "speech_start": 302.142,
+   "speech_end": 302.775,
+   "words": [
+    {
+     "t": "The",
+     "start": 302.142,
+     "end": 302.3
+    },
+    {
+     "t": "Cannibal.",
+     "start": 302.3,
+     "end": 302.775
+    }
+   ]
+  },
+  {
+   "text": "Wild.",
+   "unit": "b3a",
+   "start": 303.202,
+   "end": 303.565,
+   "speech_start": 303.202,
+   "speech_end": 303.385,
+   "words": [
+    {
+     "t": "Wild.",
+     "start": 303.202,
+     "end": 303.385
+    }
+   ]
+  },
+  {
+   "text": "Never ridden.",
+   "unit": "b3a",
+   "start": 303.565,
+   "end": 304.507,
+   "speech_start": 303.565,
+   "speech_end": 304.012,
+   "words": [
+    {
+     "t": "Never",
+     "start": 303.565,
+     "end": 303.783
+    },
+    {
+     "t": "ridden.",
+     "start": 303.783,
+     "end": 304.012
+    }
+   ]
+  },
+  {
+   "text": "Haunting Dragonstone's cliffs.",
+   "unit": "b3a",
+   "start": 304.507,
+   "end": 306.761,
+   "speech_start": 304.507,
+   "speech_end": 306.317,
+   "words": [
+    {
+     "t": "Haunting",
+     "start": 304.507,
+     "end": 305.028
+    },
+    {
+     "t": "Dragonstone's",
+     "start": 305.028,
+     "end": 306.019
+    },
+    {
+     "t": "cliffs.",
+     "start": 306.019,
+     "end": 306.317
+    }
+   ]
+  },
+  {
+   "text": "Sheepstealer.",
+   "unit": "b3a",
+   "start": 306.761,
+   "end": 308.06,
+   "speech_start": 306.761,
+   "speech_end": 307.599,
+   "words": [
+    {
+     "t": "Sheepstealer.",
+     "start": 306.761,
+     "end": 307.599
+    }
+   ]
+  },
+  {
+   "text": "Hidden in the Mountains of the Moon.",
+   "unit": "b3a",
+   "start": 308.06,
+   "end": 311.484,
+   "speech_start": 308.06,
+   "speech_end": 311.019,
+   "words": [
+    {
+     "t": "Hidden",
+     "start": 308.06,
+     "end": 308.636
+    },
+    {
+     "t": "in",
+     "start": 308.636,
+     "end": 308.908
+    },
+    {
+     "t": "the",
+     "start": 308.908,
+     "end": 309.196
+    },
+    {
+     "t": "Mountains",
+     "start": 309.196,
+     "end": 309.815
+    },
+    {
+     "t": "of",
+     "start": 310.304,
+     "end": 310.527
+    },
+    {
+     "t": "the",
+     "start": 310.527,
+     "end": 310.761
+    },
+    {
+     "t": "Moon.",
+     "start": 310.761,
+     "end": 311.019
+    }
+   ]
+  },
+  {
+   "text": "Silverwing.",
+   "unit": "b3a",
+   "start": 311.484,
+   "end": 313.373,
+   "speech_start": 311.484,
+   "speech_end": 312.85,
+   "words": [
+    {
+     "t": "Silverwing.",
+     "start": 311.484,
+     "end": 312.85
+    }
+   ]
+  },
+  {
+   "text": "She had carried a queen.",
+   "unit": "b3a",
+   "start": 313.373,
+   "end": 315.118,
+   "speech_start": 313.373,
+   "speech_end": 314.968,
+   "words": [
+    {
+     "t": "She",
+     "start": 313.373,
+     "end": 313.59
+    },
+    {
+     "t": "had",
+     "start": 313.59,
+     "end": 313.808
+    },
+    {
+     "t": "carried",
+     "start": 314.21,
+     "end": 314.589
+    },
+    {
+     "t": "a",
+     "start": 314.589,
+     "end": 314.755
+    },
+    {
+     "t": "queen.",
+     "start": 314.755,
+     "end": 314.968
+    }
+   ]
+  },
+  {
+   "text": "Then a pretender stole her.",
+   "unit": "b3a",
+   "start": 315.118,
+   "end": 316.315,
+   "speech_start": 315.118,
+   "speech_end": 315.814,
+   "words": [
+    {
+     "t": "Then",
+     "start": 315.118,
+     "end": 315.221
+    },
+    {
+     "t": "a",
+     "start": 315.221,
+     "end": 315.309
+    },
+    {
+     "t": "pretender",
+     "start": 315.309,
+     "end": 315.603
+    },
+    {
+     "t": "stole",
+     "start": 315.603,
+     "end": 315.711
+    },
+    {
+     "t": "her.",
+     "start": 315.711,
+     "end": 315.814
+    }
+   ]
+  },
+  {
+   "text": "Then grief took her to Red Lake.",
+   "unit": "b3a",
+   "start": 316.315,
+   "end": 319.886,
+   "speech_start": 316.315,
+   "speech_end": 319.247,
+   "words": [
+    {
+     "t": "Then",
+     "start": 316.315,
+     "end": 316.675
+    },
+    {
+     "t": "grief",
+     "start": 316.675,
+     "end": 317.051
+    },
+    {
+     "t": "took",
+     "start": 317.051,
+     "end": 317.411
+    },
+    {
+     "t": "her",
+     "start": 317.411,
+     "end": 317.752
+    },
+    {
+     "t": "to",
+     "start": 317.752,
+     "end": 318.077
+    },
+    {
+     "t": "Red",
+     "start": 318.733,
+     "end": 318.978
+    },
+    {
+     "t": "Lake.",
+     "start": 318.978,
+     "end": 319.247
+    }
+   ]
+  },
+  {
+   "text": "Feral.",
+   "unit": "b3a",
+   "start": 319.886,
+   "end": 320.366,
+   "speech_start": 319.886,
+   "speech_end": 320.186,
+   "words": [
+    {
+     "t": "Feral.",
+     "start": 319.886,
+     "end": 320.186
+    }
+   ]
+  },
+  {
+   "text": "Riderless.",
+   "unit": "b3a",
+   "start": 320.366,
+   "end": 321.167,
+   "speech_start": 320.366,
+   "speech_end": 320.565,
+   "words": [
+    {
+     "t": "Riderless.",
+     "start": 320.366,
+     "end": 320.565
+    }
+   ]
+  },
+  {
+   "text": "Waiting.",
+   "unit": "b3a",
+   "start": 321.167,
+   "end": 321.907,
+   "speech_start": 321.167,
+   "speech_end": 321.907,
+   "words": [
+    {
+     "t": "Waiting.",
+     "start": 321.167,
+     "end": 321.907
+    }
+   ]
+  },
+  {
+   "text": "And Morning.",
+   "unit": "b3b",
+   "start": 321.907,
+   "end": 322.786,
+   "speech_start": 321.907,
+   "speech_end": 322.48,
+   "words": [
+    {
+     "t": "And",
+     "start": 321.907,
+     "end": 322.092
+    },
+    {
+     "t": "Morning.",
+     "start": 322.092,
+     "end": 322.48
+    }
+   ]
+  },
+  {
+   "text": "A child, hatched during the war.",
+   "unit": "b3b",
+   "start": 322.786,
+   "end": 325.087,
+   "speech_start": 322.786,
+   "speech_end": 324.931,
+   "words": [
+    {
+     "t": "A",
+     "start": 322.786,
+     "end": 323.002
+    },
+    {
+     "t": "child,",
+     "start": 323.002,
+     "end": 323.279
+    },
+    {
+     "t": "hatched",
+     "start": 323.686,
+     "end": 323.961
+    },
+    {
+     "t": "during",
+     "start": 323.961,
+     "end": 324.229
+    },
+    {
+     "t": "the",
+     "start": 324.504,
+     "end": 324.712
+    },
+    {
+     "t": "war.",
+     "start": 324.712,
+     "end": 324.931
+    }
+   ]
+  },
+  {
+   "text": "No breeding future.",
+   "unit": "b3b",
+   "start": 325.087,
+   "end": 327.626,
+   "speech_start": 325.087,
+   "speech_end": 327.349,
+   "words": [
+    {
+     "t": "No",
+     "start": 325.087,
+     "end": 325.304
+    },
+    {
+     "t": "breeding",
+     "start": 325.304,
+     "end": 325.786
+    },
+    {
+     "t": "future.",
+     "start": 326.205,
+     "end": 327.349
+    }
+   ]
+  },
+  {
+   "text": "One feral with grief.",
+   "unit": "b3b",
+   "start": 327.626,
+   "end": 329.177,
+   "speech_start": 327.626,
+   "speech_end": 328.926,
+   "words": [
+    {
+     "t": "One",
+     "start": 327.626,
+     "end": 327.878
+    },
+    {
+     "t": "feral",
+     "start": 327.878,
+     "end": 328.37
+    },
+    {
+     "t": "with",
+     "start": 328.37,
+     "end": 328.635
+    },
+    {
+     "t": "grief.",
+     "start": 328.635,
+     "end": 328.926
+    }
+   ]
+  },
+  {
+   "text": "One wild and never tamed.",
+   "unit": "b3b",
+   "start": 329.177,
+   "end": 331.018,
+   "speech_start": 329.177,
+   "speech_end": 330.717,
+   "words": [
+    {
+     "t": "One",
+     "start": 329.177,
+     "end": 329.397
+    },
+    {
+     "t": "wild",
+     "start": 329.397,
+     "end": 329.628
+    },
+    {
+     "t": "and",
+     "start": 329.628,
+     "end": 329.848
+    },
+    {
+     "t": "never",
+     "start": 329.848,
+     "end": 330.277
+    },
+    {
+     "t": "tamed.",
+     "start": 330.277,
+     "end": 330.717
+    }
+   ]
+  },
+  {
+   "text": "One hidden away.",
+   "unit": "b3b",
+   "start": 331.018,
+   "end": 332.29,
+   "speech_start": 331.018,
+   "speech_end": 331.98,
+   "words": [
+    {
+     "t": "One",
+     "start": 331.018,
+     "end": 331.213
+    },
+    {
+     "t": "hidden",
+     "start": 331.213,
+     "end": 331.601
+    },
+    {
+     "t": "away.",
+     "start": 331.601,
+     "end": 331.98
+    }
+   ]
+  },
+  {
+   "text": "One child.",
+   "unit": "b3b",
+   "start": 332.29,
+   "end": 333.351,
+   "speech_start": 332.29,
+   "speech_end": 333.005,
+   "words": [
+    {
+     "t": "One",
+     "start": 332.29,
+     "end": 332.622
+    },
+    {
+     "t": "child.",
+     "start": 332.622,
+     "end": 333.005
+    }
+   ]
+  },
+  {
+   "text": "And then silence.",
+   "unit": "b3b",
+   "start": 333.351,
+   "end": 334.141,
+   "speech_start": 333.351,
+   "speech_end": 333.833,
+   "words": [
+    {
+     "t": "And",
+     "start": 333.351,
+     "end": 333.468
+    },
+    {
+     "t": "then",
+     "start": 333.468,
+     "end": 333.589
+    },
+    {
+     "t": "silence.",
+     "start": 333.589,
+     "end": 333.833
+    }
+   ]
+  },
+  {
+   "text": "They flew away.",
+   "unit": "b3b",
+   "start": 334.141,
+   "end": 335.207,
+   "speech_start": 334.141,
+   "speech_end": 334.789,
+   "words": [
+    {
+     "t": "They",
+     "start": 334.141,
+     "end": 334.31
+    },
+    {
+     "t": "flew",
+     "start": 334.31,
+     "end": 334.478
+    },
+    {
+     "t": "away.",
+     "start": 334.478,
+     "end": 334.789
+    }
+   ]
+  },
+  {
+   "text": "Nobody can prove where they died.",
+   "unit": "b3b",
+   "start": 335.207,
+   "end": 338.675,
+   "speech_start": 335.207,
+   "speech_end": 338.298,
+   "words": [
+    {
+     "t": "Nobody",
+     "start": 335.207,
+     "end": 336.078
+    },
+    {
+     "t": "can",
+     "start": 336.493,
+     "end": 336.83
+    },
+    {
+     "t": "prove",
+     "start": 336.83,
+     "end": 337.201
+    },
+    {
+     "t": "where",
+     "start": 337.201,
+     "end": 337.573
+    },
+    {
+     "t": "they",
+     "start": 337.573,
+     "end": 337.927
+    },
+    {
+     "t": "died.",
+     "start": 337.927,
+     "end": 338.298
+    }
+   ]
+  },
+  {
+   "text": "But shrinking had begun long before the Dance.",
+   "unit": "b3b",
+   "start": 338.675,
+   "end": 341.813,
+   "speech_start": 338.675,
+   "speech_end": 341.096,
+   "words": [
+    {
+     "t": "But",
+     "start": 338.675,
+     "end": 338.889
+    },
+    {
+     "t": "shrinking",
+     "start": 338.889,
+     "end": 339.35
+    },
+    {
+     "t": "had",
+     "start": 339.35,
+     "end": 339.564
+    },
+    {
+     "t": "begun",
+     "start": 339.564,
+     "end": 339.981
+    },
+    {
+     "t": "long",
+     "start": 339.981,
+     "end": 340.207
+    },
+    {
+     "t": "before",
+     "start": 340.207,
+     "end": 340.635
+    },
+    {
+     "t": "the",
+     "start": 340.635,
+     "end": 340.849
+    },
+    {
+     "t": "Dance.",
+     "start": 340.849,
+     "end": 341.096
+    }
+   ]
+  },
+  {
+   "text": "So the cage had a partner.",
+   "unit": "b3b",
+   "start": 341.813,
+   "end": 343.74,
+   "speech_start": 341.813,
+   "speech_end": 343.331,
+   "words": [
+    {
+     "t": "So",
+     "start": 341.813,
+     "end": 342.019
+    },
+    {
+     "t": "the",
+     "start": 342.019,
+     "end": 342.236
+    },
+    {
+     "t": "cage",
+     "start": 342.236,
+     "end": 342.464
+    },
+    {
+     "t": "had",
+     "start": 342.464,
+     "end": 342.68
+    },
+    {
+     "t": "a",
+     "start": 342.68,
+     "end": 342.875
+    },
+    {
+     "t": "partner.",
+     "start": 342.875,
+     "end": 343.331
+    }
+   ]
+  },
+  {
+   "text": "The blood itself.",
+   "unit": "b3b",
+   "start": 343.74,
+   "end": 345.051,
+   "speech_start": 343.74,
+   "speech_end": 345.051,
+   "words": [
+    {
+     "t": "The",
+     "start": 343.74,
+     "end": 344.056
+    },
+    {
+     "t": "blood",
+     "start": 344.056,
+     "end": 344.404
+    },
+    {
+     "t": "itself.",
+     "start": 344.404,
+     "end": 345.051
+    }
+   ]
+  },
+  {
+   "text": "Aegon came with three dragons.",
+   "unit": "b4",
+   "start": 345.051,
+   "end": 347.191,
+   "speech_start": 345.051,
+   "speech_end": 346.856,
+   "words": [
+    {
+     "t": "Aegon",
+     "start": 345.051,
+     "end": 345.536
+    },
+    {
+     "t": "came",
+     "start": 345.536,
+     "end": 345.798
+    },
+    {
+     "t": "with",
+     "start": 345.798,
+     "end": 346.059
+    },
+    {
+     "t": "three",
+     "start": 346.059,
+     "end": 346.333
+    },
+    {
+     "t": "dragons.",
+     "start": 346.333,
+     "end": 346.856
+    }
+   ]
+  },
+  {
+   "text": "Balerion.",
+   "unit": "b4",
+   "start": 347.191,
+   "end": 348.239,
+   "speech_start": 347.191,
+   "speech_end": 347.865,
+   "words": [
+    {
+     "t": "Balerion.",
+     "start": 347.191,
+     "end": 347.865
+    }
+   ]
+  },
+  {
+   "text": "Vhagar.",
+   "unit": "b4",
+   "start": 348.239,
+   "end": 348.716,
+   "speech_start": 348.239,
+   "speech_end": 348.536,
+   "words": [
+    {
+     "t": "Vhagar.",
+     "start": 348.239,
+     "end": 348.536
+    }
+   ]
+  },
+  {
+   "text": "Meraxes.",
+   "unit": "b4",
+   "start": 348.716,
+   "end": 349.262,
+   "speech_start": 348.716,
+   "speech_end": 348.902,
+   "words": [
+    {
+     "t": "Meraxes.",
+     "start": 348.716,
+     "end": 348.902
+    }
+   ]
+  },
+  {
+   "text": "Three animals became every dragon in Westeros.",
+   "unit": "b4",
+   "start": 349.262,
+   "end": 352.775,
+   "speech_start": 349.262,
+   "speech_end": 352.595,
+   "words": [
+    {
+     "t": "Three",
+     "start": 349.262,
+     "end": 349.476
+    },
+    {
+     "t": "animals",
+     "start": 349.476,
+     "end": 350.039
+    },
+    {
+     "t": "became",
+     "start": 350.425,
+     "end": 350.829
+    },
+    {
+     "t": "every",
+     "start": 350.829,
+     "end": 351.394
+    },
+    {
+     "t": "dragon",
+     "start": 351.394,
+     "end": 351.797
+    },
+    {
+     "t": "in",
+     "start": 351.797,
+     "end": 351.989
+    },
+    {
+     "t": "Westeros.",
+     "start": 351.989,
+     "end": 352.595
+    }
+   ]
+  },
+  {
+   "text": "Every egg.",
+   "unit": "b4",
+   "start": 352.775,
+   "end": 353.538,
+   "speech_start": 352.775,
+   "speech_end": 353.188,
+   "words": [
+    {
+     "t": "Every",
+     "start": 352.775,
+     "end": 353.075
+    },
+    {
+     "t": "egg.",
+     "start": 353.075,
+     "end": 353.188
+    }
+   ]
+  },
+  {
+   "text": "Every rider.",
+   "unit": "b4",
+   "start": 353.538,
+   "end": 354.497,
+   "speech_start": 353.538,
+   "speech_end": 354.13,
+   "words": [
+    {
+     "t": "Every",
+     "start": 353.538,
+     "end": 353.883
+    },
+    {
+     "t": "rider.",
+     "start": 353.883,
+     "end": 354.13
+    }
+   ]
+  },
+  {
+   "text": "Every generation.",
+   "unit": "b4",
+   "start": 354.497,
+   "end": 355.505,
+   "speech_start": 354.497,
+   "speech_end": 355.196,
+   "words": [
+    {
+     "t": "Every",
+     "start": 354.497,
+     "end": 354.787
+    },
+    {
+     "t": "generation.",
+     "start": 354.787,
+     "end": 355.196
+    }
+   ]
+  },
+  {
+   "text": "No new wild dragons arrived from Essos.",
+   "unit": "b4",
+   "start": 355.505,
+   "end": 360.068,
+   "speech_start": 355.505,
+   "speech_end": 359.588,
+   "words": [
+    {
+     "t": "No",
+     "start": 355.505,
+     "end": 355.795
+    },
+    {
+     "t": "new",
+     "start": 355.795,
+     "end": 356.101
+    },
+    {
+     "t": "wild",
+     "start": 356.101,
+     "end": 356.422
+    },
+    {
+     "t": "dragons",
+     "start": 356.814,
+     "end": 357.525
+    },
+    {
+     "t": "arrived",
+     "start": 357.525,
+     "end": 358.53
+    },
+    {
+     "t": "from",
+     "start": 358.53,
+     "end": 358.894
+    },
+    {
+     "t": "Essos.",
+     "start": 358.894,
+     "end": 359.588
+    }
+   ]
+  },
+  {
+   "text": "Valyria took its dragons to the grave.",
+   "unit": "b4",
+   "start": 360.068,
+   "end": 362.519,
+   "speech_start": 360.068,
+   "speech_end": 362.221,
+   "words": [
+    {
+     "t": "Valyria",
+     "start": 360.068,
+     "end": 360.685
+    },
+    {
+     "t": "took",
+     "start": 360.685,
+     "end": 360.909
+    },
+    {
+     "t": "its",
+     "start": 360.909,
+     "end": 361.123
+    },
+    {
+     "t": "dragons",
+     "start": 361.123,
+     "end": 361.56
+    },
+    {
+     "t": "to",
+     "start": 361.56,
+     "end": 361.762
+    },
+    {
+     "t": "the",
+     "start": 361.762,
+     "end": 361.975
+    },
+    {
+     "t": "grave.",
+     "start": 361.975,
+     "end": 362.221
+    }
+   ]
+  },
+  {
+   "text": "Westeros had only what Aegon landed.",
+   "unit": "b4",
+   "start": 362.519,
+   "end": 365.294,
+   "speech_start": 362.519,
+   "speech_end": 364.923,
+   "words": [
+    {
+     "t": "Westeros",
+     "start": 362.519,
+     "end": 363.17
+    },
+    {
+     "t": "had",
+     "start": 363.17,
+     "end": 363.39
+    },
+    {
+     "t": "only",
+     "start": 363.39,
+     "end": 363.809
+    },
+    {
+     "t": "what",
+     "start": 363.809,
+     "end": 364.041
+    },
+    {
+     "t": "Aegon",
+     "start": 364.041,
+     "end": 364.47
+    },
+    {
+     "t": "landed.",
+     "start": 364.47,
+     "end": 364.923
+    }
+   ]
+  },
+  {
+   "text": "And what survived a civil war.",
+   "unit": "b4",
+   "start": 365.294,
+   "end": 368.036,
+   "speech_start": 365.294,
+   "speech_end": 367.02,
+   "words": [
+    {
+     "t": "And",
+     "start": 365.294,
+     "end": 365.488
+    },
+    {
+     "t": "what",
+     "start": 365.488,
+     "end": 365.692
+    },
+    {
+     "t": "survived",
+     "start": 365.692,
+     "end": 366.264
+    },
+    {
+     "t": "a",
+     "start": 366.264,
+     "end": 366.438
+    },
+    {
+     "t": "civil",
+     "start": 366.438,
+     "end": 366.816
+    },
+    {
+     "t": "war.",
+     "start": 366.816,
+     "end": 367.02
+    }
+   ]
+  },
+  {
+   "text": "The Targaryens married brother to sister.",
+   "unit": "b4",
+   "start": 368.036,
+   "end": 370.649,
+   "speech_start": 368.036,
+   "speech_end": 370.258,
+   "words": [
+    {
+     "t": "The",
+     "start": 368.036,
+     "end": 368.235
+    },
+    {
+     "t": "Targaryens",
+     "start": 368.235,
+     "end": 368.843
+    },
+    {
+     "t": "married",
+     "start": 368.843,
+     "end": 369.252
+    },
+    {
+     "t": "brother",
+     "start": 369.252,
+     "end": 369.66
+    },
+    {
+     "t": "to",
+     "start": 369.66,
+     "end": 369.849
+    },
+    {
+     "t": "sister.",
+     "start": 369.849,
+     "end": 370.258
+    }
+   ]
+  },
+  {
+   "text": "Sister to brother.",
+   "unit": "b4",
+   "start": 370.649,
+   "end": 372.017,
+   "speech_start": 370.649,
+   "speech_end": 371.639,
+   "words": [
+    {
+     "t": "Sister",
+     "start": 370.649,
+     "end": 371.041
+    },
+    {
+     "t": "to",
+     "start": 371.041,
+     "end": 371.227
+    },
+    {
+     "t": "brother.",
+     "start": 371.227,
+     "end": 371.639
+    }
+   ]
+  },
+  {
+   "text": "Half blood to full blood.",
+   "unit": "b4",
+   "start": 372.017,
+   "end": 374.216,
+   "speech_start": 372.017,
+   "speech_end": 373.709,
+   "words": [
+    {
+     "t": "Half",
+     "start": 372.017,
+     "end": 372.27
+    },
+    {
+     "t": "blood",
+     "start": 372.27,
+     "end": 372.534
+    },
+    {
+     "t": "to",
+     "start": 372.534,
+     "end": 372.762
+    },
+    {
+     "t": "full",
+     "start": 372.95,
+     "end": 373.312
+    },
+    {
+     "t": "blood.",
+     "start": 373.312,
+     "end": 373.709
+    }
+   ]
+  },
+  {
+   "text": "The dragons shared that narrow tree.",
+   "unit": "b4",
+   "start": 374.216,
+   "end": 376.85,
+   "speech_start": 374.216,
+   "speech_end": 376.216,
+   "words": [
+    {
+     "t": "The",
+     "start": 374.216,
+     "end": 374.433
+    },
+    {
+     "t": "dragons",
+     "start": 374.433,
+     "end": 374.879
+    },
+    {
+     "t": "shared",
+     "start": 374.879,
+     "end": 375.314
+    },
+    {
+     "t": "that",
+     "start": 375.314,
+     "end": 375.542
+    },
+    {
+     "t": "narrow",
+     "start": 375.542,
+     "end": 375.977
+    },
+    {
+     "t": "tree.",
+     "start": 375.977,
+     "end": 376.216
+    }
+   ]
+  },
+  {
+   "text": "In other words, the family tree had only three roots.",
+   "unit": "b4",
+   "start": 376.85,
+   "end": 381.413,
+   "speech_start": 376.85,
+   "speech_end": 381.352,
+   "words": [
+    {
+     "t": "In",
+     "start": 376.85,
+     "end": 377.053
+    },
+    {
+     "t": "other",
+     "start": 377.053,
+     "end": 377.47
+    },
+    {
+     "t": "words,",
+     "start": 377.928,
+     "end": 378.214
+    },
+    {
+     "t": "the",
+     "start": 378.214,
+     "end": 378.462
+    },
+    {
+     "t": "family",
+     "start": 378.462,
+     "end": 379.169
+    },
+    {
+     "t": "tree",
+     "start": 379.169,
+     "end": 379.43
+    },
+    {
+     "t": "had",
+     "start": 379.43,
+     "end": 379.679
+    },
+    {
+     "t": "only",
+     "start": 379.679,
+     "end": 380.15
+    },
+    {
+     "t": "three",
+     "start": 380.573,
+     "end": 380.954
+    },
+    {
+     "t": "roots.",
+     "start": 380.954,
+     "end": 381.352
+    }
+   ]
+  },
+  {
+   "text": "Every branch twists back to them.",
+   "unit": "b4",
+   "start": 381.413,
+   "end": 382.807,
+   "speech_start": 381.413,
+   "speech_end": 382.435,
+   "words": [
+    {
+     "t": "Every",
+     "start": 381.413,
+     "end": 381.762
+    },
+    {
+     "t": "branch",
+     "start": 381.762,
+     "end": 381.905
+    },
+    {
+     "t": "twists",
+     "start": 381.905,
+     "end": 382.049
+    },
+    {
+     "t": "back",
+     "start": 382.049,
+     "end": 382.18
+    },
+    {
+     "t": "to",
+     "start": 382.18,
+     "end": 382.298
+    },
+    {
+     "t": "them.",
+     "start": 382.298,
+     "end": 382.435
+    }
+   ]
+  },
+  {
+   "text": "Generation after generation.",
+   "unit": "b4",
+   "start": 382.807,
+   "end": 386.78,
+   "speech_start": 382.807,
+   "speech_end": 386.498,
+   "words": [
+    {
+     "t": "Generation",
+     "start": 382.807,
+     "end": 384.148
+    },
+    {
+     "t": "after",
+     "start": 384.148,
+     "end": 384.819
+    },
+    {
+     "t": "generation.",
+     "start": 385.148,
+     "end": 386.498
+    }
+   ]
+  },
+  {
+   "text": "The roots never widen.",
+   "unit": "b4",
+   "start": 386.78,
+   "end": 388.267,
+   "speech_start": 386.78,
+   "speech_end": 387.891,
+   "words": [
+    {
+     "t": "The",
+     "start": 386.78,
+     "end": 386.964
+    },
+    {
+     "t": "roots",
+     "start": 386.964,
+     "end": 387.166
+    },
+    {
+     "t": "never",
+     "start": 387.166,
+     "end": 387.524
+    },
+    {
+     "t": "widen.",
+     "start": 387.524,
+     "end": 387.891
+    }
+   ]
+  },
+  {
+   "text": "They only tighten.",
+   "unit": "b4",
+   "start": 388.267,
+   "end": 389.352,
+   "speech_start": 388.267,
+   "speech_end": 389.172,
+   "words": [
+    {
+     "t": "They",
+     "start": 388.267,
+     "end": 388.455
+    },
+    {
+     "t": "only",
+     "start": 388.455,
+     "end": 388.795
+    },
+    {
+     "t": "tighten.",
+     "start": 388.795,
+     "end": 389.172
+    }
+   ]
+  },
+  {
+   "text": "The signs surfaced in the nests.",
+   "unit": "b4",
+   "start": 389.352,
+   "end": 391.28,
+   "speech_start": 389.352,
+   "speech_end": 391.192,
+   "words": [
+    {
+     "t": "The",
+     "start": 389.352,
+     "end": 389.531
+    },
+    {
+     "t": "signs",
+     "start": 389.531,
+     "end": 389.729
+    },
+    {
+     "t": "surfaced",
+     "start": 389.729,
+     "end": 390.259
+    },
+    {
+     "t": "in",
+     "start": 390.556,
+     "end": 390.751
+    },
+    {
+     "t": "the",
+     "start": 390.751,
+     "end": 390.956
+    },
+    {
+     "t": "nests.",
+     "start": 390.956,
+     "end": 391.192
+    }
+   ]
+  },
+  {
+   "text": "Hatchlings born misshapen.",
+   "unit": "b4",
+   "start": 391.28,
+   "end": 394.525,
+   "speech_start": 391.28,
+   "speech_end": 394.009,
+   "words": [
+    {
+     "t": "Hatchlings",
+     "start": 391.28,
+     "end": 391.977
+    },
+    {
+     "t": "born",
+     "start": 391.977,
+     "end": 392.31
+    },
+    {
+     "t": "misshapen.",
+     "start": 392.628,
+     "end": 394.009
+    }
+   ]
+  },
+  {
+   "text": "No bigger than mastiffs.",
+   "unit": "b4",
+   "start": 394.525,
+   "end": 395.715,
+   "speech_start": 394.525,
+   "speech_end": 395.221,
+   "words": [
+    {
+     "t": "No",
+     "start": 394.525,
+     "end": 394.632
+    },
+    {
+     "t": "bigger",
+     "start": 394.632,
+     "end": 394.859
+    },
+    {
+     "t": "than",
+     "start": 394.859,
+     "end": 394.978
+    },
+    {
+     "t": "mastiffs.",
+     "start": 394.978,
+     "end": 395.221
+    }
+   ]
+  },
+  {
+   "text": "Neither grew.",
+   "unit": "b4",
+   "start": 395.715,
+   "end": 397.014,
+   "speech_start": 395.715,
+   "speech_end": 396.566,
+   "words": [
+    {
+     "t": "Neither",
+     "start": 395.715,
+     "end": 396.268
+    },
+    {
+     "t": "grew.",
+     "start": 396.268,
+     "end": 396.566
+    }
+   ]
+  },
+  {
+   "text": "Neither thrived.",
+   "unit": "b4",
+   "start": 397.014,
+   "end": 398.698,
+   "speech_start": 397.014,
+   "speech_end": 398.262,
+   "words": [
+    {
+     "t": "Neither",
+     "start": 397.014,
+     "end": 397.63
+    },
+    {
+     "t": "thrived.",
+     "start": 397.63,
+     "end": 398.262
+    }
+   ]
+  },
+  {
+   "text": "Skull shapes wrong.",
+   "unit": "b4",
+   "start": 398.698,
+   "end": 400.222,
+   "speech_start": 398.698,
+   "speech_end": 399.787,
+   "words": [
+    {
+     "t": "Skull",
+     "start": 398.698,
+     "end": 398.98
+    },
+    {
+     "t": "shapes",
+     "start": 398.98,
+     "end": 399.492
+    },
+    {
+     "t": "wrong.",
+     "start": 399.492,
+     "end": 399.787
+    }
+   ]
+  },
+  {
+   "text": "Eggs like stone.",
+   "unit": "b4",
+   "start": 400.222,
+   "end": 401.161,
+   "speech_start": 400.222,
+   "speech_end": 400.739,
+   "words": [
+    {
+     "t": "Eggs",
+     "start": 400.222,
+     "end": 400.389
+    },
+    {
+     "t": "like",
+     "start": 400.389,
+     "end": 400.556
+    },
+    {
+     "t": "stone.",
+     "start": 400.556,
+     "end": 400.739
+    }
+   ]
+  },
+  {
+   "text": "Beautiful.",
+   "unit": "b4",
+   "start": 401.161,
+   "end": 401.45,
+   "speech_start": 401.161,
+   "speech_end": 401.398,
+   "words": [
+    {
+     "t": "Beautiful.",
+     "start": 401.161,
+     "end": 401.398
+    }
+   ]
+  },
+  {
+   "text": "And dead.",
+   "unit": "b4",
+   "start": 401.45,
+   "end": 402.228,
+   "speech_start": 401.45,
+   "speech_end": 401.767,
+   "words": [
+    {
+     "t": "And",
+     "start": 401.45,
+     "end": 401.601
+    },
+    {
+     "t": "dead.",
+     "start": 401.601,
+     "end": 401.767
+    }
+   ]
+  },
+  {
+   "text": "By the Dance, the breeding pool was a puddle.",
+   "unit": "b4",
+   "start": 402.228,
+   "end": 406.33,
+   "speech_start": 402.228,
+   "speech_end": 405.95,
+   "words": [
+    {
+     "t": "By",
+     "start": 402.228,
+     "end": 402.466
+    },
+    {
+     "t": "the",
+     "start": 402.466,
+     "end": 402.717
+    },
+    {
+     "t": "Dance,",
+     "start": 402.717,
+     "end": 403.006
+    },
+    {
+     "t": "the",
+     "start": 403.291,
+     "end": 403.61
+    },
+    {
+     "t": "breeding",
+     "start": 403.61,
+     "end": 404.28
+    },
+    {
+     "t": "pool",
+     "start": 404.28,
+     "end": 404.616
+    },
+    {
+     "t": "was",
+     "start": 404.616,
+     "end": 404.935
+    },
+    {
+     "t": "a",
+     "start": 405.394,
+     "end": 405.631
+    },
+    {
+     "t": "puddle.",
+     "start": 405.631,
+     "end": 405.95
+    }
+   ]
+  },
+  {
+   "text": "After it, four lonely dragons.",
+   "unit": "b4",
+   "start": 406.33,
+   "end": 408.543,
+   "speech_start": 406.33,
+   "speech_end": 407.998,
+   "words": [
+    {
+     "t": "After",
+     "start": 406.33,
+     "end": 406.693
+    },
+    {
+     "t": "it,",
+     "start": 406.693,
+     "end": 406.879
+    },
+    {
+     "t": "four",
+     "start": 406.879,
+     "end": 407.075
+    },
+    {
+     "t": "lonely",
+     "start": 407.075,
+     "end": 407.606
+    },
+    {
+     "t": "dragons.",
+     "start": 407.606,
+     "end": 407.998
+    }
+   ]
+  },
+  {
+   "text": "A tame dragon needs another dragon.",
+   "unit": "b4",
+   "start": 408.543,
+   "end": 411.154,
+   "speech_start": 408.543,
+   "speech_end": 410.662,
+   "words": [
+    {
+     "t": "A",
+     "start": 408.543,
+     "end": 408.733
+    },
+    {
+     "t": "tame",
+     "start": 408.733,
+     "end": 408.956
+    },
+    {
+     "t": "dragon",
+     "start": 408.956,
+     "end": 409.38
+    },
+    {
+     "t": "needs",
+     "start": 409.38,
+     "end": 409.613
+    },
+    {
+     "t": "another",
+     "start": 409.613,
+     "end": 410.227
+    },
+    {
+     "t": "dragon.",
+     "start": 410.227,
+     "end": 410.662
+    }
+   ]
+  },
+  {
+   "text": "An egg needs a living line.",
+   "unit": "b4",
+   "start": 411.154,
+   "end": 413.477,
+   "speech_start": 411.154,
+   "speech_end": 412.837,
+   "words": [
+    {
+     "t": "An",
+     "start": 411.154,
+     "end": 411.381
+    },
+    {
+     "t": "egg",
+     "start": 411.381,
+     "end": 411.619
+    },
+    {
+     "t": "needs",
+     "start": 411.619,
+     "end": 411.882
+    },
+    {
+     "t": "a",
+     "start": 411.882,
+     "end": 412.097
+    },
+    {
+     "t": "living",
+     "start": 412.097,
+     "end": 412.574
+    },
+    {
+     "t": "line.",
+     "start": 412.574,
+     "end": 412.837
+    }
+   ]
+  },
+  {
+   "text": "The line had narrowed to a thread.",
+   "unit": "b4",
+   "start": 413.477,
+   "end": 415.83,
+   "speech_start": 413.477,
+   "speech_end": 415.18,
+   "words": [
+    {
+     "t": "The",
+     "start": 413.477,
+     "end": 413.665
+    },
+    {
+     "t": "line",
+     "start": 413.665,
+     "end": 413.863
+    },
+    {
+     "t": "had",
+     "start": 413.863,
+     "end": 414.051
+    },
+    {
+     "t": "narrowed",
+     "start": 414.051,
+     "end": 414.606
+    },
+    {
+     "t": "to",
+     "start": 414.606,
+     "end": 414.785
+    },
+    {
+     "t": "a",
+     "start": 414.785,
+     "end": 414.954
+    },
+    {
+     "t": "thread.",
+     "start": 414.954,
+     "end": 415.18
+    }
+   ]
+  },
+  {
+   "text": "And threads snap.",
+   "unit": "b4",
+   "start": 415.83,
+   "end": 417.273,
+   "speech_start": 415.83,
+   "speech_end": 416.949,
+   "words": [
+    {
+     "t": "And",
+     "start": 415.83,
+     "end": 416.168
+    },
+    {
+     "t": "threads",
+     "start": 416.168,
+     "end": 416.576
+    },
+    {
+     "t": "snap.",
+     "start": 416.576,
+     "end": 416.949
+    }
+   ]
+  },
+  {
+   "text": "Still, threads do not vanish in silence.",
+   "unit": "b4",
+   "start": 417.273,
+   "end": 420.426,
+   "speech_start": 417.273,
+   "speech_end": 420.009,
+   "words": [
+    {
+     "t": "Still,",
+     "start": 417.273,
+     "end": 417.459
+    },
+    {
+     "t": "threads",
+     "start": 417.459,
+     "end": 417.653
+    },
+    {
+     "t": "do",
+     "start": 418.003,
+     "end": 418.275
+    },
+    {
+     "t": "not",
+     "start": 418.275,
+     "end": 418.562
+    },
+    {
+     "t": "vanish",
+     "start": 418.562,
+     "end": 419.135
+    },
+    {
+     "t": "in",
+     "start": 419.135,
+     "end": 419.407
+    },
+    {
+     "t": "silence.",
+     "start": 419.407,
+     "end": 420.009
+    }
+   ]
+  },
+  {
+   "text": "People fill silence with suspects.",
+   "unit": "b4",
+   "start": 420.426,
+   "end": 423.134,
+   "speech_start": 420.426,
+   "speech_end": 422.767,
+   "words": [
+    {
+     "t": "People",
+     "start": 420.426,
+     "end": 420.787
+    },
+    {
+     "t": "fill",
+     "start": 420.787,
+     "end": 421.117
+    },
+    {
+     "t": "silence",
+     "start": 421.117,
+     "end": 421.761
+    },
+    {
+     "t": "with",
+     "start": 421.761,
+     "end": 422.091
+    },
+    {
+     "t": "suspects.",
+     "start": 422.091,
+     "end": 422.767
+    }
+   ]
+  },
+  {
+   "text": "So after the cage and the war, we put two names on trial.",
+   "unit": "b4",
+   "start": 423.134,
+   "end": 428.034,
+   "speech_start": 423.134,
+   "speech_end": 427.603,
+   "words": [
+    {
+     "t": "So",
+     "start": 423.134,
+     "end": 423.367
+    },
+    {
+     "t": "after",
+     "start": 423.367,
+     "end": 423.845
+    },
+    {
+     "t": "the",
+     "start": 423.845,
+     "end": 424.09
+    },
+    {
+     "t": "cage",
+     "start": 424.09,
+     "end": 424.348
+    },
+    {
+     "t": "and",
+     "start": 424.348,
+     "end": 424.593
+    },
+    {
+     "t": "the",
+     "start": 425.069,
+     "end": 425.291
+    },
+    {
+     "t": "war,",
+     "start": 425.291,
+     "end": 425.524
+    },
+    {
+     "t": "we",
+     "start": 425.524,
+     "end": 425.735
+    },
+    {
+     "t": "put",
+     "start": 425.735,
+     "end": 425.957
+    },
+    {
+     "t": "two",
+     "start": 425.957,
+     "end": 426.179
+    },
+    {
+     "t": "names",
+     "start": 426.179,
+     "end": 426.611
+    },
+    {
+     "t": "on",
+     "start": 427.048,
+     "end": 427.299
+    },
+    {
+     "t": "trial.",
+     "start": 427.299,
+     "end": 427.603
+    }
+   ]
+  },
+  {
+   "text": "A king.",
+   "unit": "b4",
+   "start": 428.034,
+   "end": 428.395,
+   "speech_start": 428.034,
+   "speech_end": 428.337,
+   "words": [
+    {
+     "t": "A",
+     "start": 428.034,
+     "end": 428.17
+    },
+    {
+     "t": "king.",
+     "start": 428.17,
+     "end": 428.337
+    }
+   ]
+  },
+  {
+   "text": "And an order of scholars.",
+   "unit": "b4",
+   "start": 428.395,
+   "end": 430.237,
+   "speech_start": 428.395,
+   "speech_end": 430.237,
+   "words": [
+    {
+     "t": "And",
+     "start": 428.395,
+     "end": 428.625
+    },
+    {
+     "t": "an",
+     "start": 428.625,
+     "end": 428.843
+    },
+    {
+     "t": "order",
+     "start": 429.171,
+     "end": 429.582
+    },
+    {
+     "t": "of",
+     "start": 429.582,
+     "end": 429.782
+    },
+    {
+     "t": "scholars.",
+     "start": 429.782,
+     "end": 430.237
+    }
+   ]
+  },
+  {
+   "text": "Suspect four.",
+   "unit": "b5a",
+   "start": 430.237,
+   "end": 430.418,
+   "speech_start": 430.237,
+   "speech_end": 430.387,
+   "words": [
+    {
+     "t": "Suspect",
+     "start": 430.237,
+     "end": 430.334
+    },
+    {
+     "t": "four.",
+     "start": 430.334,
+     "end": 430.387
+    }
+   ]
+  },
+  {
+   "text": "Aegon the Third.",
+   "unit": "b5a",
+   "start": 430.418,
+   "end": 431.929,
+   "speech_start": 430.418,
+   "speech_end": 431.396,
+   "words": [
+    {
+     "t": "Aegon",
+     "start": 430.418,
+     "end": 430.883
+    },
+    {
+     "t": "the",
+     "start": 430.883,
+     "end": 431.121
+    },
+    {
+     "t": "Third.",
+     "start": 431.121,
+     "end": 431.396
+    }
+   ]
+  },
+  {
+   "text": "The Dragonbane.",
+   "unit": "b5a",
+   "start": 431.929,
+   "end": 433.401,
+   "speech_start": 431.929,
+   "speech_end": 432.937,
+   "words": [
+    {
+     "t": "The",
+     "start": 431.929,
+     "end": 432.175
+    },
+    {
+     "t": "Dragonbane.",
+     "start": 432.175,
+     "end": 432.937
+    }
+   ]
+  },
+  {
+   "text": "Crowned at ten.",
+   "unit": "b5a",
+   "start": 433.401,
+   "end": 434.64,
+   "speech_start": 433.401,
+   "speech_end": 434.276,
+   "words": [
+    {
+     "t": "Crowned",
+     "start": 433.401,
+     "end": 433.844
+    },
+    {
+     "t": "at",
+     "start": 433.844,
+     "end": 434.049
+    },
+    {
+     "t": "ten.",
+     "start": 434.049,
+     "end": 434.276
+    }
+   ]
+  },
+  {
+   "text": "He would reign twenty six years.",
+   "unit": "b5a",
+   "start": 434.64,
+   "end": 438.36,
+   "speech_start": 434.64,
+   "speech_end": 437.909,
+   "words": [
+    {
+     "t": "He",
+     "start": 434.64,
+     "end": 434.93
+    },
+    {
+     "t": "would",
+     "start": 434.93,
+     "end": 435.266
+    },
+    {
+     "t": "reign",
+     "start": 435.266,
+     "end": 435.602
+    },
+    {
+     "t": "twenty",
+     "start": 436.061,
+     "end": 436.951
+    },
+    {
+     "t": "six",
+     "start": 436.951,
+     "end": 437.396
+    },
+    {
+     "t": "years.",
+     "start": 437.396,
+     "end": 437.909
+    }
+   ]
+  },
+  {
+   "text": "As a boy of ten, he watched Sunfyre devour his mother.",
+   "unit": "b5a",
+   "start": 438.36,
+   "end": 442.3,
+   "speech_start": 438.36,
+   "speech_end": 441.925,
+   "words": [
+    {
+     "t": "As",
+     "start": 438.36,
+     "end": 438.553
+    },
+    {
+     "t": "a",
+     "start": 438.553,
+     "end": 438.735
+    },
+    {
+     "t": "boy",
+     "start": 438.735,
+     "end": 438.938
+    },
+    {
+     "t": "of",
+     "start": 438.938,
+     "end": 439.131
+    },
+    {
+     "t": "ten,",
+     "start": 439.131,
+     "end": 439.344
+    },
+    {
+     "t": "he",
+     "start": 439.693,
+     "end": 439.902
+    },
+    {
+     "t": "watched",
+     "start": 439.902,
+     "end": 440.356
+    },
+    {
+     "t": "Sunfyre",
+     "start": 440.356,
+     "end": 440.809
+    },
+    {
+     "t": "devour",
+     "start": 440.809,
+     "end": 441.251
+    },
+    {
+     "t": "his",
+     "start": 441.251,
+     "end": 441.472
+    },
+    {
+     "t": "mother.",
+     "start": 441.472,
+     "end": 441.925
+    }
+   ]
+  },
+  {
+   "text": "Queen Rhaenyra, before his eyes.",
+   "unit": "b5a",
+   "start": 442.3,
+   "end": 445.027,
+   "speech_start": 442.3,
+   "speech_end": 444.46,
+   "words": [
+    {
+     "t": "Queen",
+     "start": 442.3,
+     "end": 442.526
+    },
+    {
+     "t": "Rhaenyra,",
+     "start": 442.526,
+     "end": 443.142
+    },
+    {
+     "t": "before",
+     "start": 443.562,
+     "end": 444.0
+    },
+    {
+     "t": "his",
+     "start": 444.0,
+     "end": 444.219
+    },
+    {
+     "t": "eyes.",
+     "start": 444.219,
+     "end": 444.46
+    }
+   ]
+  },
+  {
+   "text": "He never rode a dragon again.",
+   "unit": "b5a",
+   "start": 445.027,
+   "end": 446.839,
+   "speech_start": 445.027,
+   "speech_end": 446.411,
+   "words": [
+    {
+     "t": "He",
+     "start": 445.027,
+     "end": 445.175
+    },
+    {
+     "t": "never",
+     "start": 445.175,
+     "end": 445.48
+    },
+    {
+     "t": "rode",
+     "start": 445.48,
+     "end": 445.645
+    },
+    {
+     "t": "a",
+     "start": 445.645,
+     "end": 445.785
+    },
+    {
+     "t": "dragon",
+     "start": 445.785,
+     "end": 446.098
+    },
+    {
+     "t": "again.",
+     "start": 446.098,
+     "end": 446.411
+    }
+   ]
+  },
+  {
+   "text": "He kept the survivors cloistered in a ruined pit.",
+   "unit": "b5a",
+   "start": 446.839,
+   "end": 449.654,
+   "speech_start": 446.839,
+   "speech_end": 449.216,
+   "words": [
+    {
+     "t": "He",
+     "start": 446.839,
+     "end": 447.0
+    },
+    {
+     "t": "kept",
+     "start": 447.0,
+     "end": 447.18
+    },
+    {
+     "t": "the",
+     "start": 447.18,
+     "end": 447.35
+    },
+    {
+     "t": "survivors",
+     "start": 447.35,
+     "end": 447.861
+    },
+    {
+     "t": "cloistered",
+     "start": 447.861,
+     "end": 448.381
+    },
+    {
+     "t": "in",
+     "start": 448.381,
+     "end": 448.543
+    },
+    {
+     "t": "a",
+     "start": 448.543,
+     "end": 448.696
+    },
+    {
+     "t": "ruined",
+     "start": 448.696,
+     "end": 449.037
+    },
+    {
+     "t": "pit.",
+     "start": 449.037,
+     "end": 449.216
+    }
+   ]
+  },
+  {
+   "text": "He funded attempts to hatch the stone eggs.",
+   "unit": "b5a",
+   "start": 449.654,
+   "end": 453.93,
+   "speech_start": 449.654,
+   "speech_end": 453.877,
+   "words": [
+    {
+     "t": "He",
+     "start": 449.654,
+     "end": 449.989
+    },
+    {
+     "t": "funded",
+     "start": 449.989,
+     "end": 450.695
+    },
+    {
+     "t": "attempts",
+     "start": 450.695,
+     "end": 451.437
+    },
+    {
+     "t": "to",
+     "start": 451.437,
+     "end": 451.772
+    },
+    {
+     "t": "hatch",
+     "start": 452.198,
+     "end": 452.493
+    },
+    {
+     "t": "the",
+     "start": 452.493,
+     "end": 452.76
+    },
+    {
+     "t": "stone",
+     "start": 453.182,
+     "end": 453.529
+    },
+    {
+     "t": "eggs.",
+     "start": 453.529,
+     "end": 453.877
+    }
+   ]
+  },
+  {
+   "text": "None did.",
+   "unit": "b5a",
+   "start": 453.93,
+   "end": 455.814,
+   "speech_start": 453.93,
+   "speech_end": 455.387,
+   "words": [
+    {
+     "t": "None",
+     "start": 453.93,
+     "end": 454.659
+    },
+    {
+     "t": "did.",
+     "start": 454.659,
+     "end": 455.387
+    }
+   ]
+  },
+  {
+   "text": "Then the sickly green female died.",
+   "unit": "b5a",
+   "start": 455.814,
+   "end": 457.394,
+   "speech_start": 455.814,
+   "speech_end": 456.899,
+   "words": [
+    {
+     "t": "Then",
+     "start": 455.814,
+     "end": 455.952
+    },
+    {
+     "t": "the",
+     "start": 455.952,
+     "end": 456.084
+    },
+    {
+     "t": "sickly",
+     "start": 456.084,
+     "end": 456.347
+    },
+    {
+     "t": "green",
+     "start": 456.347,
+     "end": 456.491
+    },
+    {
+     "t": "female",
+     "start": 456.491,
+     "end": 456.754
+    },
+    {
+     "t": "died.",
+     "start": 456.754,
+     "end": 456.899
+    }
+   ]
+  },
+  {
+   "text": "And the whisper began.",
+   "unit": "b5a",
+   "start": 457.394,
+   "end": 459.08,
+   "speech_start": 457.394,
+   "speech_end": 458.642,
+   "words": [
+    {
+     "t": "And",
+     "start": 457.394,
+     "end": 457.6
+    },
+    {
+     "t": "the",
+     "start": 457.6,
+     "end": 457.807
+    },
+    {
+     "t": "whisper",
+     "start": 457.807,
+     "end": 458.23
+    },
+    {
+     "t": "began.",
+     "start": 458.23,
+     "end": 458.642
+    }
+   ]
+  },
+  {
+   "text": "The king poisoned her.",
+   "unit": "b5a",
+   "start": 459.08,
+   "end": 461.26,
+   "speech_start": 459.08,
+   "speech_end": 460.828,
+   "words": [
+    {
+     "t": "The",
+     "start": 459.08,
+     "end": 459.369
+    },
+    {
+     "t": "king",
+     "start": 459.369,
+     "end": 459.673
+    },
+    {
+     "t": "poisoned",
+     "start": 459.673,
+     "end": 460.525
+    },
+    {
+     "t": "her.",
+     "start": 460.525,
+     "end": 460.828
+    }
+   ]
+  },
+  {
+   "text": "He feared them.",
+   "unit": "b5a",
+   "start": 461.26,
+   "end": 462.186,
+   "speech_start": 461.26,
+   "speech_end": 462.006,
+   "words": [
+    {
+     "t": "He",
+     "start": 461.26,
+     "end": 461.435
+    },
+    {
+     "t": "feared",
+     "start": 461.435,
+     "end": 461.803
+    },
+    {
+     "t": "them.",
+     "start": 461.803,
+     "end": 462.006
+    }
+   ]
+  },
+  {
+   "text": "He hated them.",
+   "unit": "b5a",
+   "start": 462.186,
+   "end": 463.051,
+   "speech_start": 462.186,
+   "speech_end": 462.617,
+   "words": [
+    {
+     "t": "He",
+     "start": 462.186,
+     "end": 462.289
+    },
+    {
+     "t": "hated",
+     "start": 462.289,
+     "end": 462.498
+    },
+    {
+     "t": "them.",
+     "start": 462.498,
+     "end": 462.617
+    }
+   ]
+  },
+  {
+   "text": "Maybe he hurried the end.",
+   "unit": "b5a",
+   "start": 463.051,
+   "end": 465.651,
+   "speech_start": 463.051,
+   "speech_end": 465.243,
+   "words": [
+    {
+     "t": "Maybe",
+     "start": 463.051,
+     "end": 463.332
+    },
+    {
+     "t": "he",
+     "start": 463.332,
+     "end": 463.574
+    },
+    {
+     "t": "hurried",
+     "start": 463.574,
+     "end": 464.096
+    },
+    {
+     "t": "the",
+     "start": 464.495,
+     "end": 464.86
+    },
+    {
+     "t": "end.",
+     "start": 464.86,
+     "end": 465.243
+    }
+   ]
+  },
+  {
+   "text": "Verdict first.",
+   "unit": "b5a",
+   "start": 465.651,
+   "end": 466.721,
+   "speech_start": 465.651,
+   "speech_end": 466.662,
+   "words": [
+    {
+     "t": "Verdict",
+     "start": 465.651,
+     "end": 466.298
+    },
+    {
+     "t": "first.",
+     "start": 466.298,
+     "end": 466.662
+    }
+   ]
+  },
+  {
+   "text": "Unproven.",
+   "unit": "b5a",
+   "start": 466.721,
+   "end": 467.545,
+   "speech_start": 466.721,
+   "speech_end": 467.23,
+   "words": [
+    {
+     "t": "Unproven.",
+     "start": 466.721,
+     "end": 467.23
+    }
+   ]
+  },
+  {
+   "text": "No record shows poison.",
+   "unit": "b5a",
+   "start": 467.545,
+   "end": 469.439,
+   "speech_start": 467.545,
+   "speech_end": 469.107,
+   "words": [
+    {
+     "t": "No",
+     "start": 467.545,
+     "end": 467.788
+    },
+    {
+     "t": "record",
+     "start": 467.788,
+     "end": 468.3
+    },
+    {
+     "t": "shows",
+     "start": 468.3,
+     "end": 468.582
+    },
+    {
+     "t": "poison.",
+     "start": 468.582,
+     "end": 469.107
+    }
+   ]
+  },
+  {
+   "text": "Only a traumatized king, and a convenient story.",
+   "unit": "b5a",
+   "start": 469.439,
+   "end": 472.178,
+   "speech_start": 469.439,
+   "speech_end": 471.739,
+   "words": [
+    {
+     "t": "Only",
+     "start": 469.439,
+     "end": 469.688
+    },
+    {
+     "t": "a",
+     "start": 469.688,
+     "end": 469.806
+    },
+    {
+     "t": "traumatized",
+     "start": 469.806,
+     "end": 470.326
+    },
+    {
+     "t": "king,",
+     "start": 470.326,
+     "end": 470.471
+    },
+    {
+     "t": "and",
+     "start": 470.471,
+     "end": 470.602
+    },
+    {
+     "t": "a",
+     "start": 470.602,
+     "end": 470.72
+    },
+    {
+     "t": "convenient",
+     "start": 471.194,
+     "end": 471.523
+    },
+    {
+     "t": "story.",
+     "start": 471.523,
+     "end": 471.739
+    }
+   ]
+  },
+  {
+   "text": "A rumor.",
+   "unit": "b5a",
+   "start": 472.178,
+   "end": 473.545,
+   "speech_start": 472.178,
+   "speech_end": 473.055,
+   "words": [
+    {
+     "t": "A",
+     "start": 472.178,
+     "end": 472.449
+    },
+    {
+     "t": "rumor.",
+     "start": 472.449,
+     "end": 473.055
+    }
+   ]
+  },
+  {
+   "text": "Only a rumor.",
+   "unit": "b5a",
+   "start": 473.545,
+   "end": 474.429,
+   "speech_start": 473.545,
+   "speech_end": 474.249,
+   "words": [
+    {
+     "t": "Only",
+     "start": 473.545,
+     "end": 473.824
+    },
+    {
+     "t": "a",
+     "start": 473.824,
+     "end": 473.956
+    },
+    {
+     "t": "rumor.",
+     "start": 473.956,
+     "end": 474.249
+    }
+   ]
+  },
+  {
+   "text": "Fear is not a confession.",
+   "unit": "b5a",
+   "start": 474.429,
+   "end": 476.129,
+   "speech_start": 474.429,
+   "speech_end": 475.332,
+   "words": [
+    {
+     "t": "Fear",
+     "start": 474.429,
+     "end": 474.565
+    },
+    {
+     "t": "is",
+     "start": 474.565,
+     "end": 474.687
+    },
+    {
+     "t": "not",
+     "start": 474.687,
+     "end": 474.816
+    },
+    {
+     "t": "a",
+     "start": 474.816,
+     "end": 474.932
+    },
+    {
+     "t": "confession.",
+     "start": 474.932,
+     "end": 475.332
+    }
+   ]
+  },
+  {
+   "text": "Suspect five.",
+   "unit": "b5a",
+   "start": 476.129,
+   "end": 477.57,
+   "speech_start": 476.129,
+   "speech_end": 477.194,
+   "words": [
+    {
+     "t": "Suspect",
+     "start": 476.129,
+     "end": 476.822
+    },
+    {
+     "t": "five.",
+     "start": 476.822,
+     "end": 477.194
+    }
+   ]
+  },
+  {
+   "text": "The Maesters.",
+   "unit": "b5a",
+   "start": 477.57,
+   "end": 478.851,
+   "speech_start": 477.57,
+   "speech_end": 478.352,
+   "words": [
+    {
+     "t": "The",
+     "start": 477.57,
+     "end": 477.818
+    },
+    {
+     "t": "Maesters.",
+     "start": 477.818,
+     "end": 478.352
+    }
+   ]
+  },
+  {
+   "text": "At the Citadel in Oldtown, Archmaester Marwyn asks Sam a question.",
+   "unit": "b5a",
+   "start": 478.851,
+   "end": 483.764,
+   "speech_start": 478.851,
+   "speech_end": 483.365,
+   "words": [
+    {
+     "t": "At",
+     "start": 478.851,
+     "end": 479.101
+    },
+    {
+     "t": "the",
+     "start": 479.101,
+     "end": 479.365
+    },
+    {
+     "t": "Citadel",
+     "start": 479.365,
+     "end": 480.128
+    },
+    {
+     "t": "in",
+     "start": 480.128,
+     "end": 480.378
+    },
+    {
+     "t": "Oldtown,",
+     "start": 480.714,
+     "end": 481.167
+    },
+    {
+     "t": "Archmaester",
+     "start": 481.167,
+     "end": 481.835
+    },
+    {
+     "t": "Marwyn",
+     "start": 481.835,
+     "end": 482.266
+    },
+    {
+     "t": "asks",
+     "start": 482.266,
+     "end": 482.492
+    },
+    {
+     "t": "Sam",
+     "start": 482.492,
+     "end": 482.708
+    },
+    {
+     "t": "a",
+     "start": 482.708,
+     "end": 482.901
+    },
+    {
+     "t": "question.",
+     "start": 482.901,
+     "end": 483.365
+    }
+   ]
+  },
+  {
+   "text": "Who do you think killed all the dragons?",
+   "unit": "b5a",
+   "start": 483.764,
+   "end": 487.5,
+   "speech_start": 483.764,
+   "speech_end": 487.12,
+   "words": [
+    {
+     "t": "Who",
+     "start": 483.764,
+     "end": 484.085
+    },
+    {
+     "t": "do",
+     "start": 484.085,
+     "end": 484.39
+    },
+    {
+     "t": "you",
+     "start": 484.39,
+     "end": 484.711
+    },
+    {
+     "t": "think",
+     "start": 484.711,
+     "end": 485.065
+    },
+    {
+     "t": "killed",
+     "start": 485.065,
+     "end": 485.707
+    },
+    {
+     "t": "all",
+     "start": 486.094,
+     "end": 486.344
+    },
+    {
+     "t": "the",
+     "start": 486.344,
+     "end": 486.594
+    },
+    {
+     "t": "dragons?",
+     "start": 486.594,
+     "end": 487.12
+    }
+   ]
+  },
+  {
+   "text": "He answers himself.",
+   "unit": "b5a",
+   "start": 487.5,
+   "end": 488.791,
+   "speech_start": 487.5,
+   "speech_end": 488.611,
+   "words": [
+    {
+     "t": "He",
+     "start": 487.5,
+     "end": 487.707
+    },
+    {
+     "t": "answers",
+     "start": 487.707,
+     "end": 488.153
+    },
+    {
+     "t": "himself.",
+     "start": 488.153,
+     "end": 488.611
+    }
+   ]
+  },
+  {
+   "text": "The Citadel wants a world of reason.",
+   "unit": "b5a",
+   "start": 488.791,
+   "end": 491.236,
+   "speech_start": 488.791,
+   "speech_end": 490.871,
+   "words": [
+    {
+     "t": "The",
+     "start": 488.791,
+     "end": 488.972
+    },
+    {
+     "t": "Citadel",
+     "start": 488.972,
+     "end": 489.496
+    },
+    {
+     "t": "wants",
+     "start": 489.496,
+     "end": 489.695
+    },
+    {
+     "t": "a",
+     "start": 490.018,
+     "end": 490.171
+    },
+    {
+     "t": "world",
+     "start": 490.171,
+     "end": 490.359
+    },
+    {
+     "t": "of",
+     "start": 490.359,
+     "end": 490.521
+    },
+    {
+     "t": "reason.",
+     "start": 490.521,
+     "end": 490.871
+    }
+   ]
+  },
+  {
+   "text": "No sorcery.",
+   "unit": "b5a",
+   "start": 491.236,
+   "end": 492.644,
+   "speech_start": 491.236,
+   "speech_end": 492.122,
+   "words": [
+    {
+     "t": "No",
+     "start": 491.236,
+     "end": 491.452
+    },
+    {
+     "t": "sorcery.",
+     "start": 491.452,
+     "end": 492.122
+    }
+   ]
+  },
+  {
+   "text": "No prophecy.",
+   "unit": "b5a",
+   "start": 492.644,
+   "end": 493.377,
+   "speech_start": 492.644,
+   "speech_end": 493.197,
+   "words": [
+    {
+     "t": "No",
+     "start": 492.644,
+     "end": 492.777
+    },
+    {
+     "t": "prophecy.",
+     "start": 492.777,
+     "end": 493.197
+    }
+   ]
+  },
+  {
+   "text": "No glass candles.",
+   "unit": "b5a",
+   "start": 493.377,
+   "end": 494.415,
+   "speech_start": 493.377,
+   "speech_end": 493.977,
+   "words": [
+    {
+     "t": "No",
+     "start": 493.377,
+     "end": 493.514
+    },
+    {
+     "t": "glass",
+     "start": 493.514,
+     "end": 493.673
+    },
+    {
+     "t": "candles.",
+     "start": 493.673,
+     "end": 493.977
+    }
+   ]
+  },
+  {
+   "text": "And no dragons.",
+   "unit": "b5a",
+   "start": 494.415,
+   "end": 496.297,
+   "speech_start": 494.415,
+   "speech_end": 495.469,
+   "words": [
+    {
+     "t": "And",
+     "start": 494.415,
+     "end": 494.675
+    },
+    {
+     "t": "no",
+     "start": 494.675,
+     "end": 494.922
+    },
+    {
+     "t": "dragons.",
+     "start": 494.922,
+     "end": 495.469
+    }
+   ]
+  },
+  {
+   "text": "Unless you fancy poison in your porridge, Marwyn warns.",
+   "unit": "b5a",
+   "start": 496.297,
+   "end": 500.732,
+   "speech_start": 496.297,
+   "speech_end": 499.801,
+   "words": [
+    {
+     "t": "Unless",
+     "start": 496.297,
+     "end": 496.797
+    },
+    {
+     "t": "you",
+     "start": 496.797,
+     "end": 497.048
+    },
+    {
+     "t": "fancy",
+     "start": 497.048,
+     "end": 497.536
+    },
+    {
+     "t": "poison",
+     "start": 497.536,
+     "end": 498.037
+    },
+    {
+     "t": "in",
+     "start": 498.037,
+     "end": 498.274
+    },
+    {
+     "t": "your",
+     "start": 498.274,
+     "end": 498.538
+    },
+    {
+     "t": "porridge,",
+     "start": 498.896,
+     "end": 499.263
+    },
+    {
+     "t": "Marwyn",
+     "start": 499.263,
+     "end": 499.605
+    },
+    {
+     "t": "warns.",
+     "start": 499.605,
+     "end": 499.801
+    }
+   ]
+  },
+  {
+   "text": "So fans ask, did they poison the hatchlings?",
+   "unit": "b5a",
+   "start": 500.732,
+   "end": 504.063,
+   "speech_start": 500.732,
+   "speech_end": 503.632,
+   "words": [
+    {
+     "t": "So",
+     "start": 500.732,
+     "end": 500.948
+    },
+    {
+     "t": "fans",
+     "start": 500.948,
+     "end": 501.187
+    },
+    {
+     "t": "ask,",
+     "start": 501.187,
+     "end": 501.425
+    },
+    {
+     "t": "did",
+     "start": 501.425,
+     "end": 501.652
+    },
+    {
+     "t": "they",
+     "start": 502.06,
+     "end": 502.322
+    },
+    {
+     "t": "poison",
+     "start": 502.322,
+     "end": 502.821
+    },
+    {
+     "t": "the",
+     "start": 502.821,
+     "end": 503.07
+    },
+    {
+     "t": "hatchlings?",
+     "start": 503.07,
+     "end": 503.632
+    }
+   ]
+  },
+  {
+   "text": "Did they stunt the eggs in secret?",
+   "unit": "b5a",
+   "start": 504.063,
+   "end": 506.321,
+   "speech_start": 504.063,
+   "speech_end": 505.748,
+   "words": [
+    {
+     "t": "Did",
+     "start": 504.063,
+     "end": 504.268
+    },
+    {
+     "t": "they",
+     "start": 504.268,
+     "end": 504.484
+    },
+    {
+     "t": "stunt",
+     "start": 504.484,
+     "end": 504.71
+    },
+    {
+     "t": "the",
+     "start": 504.71,
+     "end": 504.916
+    },
+    {
+     "t": "eggs",
+     "start": 504.916,
+     "end": 505.132
+    },
+    {
+     "t": "in",
+     "start": 505.132,
+     "end": 505.327
+    },
+    {
+     "t": "secret?",
+     "start": 505.327,
+     "end": 505.748
+    }
+   ]
+  },
+  {
+   "text": "Answer with care.",
+   "unit": "b5a",
+   "start": 506.321,
+   "end": 508.137,
+   "speech_start": 506.321,
+   "speech_end": 507.592,
+   "words": [
+    {
+     "t": "Answer",
+     "start": 506.321,
+     "end": 506.817
+    },
+    {
+     "t": "with",
+     "start": 506.972,
+     "end": 507.275
+    },
+    {
+     "t": "care.",
+     "start": 507.275,
+     "end": 507.592
+    }
+   ]
+  },
+  {
+   "text": "Marwyn accuses.",
+   "unit": "b5a",
+   "start": 508.137,
+   "end": 509.668,
+   "speech_start": 508.137,
+   "speech_end": 509.138,
+   "words": [
+    {
+     "t": "Marwyn",
+     "start": 508.137,
+     "end": 508.541
+    },
+    {
+     "t": "accuses.",
+     "start": 508.541,
+     "end": 509.138
+    }
+   ]
+  },
+  {
+   "text": "He does not prove.",
+   "unit": "b5a",
+   "start": 509.668,
+   "end": 511.141,
+   "speech_start": 509.668,
+   "speech_end": 510.599,
+   "words": [
+    {
+     "t": "He",
+     "start": 509.668,
+     "end": 509.881
+    },
+    {
+     "t": "does",
+     "start": 509.881,
+     "end": 510.117
+    },
+    {
+     "t": "not",
+     "start": 510.117,
+     "end": 510.341
+    },
+    {
+     "t": "prove.",
+     "start": 510.341,
+     "end": 510.599
+    }
+   ]
+  },
+  {
+   "text": "No maester confesses.",
+   "unit": "b5a",
+   "start": 511.141,
+   "end": 512.971,
+   "speech_start": 511.141,
+   "speech_end": 512.459,
+   "words": [
+    {
+     "t": "No",
+     "start": 511.141,
+     "end": 511.348
+    },
+    {
+     "t": "maester",
+     "start": 511.348,
+     "end": 511.795
+    },
+    {
+     "t": "confesses.",
+     "start": 511.795,
+     "end": 512.459
+    }
+   ]
+  },
+  {
+   "text": "No poison is found.",
+   "unit": "b5a",
+   "start": 512.971,
+   "end": 514.764,
+   "speech_start": 512.971,
+   "speech_end": 514.281,
+   "words": [
+    {
+     "t": "No",
+     "start": 512.971,
+     "end": 513.217
+    },
+    {
+     "t": "poison",
+     "start": 513.217,
+     "end": 513.736
+    },
+    {
+     "t": "is",
+     "start": 513.736,
+     "end": 513.982
+    },
+    {
+     "t": "found.",
+     "start": 513.982,
+     "end": 514.281
+    }
+   ]
+  },
+  {
+   "text": "The Grand Maester Conspiracy remains a theory.",
+   "unit": "b5a",
+   "start": 514.764,
+   "end": 518.199,
+   "speech_start": 514.764,
+   "speech_end": 517.719,
+   "words": [
+    {
+     "t": "The",
+     "start": 514.764,
+     "end": 514.968
+    },
+    {
+     "t": "Grand",
+     "start": 514.968,
+     "end": 515.193
+    },
+    {
+     "t": "Maester",
+     "start": 515.193,
+     "end": 515.613
+    },
+    {
+     "t": "Conspiracy",
+     "start": 515.613,
+     "end": 516.41
+    },
+    {
+     "t": "remains",
+     "start": 516.721,
+     "end": 517.13
+    },
+    {
+     "t": "a",
+     "start": 517.13,
+     "end": 517.31
+    },
+    {
+     "t": "theory.",
+     "start": 517.31,
+     "end": 517.719
+    }
+   ]
+  },
+  {
+   "text": "A theory built around one man's warning.",
+   "unit": "b5a",
+   "start": 518.199,
+   "end": 521.287,
+   "speech_start": 518.199,
+   "speech_end": 520.661,
+   "words": [
+    {
+     "t": "A",
+     "start": 518.199,
+     "end": 518.416
+    },
+    {
+     "t": "theory",
+     "start": 518.416,
+     "end": 518.899
+    },
+    {
+     "t": "built",
+     "start": 518.899,
+     "end": 519.164
+    },
+    {
+     "t": "around",
+     "start": 519.164,
+     "end": 519.647
+    },
+    {
+     "t": "one",
+     "start": 519.647,
+     "end": 519.888
+    },
+    {
+     "t": "man's",
+     "start": 519.888,
+     "end": 520.154
+    },
+    {
+     "t": "warning.",
+     "start": 520.154,
+     "end": 520.661
+    }
+   ]
+  },
+  {
+   "text": "Here is the twist.",
+   "unit": "b5a",
+   "start": 521.287,
+   "end": 522.862,
+   "speech_start": 521.287,
+   "speech_end": 522.262,
+   "words": [
+    {
+     "t": "Here",
+     "start": 521.287,
+     "end": 521.534
+    },
+    {
+     "t": "is",
+     "start": 521.534,
+     "end": 521.757
+    },
+    {
+     "t": "the",
+     "start": 521.757,
+     "end": 521.991
+    },
+    {
+     "t": "twist.",
+     "start": 521.991,
+     "end": 522.262
+    }
+   ]
+  },
+  {
+   "text": "We may not need a secret poisoner.",
+   "unit": "b5a",
+   "start": 522.862,
+   "end": 524.95,
+   "speech_start": 522.862,
+   "speech_end": 524.505,
+   "words": [
+    {
+     "t": "We",
+     "start": 522.862,
+     "end": 523.02
+    },
+    {
+     "t": "may",
+     "start": 523.02,
+     "end": 523.186
+    },
+    {
+     "t": "not",
+     "start": 523.186,
+     "end": 523.352
+    },
+    {
+     "t": "need",
+     "start": 523.352,
+     "end": 523.526
+    },
+    {
+     "t": "a",
+     "start": 523.526,
+     "end": 523.675
+    },
+    {
+     "t": "secret",
+     "start": 523.675,
+     "end": 524.007
+    },
+    {
+     "t": "poisoner.",
+     "start": 524.007,
+     "end": 524.505
+    }
+   ]
+  },
+  {
+   "text": "The cage stunted them.",
+   "unit": "b5a",
+   "start": 524.95,
+   "end": 526.493,
+   "speech_start": 524.95,
+   "speech_end": 526.124,
+   "words": [
+    {
+     "t": "The",
+     "start": 524.95,
+     "end": 525.176
+    },
+    {
+     "t": "cage",
+     "start": 525.176,
+     "end": 525.413
+    },
+    {
+     "t": "stunted",
+     "start": 525.413,
+     "end": 525.876
+    },
+    {
+     "t": "them.",
+     "start": 525.876,
+     "end": 526.124
+    }
+   ]
+  },
+  {
+   "text": "The war slaughtered them.",
+   "unit": "b5a",
+   "start": 526.493,
+   "end": 528.121,
+   "speech_start": 526.493,
+   "speech_end": 527.765,
+   "words": [
+    {
+     "t": "The",
+     "start": 526.493,
+     "end": 526.698
+    },
+    {
+     "t": "war",
+     "start": 526.698,
+     "end": 526.903
+    },
+    {
+     "t": "slaughtered",
+     "start": 526.903,
+     "end": 527.539
+    },
+    {
+     "t": "them.",
+     "start": 527.539,
+     "end": 527.765
+    }
+   ]
+  },
+  {
+   "text": "The blood had nowhere to grow.",
+   "unit": "b5a",
+   "start": 528.121,
+   "end": 530.189,
+   "speech_start": 528.121,
+   "speech_end": 529.669,
+   "words": [
+    {
+     "t": "The",
+     "start": 528.121,
+     "end": 528.336
+    },
+    {
+     "t": "blood",
+     "start": 528.336,
+     "end": 528.572
+    },
+    {
+     "t": "had",
+     "start": 528.572,
+     "end": 528.787
+    },
+    {
+     "t": "nowhere",
+     "start": 528.787,
+     "end": 529.228
+    },
+    {
+     "t": "to",
+     "start": 529.228,
+     "end": 529.432
+    },
+    {
+     "t": "grow.",
+     "start": 529.432,
+     "end": 529.669
+    }
+   ]
+  },
+  {
+   "text": "Add fear.",
+   "unit": "b5a",
+   "start": 530.189,
+   "end": 531.396,
+   "speech_start": 530.189,
+   "speech_end": 530.902,
+   "words": [
+    {
+     "t": "Add",
+     "start": 530.189,
+     "end": 530.528
+    },
+    {
+     "t": "fear.",
+     "start": 530.528,
+     "end": 530.902
+    }
+   ]
+  },
+  {
+   "text": "Add grief.",
+   "unit": "b5a",
+   "start": 531.396,
+   "end": 532.811,
+   "speech_start": 531.396,
+   "speech_end": 532.102,
+   "words": [
+    {
+     "t": "Add",
+     "start": 531.396,
+     "end": 531.724
+    },
+    {
+     "t": "grief.",
+     "start": 531.724,
+     "end": 532.102
+    }
+   ]
+  },
+  {
+   "text": "Add a thousand small human choices.",
+   "unit": "b5a",
+   "start": 532.811,
+   "end": 535.327,
+   "speech_start": 532.811,
+   "speech_end": 535.327,
+   "words": [
+    {
+     "t": "Add",
+     "start": 532.811,
+     "end": 533.086
+    },
+    {
+     "t": "a",
+     "start": 533.086,
+     "end": 533.333
+    },
+    {
+     "t": "thousand",
+     "start": 533.333,
+     "end": 533.911
+    },
+    {
+     "t": "small",
+     "start": 533.911,
+     "end": 534.214
+    },
+    {
+     "t": "human",
+     "start": 534.214,
+     "end": 534.749
+    },
+    {
+     "t": "choices.",
+     "start": 534.749,
+     "end": 535.327
+    }
+   ]
+  },
+  {
+   "text": "Extinction rarely needs a villain.",
+   "unit": "b5b",
+   "start": 535.327,
+   "end": 537.671,
+   "speech_start": 535.327,
+   "speech_end": 537.259,
+   "words": [
+    {
+     "t": "Extinction",
+     "start": 535.327,
+     "end": 535.917
+    },
+    {
+     "t": "rarely",
+     "start": 535.917,
+     "end": 536.467
+    },
+    {
+     "t": "needs",
+     "start": 536.467,
+     "end": 536.68
+    },
+    {
+     "t": "a",
+     "start": 536.68,
+     "end": 536.853
+    },
+    {
+     "t": "villain.",
+     "start": 536.853,
+     "end": 537.259
+    }
+   ]
+  },
+  {
+   "text": "Sometimes it only needs us.",
+   "unit": "b5b",
+   "start": 537.671,
+   "end": 539.967,
+   "speech_start": 537.671,
+   "speech_end": 539.351,
+   "words": [
+    {
+     "t": "Sometimes",
+     "start": 537.671,
+     "end": 538.406
+    },
+    {
+     "t": "it",
+     "start": 538.406,
+     "end": 538.587
+    },
+    {
+     "t": "only",
+     "start": 538.587,
+     "end": 538.95
+    },
+    {
+     "t": "needs",
+     "start": 538.95,
+     "end": 539.16
+    },
+    {
+     "t": "us.",
+     "start": 539.16,
+     "end": 539.351
+    }
+   ]
+  },
+  {
+   "text": "But the last death still came in silence.",
+   "unit": "b5b",
+   "start": 539.967,
+   "end": 543.175,
+   "speech_start": 539.967,
+   "speech_end": 542.61,
+   "words": [
+    {
+     "t": "But",
+     "start": 539.967,
+     "end": 540.25
+    },
+    {
+     "t": "the",
+     "start": 540.25,
+     "end": 540.532
+    },
+    {
+     "t": "last",
+     "start": 540.532,
+     "end": 540.829
+    },
+    {
+     "t": "death",
+     "start": 540.829,
+     "end": 541.14
+    },
+    {
+     "t": "still",
+     "start": 541.14,
+     "end": 541.451
+    },
+    {
+     "t": "came",
+     "start": 541.451,
+     "end": 541.748
+    },
+    {
+     "t": "in",
+     "start": 541.748,
+     "end": 542.016
+    },
+    {
+     "t": "silence.",
+     "start": 542.016,
+     "end": 542.61
+    }
+   ]
+  },
+  {
+   "text": "And silence leaves one final question.",
+   "unit": "b5b",
+   "start": 543.175,
+   "end": 546.927,
+   "speech_start": 543.175,
+   "speech_end": 546.032,
+   "words": [
+    {
+     "t": "And",
+     "start": 543.175,
+     "end": 543.427
+    },
+    {
+     "t": "silence",
+     "start": 543.427,
+     "end": 543.944
+    },
+    {
+     "t": "leaves",
+     "start": 544.333,
+     "end": 544.812
+    },
+    {
+     "t": "one",
+     "start": 544.812,
+     "end": 545.051
+    },
+    {
+     "t": "final",
+     "start": 545.051,
+     "end": 545.517
+    },
+    {
+     "t": "question.",
+     "start": 545.517,
+     "end": 546.032
+    }
+   ]
+  },
+  {
+   "text": "What died with her?",
+   "unit": "b5b",
+   "start": 546.927,
+   "end": 548.284,
+   "speech_start": 546.927,
+   "speech_end": 548.284,
+   "words": [
+    {
+     "t": "What",
+     "start": 546.927,
+     "end": 547.266
+    },
+    {
+     "t": "died",
+     "start": 547.266,
+     "end": 547.605
+    },
+    {
+     "t": "with",
+     "start": 547.605,
+     "end": 547.945
+    },
+    {
+     "t": "her?",
+     "start": 547.945,
+     "end": 548.284
+    }
+   ]
+  },
+  {
+   "text": "In 153, the green female died.",
+   "unit": "b6a",
+   "start": 548.284,
+   "end": 550.212,
+   "speech_start": 548.284,
+   "speech_end": 549.936,
+   "words": [
+    {
+     "t": "In",
+     "start": 548.284,
+     "end": 548.421
+    },
+    {
+     "t": "153,",
+     "start": 548.421,
+     "end": 549.184
+    },
+    {
+     "t": "the",
+     "start": 549.184,
+     "end": 549.329
+    },
+    {
+     "t": "green",
+     "start": 549.329,
+     "end": 549.488
+    },
+    {
+     "t": "female",
+     "start": 549.488,
+     "end": 549.776
+    },
+    {
+     "t": "died.",
+     "start": 549.776,
+     "end": 549.936
+    }
+   ]
+  },
+  {
+   "text": "Young.",
+   "unit": "b6a",
+   "start": 550.212,
+   "end": 551.072,
+   "speech_start": 550.212,
+   "speech_end": 550.892,
+   "words": [
+    {
+     "t": "Young.",
+     "start": 550.212,
+     "end": 550.892
+    }
+   ]
+  },
+  {
+   "text": "Stunted.",
+   "unit": "b6a",
+   "start": 551.072,
+   "end": 552.22,
+   "speech_start": 551.072,
+   "speech_end": 551.674,
+   "words": [
+    {
+     "t": "Stunted.",
+     "start": 551.072,
+     "end": 551.674
+    }
+   ]
+  },
+  {
+   "text": "Wings withered.",
+   "unit": "b6a",
+   "start": 552.22,
+   "end": 552.894,
+   "speech_start": 552.22,
+   "speech_end": 552.616,
+   "words": [
+    {
+     "t": "Wings",
+     "start": 552.22,
+     "end": 552.326
+    },
+    {
+     "t": "withered.",
+     "start": 552.326,
+     "end": 552.616
+    }
+   ]
+  },
+  {
+   "text": "One year earlier, a boy named Arlan saw her.",
+   "unit": "b6a",
+   "start": 552.894,
+   "end": 556.504,
+   "speech_start": 552.894,
+   "speech_end": 556.053,
+   "words": [
+    {
+     "t": "One",
+     "start": 552.894,
+     "end": 553.173
+    },
+    {
+     "t": "year",
+     "start": 553.173,
+     "end": 553.467
+    },
+    {
+     "t": "earlier,",
+     "start": 553.88,
+     "end": 554.152
+    },
+    {
+     "t": "a",
+     "start": 554.152,
+     "end": 554.268
+    },
+    {
+     "t": "boy",
+     "start": 554.268,
+     "end": 554.398
+    },
+    {
+     "t": "named",
+     "start": 554.398,
+     "end": 554.65
+    },
+    {
+     "t": "Arlan",
+     "start": 555.218,
+     "end": 555.625
+    },
+    {
+     "t": "saw",
+     "start": 555.625,
+     "end": 555.833
+    },
+    {
+     "t": "her.",
+     "start": 555.833,
+     "end": 556.053
+    }
+   ]
+  },
+  {
+   "text": "And her five eggs.",
+   "unit": "b6a",
+   "start": 556.504,
+   "end": 558.679,
+   "speech_start": 556.504,
+   "speech_end": 558.159,
+   "words": [
+    {
+     "t": "And",
+     "start": 556.504,
+     "end": 556.902
+    },
+    {
+     "t": "her",
+     "start": 556.902,
+     "end": 557.301
+    },
+    {
+     "t": "five",
+     "start": 557.301,
+     "end": 557.72
+    },
+    {
+     "t": "eggs.",
+     "start": 557.72,
+     "end": 558.159
+    }
+   ]
+  },
+  {
+   "text": "Hard as stone.",
+   "unit": "b6a",
+   "start": 558.679,
+   "end": 559.641,
+   "speech_start": 558.679,
+   "speech_end": 559.461,
+   "words": [
+    {
+     "t": "Hard",
+     "start": 558.679,
+     "end": 558.939
+    },
+    {
+     "t": "as",
+     "start": 558.939,
+     "end": 559.175
+    },
+    {
+     "t": "stone.",
+     "start": 559.175,
+     "end": 559.461
+    }
+   ]
+  },
+  {
+   "text": "Beautiful.",
+   "unit": "b6a",
+   "start": 559.641,
+   "end": 560.328,
+   "speech_start": 559.641,
+   "speech_end": 559.844,
+   "words": [
+    {
+     "t": "Beautiful.",
+     "start": 559.641,
+     "end": 559.844
+    }
+   ]
+  },
+  {
+   "text": "None hatched.",
+   "unit": "b6a",
+   "start": 560.328,
+   "end": 561.798,
+   "speech_start": 560.328,
+   "speech_end": 561.257,
+   "words": [
+    {
+     "t": "None",
+     "start": 560.328,
+     "end": 560.638
+    },
+    {
+     "t": "hatched.",
+     "start": 560.638,
+     "end": 561.257
+    }
+   ]
+  },
+  {
+   "text": "The king's men counted skulls in the Red Keep.",
+   "unit": "b6a",
+   "start": 561.798,
+   "end": 564.134,
+   "speech_start": 561.798,
+   "speech_end": 563.634,
+   "words": [
+    {
+     "t": "The",
+     "start": 561.798,
+     "end": 561.898
+    },
+    {
+     "t": "king's",
+     "start": 561.898,
+     "end": 562.013
+    },
+    {
+     "t": "men",
+     "start": 562.013,
+     "end": 562.112
+    },
+    {
+     "t": "counted",
+     "start": 562.112,
+     "end": 562.317
+    },
+    {
+     "t": "skulls",
+     "start": 562.786,
+     "end": 562.974
+    },
+    {
+     "t": "in",
+     "start": 562.974,
+     "end": 563.128
+    },
+    {
+     "t": "the",
+     "start": 563.128,
+     "end": 563.292
+    },
+    {
+     "t": "Red",
+     "start": 563.292,
+     "end": 563.455
+    },
+    {
+     "t": "Keep.",
+     "start": 563.455,
+     "end": 563.634
+    }
+   ]
+  },
+  {
+   "text": "Nineteen dragon skulls on the walls.",
+   "unit": "b6a",
+   "start": 564.134,
+   "end": 567.02,
+   "speech_start": 564.134,
+   "speech_end": 566.623,
+   "words": [
+    {
+     "t": "Nineteen",
+     "start": 564.134,
+     "end": 564.932
+    },
+    {
+     "t": "dragon",
+     "start": 564.932,
+     "end": 565.473
+    },
+    {
+     "t": "skulls",
+     "start": 565.473,
+     "end": 565.784
+    },
+    {
+     "t": "on",
+     "start": 565.784,
+     "end": 566.041
+    },
+    {
+     "t": "the",
+     "start": 566.041,
+     "end": 566.312
+    },
+    {
+     "t": "walls.",
+     "start": 566.312,
+     "end": 566.623
+    }
+   ]
+  },
+  {
+   "text": "Two no bigger than a mastiff's.",
+   "unit": "b6a",
+   "start": 567.02,
+   "end": 569.797,
+   "speech_start": 567.02,
+   "speech_end": 569.355,
+   "words": [
+    {
+     "t": "Two",
+     "start": 567.02,
+     "end": 567.308
+    },
+    {
+     "t": "no",
+     "start": 567.308,
+     "end": 567.582
+    },
+    {
+     "t": "bigger",
+     "start": 567.582,
+     "end": 568.158
+    },
+    {
+     "t": "than",
+     "start": 568.158,
+     "end": 568.461
+    },
+    {
+     "t": "a",
+     "start": 568.461,
+     "end": 568.72
+    },
+    {
+     "t": "mastiff's.",
+     "start": 568.72,
+     "end": 569.355
+    }
+   ]
+  },
+  {
+   "text": "Wrong shaped.",
+   "unit": "b6a",
+   "start": 569.797,
+   "end": 571.91,
+   "speech_start": 569.797,
+   "speech_end": 571.408,
+   "words": [
+    {
+     "t": "Wrong",
+     "start": 569.797,
+     "end": 570.36
+    },
+    {
+     "t": "shaped.",
+     "start": 570.36,
+     "end": 571.408
+    }
+   ]
+  },
+  {
+   "text": "Nineteen skulls never meant nineteen dragons.",
+   "unit": "b6a",
+   "start": 571.91,
+   "end": 576.379,
+   "speech_start": 571.91,
+   "speech_end": 575.943,
+   "words": [
+    {
+     "t": "Nineteen",
+     "start": 571.91,
+     "end": 572.682
+    },
+    {
+     "t": "skulls",
+     "start": 573.148,
+     "end": 573.497
+    },
+    {
+     "t": "never",
+     "start": 573.497,
+     "end": 574.085
+    },
+    {
+     "t": "meant",
+     "start": 574.085,
+     "end": 574.418
+    },
+    {
+     "t": "nineteen",
+     "start": 574.418,
+     "end": 575.308
+    },
+    {
+     "t": "dragons.",
+     "start": 575.308,
+     "end": 575.943
+    }
+   ]
+  },
+  {
+   "text": "Far more than nineteen had lived.",
+   "unit": "b6a",
+   "start": 576.379,
+   "end": 578.876,
+   "speech_start": 576.379,
+   "speech_end": 578.429,
+   "words": [
+    {
+     "t": "Far",
+     "start": 576.379,
+     "end": 576.605
+    },
+    {
+     "t": "more",
+     "start": 576.605,
+     "end": 576.843
+    },
+    {
+     "t": "than",
+     "start": 576.843,
+     "end": 577.081
+    },
+    {
+     "t": "nineteen",
+     "start": 577.081,
+     "end": 577.749
+    },
+    {
+     "t": "had",
+     "start": 577.749,
+     "end": 577.976
+    },
+    {
+     "t": "lived.",
+     "start": 577.976,
+     "end": 578.429
+    }
+   ]
+  },
+  {
+   "text": "The skulls understated the dead.",
+   "unit": "b6a",
+   "start": 578.876,
+   "end": 581.309,
+   "speech_start": 578.876,
+   "speech_end": 580.9,
+   "words": [
+    {
+     "t": "The",
+     "start": 578.876,
+     "end": 579.132
+    },
+    {
+     "t": "skulls",
+     "start": 579.132,
+     "end": 579.427
+    },
+    {
+     "t": "understated",
+     "start": 579.71,
+     "end": 580.486
+    },
+    {
+     "t": "the",
+     "start": 580.486,
+     "end": 580.683
+    },
+    {
+     "t": "dead.",
+     "start": 580.683,
+     "end": 580.9
+    }
+   ]
+  },
+  {
+   "text": "That was the exhibit.",
+   "unit": "b6a",
+   "start": 581.309,
+   "end": 582.748,
+   "speech_start": 581.309,
+   "speech_end": 582.397,
+   "words": [
+    {
+     "t": "That",
+     "start": 581.309,
+     "end": 581.5
+    },
+    {
+     "t": "was",
+     "start": 581.5,
+     "end": 581.681
+    },
+    {
+     "t": "the",
+     "start": 581.681,
+     "end": 581.863
+    },
+    {
+     "t": "exhibit.",
+     "start": 581.863,
+     "end": 582.397
+    }
+   ]
+  },
+  {
+   "text": "The giants became trophies.",
+   "unit": "b6a",
+   "start": 582.748,
+   "end": 585.355,
+   "speech_start": 582.748,
+   "speech_end": 584.814,
+   "words": [
+    {
+     "t": "The",
+     "start": 582.748,
+     "end": 583.056
+    },
+    {
+     "t": "giants",
+     "start": 583.056,
+     "end": 583.411
+    },
+    {
+     "t": "became",
+     "start": 583.744,
+     "end": 584.259
+    },
+    {
+     "t": "trophies.",
+     "start": 584.259,
+     "end": 584.814
+    }
+   ]
+  },
+  {
+   "text": "The trophies became furniture.",
+   "unit": "b6a",
+   "start": 585.355,
+   "end": 587.456,
+   "speech_start": 585.355,
+   "speech_end": 586.866,
+   "words": [
+    {
+     "t": "The",
+     "start": 585.355,
+     "end": 585.541
+    },
+    {
+     "t": "trophies",
+     "start": 585.541,
+     "end": 585.93
+    },
+    {
+     "t": "became",
+     "start": 585.93,
+     "end": 586.301
+    },
+    {
+     "t": "furniture.",
+     "start": 586.301,
+     "end": 586.866
+    }
+   ]
+  },
+  {
+   "text": "A Lannister boy would one day ask for a dragon.",
+   "unit": "b6a",
+   "start": 587.456,
+   "end": 590.29,
+   "speech_start": 587.456,
+   "speech_end": 589.953,
+   "words": [
+    {
+     "t": "A",
+     "start": 587.456,
+     "end": 587.629
+    },
+    {
+     "t": "Lannister",
+     "start": 587.629,
+     "end": 588.208
+    },
+    {
+     "t": "boy",
+     "start": 588.208,
+     "end": 588.401
+    },
+    {
+     "t": "would",
+     "start": 588.401,
+     "end": 588.613
+    },
+    {
+     "t": "one",
+     "start": 588.613,
+     "end": 588.806
+    },
+    {
+     "t": "day",
+     "start": 588.806,
+     "end": 588.999
+    },
+    {
+     "t": "ask",
+     "start": 588.999,
+     "end": 589.191
+    },
+    {
+     "t": "for",
+     "start": 589.191,
+     "end": 589.384
+    },
+    {
+     "t": "a",
+     "start": 589.384,
+     "end": 589.557
+    },
+    {
+     "t": "dragon.",
+     "start": 589.557,
+     "end": 589.953
+    }
+   ]
+  },
+  {
+   "text": "For his nameday.",
+   "unit": "b6a",
+   "start": 590.29,
+   "end": 591.735,
+   "speech_start": 590.29,
+   "speech_end": 591.111,
+   "words": [
+    {
+     "t": "For",
+     "start": 590.29,
+     "end": 590.456
+    },
+    {
+     "t": "his",
+     "start": 590.456,
+     "end": 590.621
+    },
+    {
+     "t": "nameday.",
+     "start": 590.621,
+     "end": 591.111
+    }
+   ]
+  },
+  {
+   "text": "He was told the last had died a century before.",
+   "unit": "b6a",
+   "start": 591.735,
+   "end": 595.401,
+   "speech_start": 591.735,
+   "speech_end": 594.724,
+   "words": [
+    {
+     "t": "He",
+     "start": 591.735,
+     "end": 591.944
+    },
+    {
+     "t": "was",
+     "start": 591.944,
+     "end": 592.164
+    },
+    {
+     "t": "told",
+     "start": 592.164,
+     "end": 592.396
+    },
+    {
+     "t": "the",
+     "start": 592.682,
+     "end": 592.888
+    },
+    {
+     "t": "last",
+     "start": 592.888,
+     "end": 593.103
+    },
+    {
+     "t": "had",
+     "start": 593.103,
+     "end": 593.308
+    },
+    {
+     "t": "died",
+     "start": 593.308,
+     "end": 593.524
+    },
+    {
+     "t": "a",
+     "start": 593.524,
+     "end": 593.708
+    },
+    {
+     "t": "century",
+     "start": 593.708,
+     "end": 594.303
+    },
+    {
+     "t": "before.",
+     "start": 594.303,
+     "end": 594.724
+    }
+   ]
+  },
+  {
+   "text": "He cried himself to sleep.",
+   "unit": "b6a",
+   "start": 595.401,
+   "end": 597.488,
+   "speech_start": 595.401,
+   "speech_end": 597.005,
+   "words": [
+    {
+     "t": "He",
+     "start": 595.401,
+     "end": 595.647
+    },
+    {
+     "t": "cried",
+     "start": 595.647,
+     "end": 595.931
+    },
+    {
+     "t": "himself",
+     "start": 595.931,
+     "end": 596.462
+    },
+    {
+     "t": "to",
+     "start": 596.462,
+     "end": 596.707
+    },
+    {
+     "t": "sleep.",
+     "start": 596.707,
+     "end": 597.005
+    }
+   ]
+  },
+  {
+   "text": "People believed magic left the world that day.",
+   "unit": "b6a",
+   "start": 597.488,
+   "end": 601.683,
+   "speech_start": 597.488,
+   "speech_end": 601.367,
+   "words": [
+    {
+     "t": "People",
+     "start": 597.488,
+     "end": 597.815
+    },
+    {
+     "t": "believed",
+     "start": 597.815,
+     "end": 598.652
+    },
+    {
+     "t": "magic",
+     "start": 598.652,
+     "end": 599.205
+    },
+    {
+     "t": "left",
+     "start": 599.205,
+     "end": 599.503
+    },
+    {
+     "t": "the",
+     "start": 599.503,
+     "end": 599.787
+    },
+    {
+     "t": "world",
+     "start": 600.488,
+     "end": 600.79
+    },
+    {
+     "t": "that",
+     "start": 600.79,
+     "end": 601.079
+    },
+    {
+     "t": "day.",
+     "start": 601.079,
+     "end": 601.367
+    }
+   ]
+  },
+  {
+   "text": "Summers shortened, they said.",
+   "unit": "b6a",
+   "start": 601.683,
+   "end": 604.715,
+   "speech_start": 601.683,
+   "speech_end": 604.095,
+   "words": [
+    {
+     "t": "Summers",
+     "start": 601.683,
+     "end": 602.159
+    },
+    {
+     "t": "shortened,",
+     "start": 602.79,
+     "end": 603.555
+    },
+    {
+     "t": "they",
+     "start": 603.555,
+     "end": 603.819
+    },
+    {
+     "t": "said.",
+     "start": 603.819,
+     "end": 604.095
+    }
+   ]
+  },
+  {
+   "text": "Winters grew crueler.",
+   "unit": "b6a",
+   "start": 604.715,
+   "end": 606.539,
+   "speech_start": 604.715,
+   "speech_end": 606.359,
+   "words": [
+    {
+     "t": "Winters",
+     "start": 604.715,
+     "end": 605.363
+    },
+    {
+     "t": "grew",
+     "start": 605.363,
+     "end": 605.695
+    },
+    {
+     "t": "crueler.",
+     "start": 605.695,
+     "end": 606.359
+    }
+   ]
+  },
+  {
+   "text": "A pyromancer later swore wildfire burned stronger.",
+   "unit": "b6a",
+   "start": 606.539,
+   "end": 610.882,
+   "speech_start": 606.539,
+   "speech_end": 610.401,
+   "words": [
+    {
+     "t": "A",
+     "start": 606.539,
+     "end": 606.723
+    },
+    {
+     "t": "pyromancer",
+     "start": 606.723,
+     "end": 607.522
+    },
+    {
+     "t": "later",
+     "start": 607.522,
+     "end": 607.921
+    },
+    {
+     "t": "swore",
+     "start": 608.506,
+     "end": 608.79
+    },
+    {
+     "t": "wildfire",
+     "start": 608.79,
+     "end": 609.332
+    },
+    {
+     "t": "burned",
+     "start": 609.332,
+     "end": 609.847
+    },
+    {
+     "t": "stronger.",
+     "start": 609.847,
+     "end": 610.401
+    }
+   ]
+  },
+  {
+   "text": "His master had taught him why.",
+   "unit": "b6a",
+   "start": 610.882,
+   "end": 612.876,
+   "speech_start": 610.882,
+   "speech_end": 612.602,
+   "words": [
+    {
+     "t": "His",
+     "start": 610.882,
+     "end": 611.121
+    },
+    {
+     "t": "master",
+     "start": 611.121,
+     "end": 611.598
+    },
+    {
+     "t": "had",
+     "start": 611.598,
+     "end": 611.837
+    },
+    {
+     "t": "taught",
+     "start": 611.837,
+     "end": 612.112
+    },
+    {
+     "t": "him",
+     "start": 612.112,
+     "end": 612.351
+    },
+    {
+     "t": "why.",
+     "start": 612.351,
+     "end": 612.602
+    }
+   ]
+  },
+  {
+   "text": "Magic began leaving the world, he said.",
+   "unit": "b6a",
+   "start": 612.876,
+   "end": 616.2,
+   "speech_start": 612.876,
+   "speech_end": 615.536,
+   "words": [
+    {
+     "t": "Magic",
+     "start": 612.876,
+     "end": 613.294
+    },
+    {
+     "t": "began",
+     "start": 613.88,
+     "end": 614.273
+    },
+    {
+     "t": "leaving",
+     "start": 614.273,
+     "end": 614.687
+    },
+    {
+     "t": "the",
+     "start": 614.687,
+     "end": 614.889
+    },
+    {
+     "t": "world,",
+     "start": 614.889,
+     "end": 615.122
+    },
+    {
+     "t": "he",
+     "start": 615.122,
+     "end": 615.313
+    },
+    {
+     "t": "said.",
+     "start": 615.313,
+     "end": 615.536
+    }
+   ]
+  },
+  {
+   "text": "The day the last dragon died.",
+   "unit": "b6a",
+   "start": 616.2,
+   "end": 617.935,
+   "speech_start": 616.2,
+   "speech_end": 617.39,
+   "words": [
+    {
+     "t": "The",
+     "start": 616.2,
+     "end": 616.366
+    },
+    {
+     "t": "day",
+     "start": 616.366,
+     "end": 616.533
+    },
+    {
+     "t": "the",
+     "start": 616.533,
+     "end": 616.699
+    },
+    {
+     "t": "last",
+     "start": 616.699,
+     "end": 616.874
+    },
+    {
+     "t": "dragon",
+     "start": 616.874,
+     "end": 617.207
+    },
+    {
+     "t": "died.",
+     "start": 617.207,
+     "end": 617.39
+    }
+   ]
+  },
+  {
+   "text": "Belief is not evidence.",
+   "unit": "b6a",
+   "start": 617.935,
+   "end": 619.937,
+   "speech_start": 617.935,
+   "speech_end": 619.57,
+   "words": [
+    {
+     "t": "Belief",
+     "start": 617.935,
+     "end": 618.405
+    },
+    {
+     "t": "is",
+     "start": 618.405,
+     "end": 618.629
+    },
+    {
+     "t": "not",
+     "start": 618.629,
+     "end": 618.864
+    },
+    {
+     "t": "evidence.",
+     "start": 618.864,
+     "end": 619.57
+    }
+   ]
+  },
+  {
+   "text": "But it tells you what her death meant.",
+   "unit": "b6a",
+   "start": 619.937,
+   "end": 622.53,
+   "speech_start": 619.937,
+   "speech_end": 622.241,
+   "words": [
+    {
+     "t": "But",
+     "start": 619.937,
+     "end": 620.213
+    },
+    {
+     "t": "it",
+     "start": 620.213,
+     "end": 620.474
+    },
+    {
+     "t": "tells",
+     "start": 620.474,
+     "end": 620.778
+    },
+    {
+     "t": "you",
+     "start": 620.778,
+     "end": 621.054
+    },
+    {
+     "t": "what",
+     "start": 621.054,
+     "end": 621.344
+    },
+    {
+     "t": "her",
+     "start": 621.344,
+     "end": 621.619
+    },
+    {
+     "t": "death",
+     "start": 621.619,
+     "end": 621.923
+    },
+    {
+     "t": "meant.",
+     "start": 621.923,
+     "end": 622.241
+    }
+   ]
+  },
+  {
+   "text": "For almost 150 years, no dragon crossed the sky.",
+   "unit": "b6a",
+   "start": 622.53,
+   "end": 627.466,
+   "speech_start": 622.53,
+   "speech_end": 627.036,
+   "words": [
+    {
+     "t": "For",
+     "start": 622.53,
+     "end": 622.762
+    },
+    {
+     "t": "almost",
+     "start": 622.762,
+     "end": 623.228
+    },
+    {
+     "t": "150",
+     "start": 623.228,
+     "end": 624.249
+    },
+    {
+     "t": "years,",
+     "start": 624.642,
+     "end": 624.926
+    },
+    {
+     "t": "no",
+     "start": 624.926,
+     "end": 625.16
+    },
+    {
+     "t": "dragon",
+     "start": 625.16,
+     "end": 625.653
+    },
+    {
+     "t": "crossed",
+     "start": 626.01,
+     "end": 626.523
+    },
+    {
+     "t": "the",
+     "start": 626.523,
+     "end": 626.773
+    },
+    {
+     "t": "sky.",
+     "start": 626.773,
+     "end": 627.036
+    }
+   ]
+  },
+  {
+   "text": "No egg hatched.",
+   "unit": "b6a",
+   "start": 627.466,
+   "end": 627.941,
+   "speech_start": 627.466,
+   "speech_end": 627.885,
+   "words": [
+    {
+     "t": "No",
+     "start": 627.466,
+     "end": 627.564
+    },
+    {
+     "t": "egg",
+     "start": 627.564,
+     "end": 627.668
+    },
+    {
+     "t": "hatched.",
+     "start": 627.668,
+     "end": 627.885
+    }
+   ]
+  },
+  {
+   "text": "No rider rose.",
+   "unit": "b6a",
+   "start": 627.941,
+   "end": 629.341,
+   "speech_start": 627.941,
+   "speech_end": 628.951,
+   "words": [
+    {
+     "t": "No",
+     "start": 627.941,
+     "end": 628.181
+    },
+    {
+     "t": "rider",
+     "start": 628.181,
+     "end": 628.673
+    },
+    {
+     "t": "rose.",
+     "start": 628.673,
+     "end": 628.951
+    }
+   ]
+  },
+  {
+   "text": "Later kings tried again.",
+   "unit": "b6a",
+   "start": 629.341,
+   "end": 631.105,
+   "speech_start": 629.341,
+   "speech_end": 630.698,
+   "words": [
+    {
+     "t": "Later",
+     "start": 629.341,
+     "end": 629.618
+    },
+    {
+     "t": "kings",
+     "start": 629.618,
+     "end": 629.775
+    },
+    {
+     "t": "tried",
+     "start": 630.198,
+     "end": 630.376
+    },
+    {
+     "t": "again.",
+     "start": 630.376,
+     "end": 630.698
+    }
+   ]
+  },
+  {
+   "text": "Eggs.",
+   "unit": "b6a",
+   "start": 631.105,
+   "end": 631.685,
+   "speech_start": 631.105,
+   "speech_end": 631.505,
+   "words": [
+    {
+     "t": "Eggs.",
+     "start": 631.105,
+     "end": 631.505
+    }
+   ]
+  },
+  {
+   "text": "Fire.",
+   "unit": "b6a",
+   "start": 631.685,
+   "end": 632.266,
+   "speech_start": 631.685,
+   "speech_end": 631.835,
+   "words": [
+    {
+     "t": "Fire.",
+     "start": 631.685,
+     "end": 631.835
+    }
+   ]
+  },
+  {
+   "text": "Rituals.",
+   "unit": "b6a",
+   "start": 632.266,
+   "end": 632.964,
+   "speech_start": 632.266,
+   "speech_end": 632.784,
+   "words": [
+    {
+     "t": "Rituals.",
+     "start": 632.266,
+     "end": 632.784
+    }
+   ]
+  },
+  {
+   "text": "At Summerhall in 259 AC, fire ended the attempt in tragedy.",
+   "unit": "b6a",
+   "start": 632.964,
+   "end": 638.108,
+   "speech_start": 632.964,
+   "speech_end": 637.68,
+   "words": [
+    {
+     "t": "At",
+     "start": 632.964,
+     "end": 633.158
+    },
+    {
+     "t": "Summerhall",
+     "start": 633.158,
+     "end": 633.785
+    },
+    {
+     "t": "in",
+     "start": 633.785,
+     "end": 633.98
+    },
+    {
+     "t": "259",
+     "start": 633.98,
+     "end": 635.055
+    },
+    {
+     "t": "AC,",
+     "start": 635.351,
+     "end": 635.564
+    },
+    {
+     "t": "fire",
+     "start": 635.564,
+     "end": 635.787
+    },
+    {
+     "t": "ended",
+     "start": 635.787,
+     "end": 636.202
+    },
+    {
+     "t": "the",
+     "start": 636.202,
+     "end": 636.415
+    },
+    {
+     "t": "attempt",
+     "start": 636.415,
+     "end": 636.851
+    },
+    {
+     "t": "in",
+     "start": 636.851,
+     "end": 637.053
+    },
+    {
+     "t": "tragedy.",
+     "start": 637.053,
+     "end": 637.68
+    }
+   ]
+  },
+  {
+   "text": "The stone eggs stayed stone.",
+   "unit": "b6a",
+   "start": 638.108,
+   "end": 640.8,
+   "speech_start": 638.108,
+   "speech_end": 640.288,
+   "words": [
+    {
+     "t": "The",
+     "start": 638.108,
+     "end": 638.508
+    },
+    {
+     "t": "stone",
+     "start": 638.508,
+     "end": 638.948
+    },
+    {
+     "t": "eggs",
+     "start": 638.948,
+     "end": 639.367
+    },
+    {
+     "t": "stayed",
+     "start": 639.367,
+     "end": 639.828
+    },
+    {
+     "t": "stone.",
+     "start": 639.828,
+     "end": 640.288
+    }
+   ]
+  },
+  {
+   "text": "Then, in the Dothraki sea, a queen stepped into fire.",
+   "unit": "b6a",
+   "start": 640.8,
+   "end": 644.985,
+   "speech_start": 640.8,
+   "speech_end": 644.486,
+   "words": [
+    {
+     "t": "Then,",
+     "start": 640.8,
+     "end": 640.996
+    },
+    {
+     "t": "in",
+     "start": 640.996,
+     "end": 641.165
+    },
+    {
+     "t": "the",
+     "start": 641.471,
+     "end": 641.672
+    },
+    {
+     "t": "Dothraki",
+     "start": 641.672,
+     "end": 642.262
+    },
+    {
+     "t": "sea,",
+     "start": 642.262,
+     "end": 642.472
+    },
+    {
+     "t": "a",
+     "start": 642.472,
+     "end": 642.652
+    },
+    {
+     "t": "queen",
+     "start": 642.911,
+     "end": 643.193
+    },
+    {
+     "t": "stepped",
+     "start": 643.193,
+     "end": 643.718
+    },
+    {
+     "t": "into",
+     "start": 643.718,
+     "end": 644.204
+    },
+    {
+     "t": "fire.",
+     "start": 644.204,
+     "end": 644.486
+    }
+   ]
+  },
+  {
+   "text": "Holding three eggs turned to stone.",
+   "unit": "b6a",
+   "start": 644.985,
+   "end": 647.956,
+   "speech_start": 644.985,
+   "speech_end": 647.447,
+   "words": [
+    {
+     "t": "Holding",
+     "start": 644.985,
+     "end": 645.603
+    },
+    {
+     "t": "three",
+     "start": 645.603,
+     "end": 645.935
+    },
+    {
+     "t": "eggs",
+     "start": 645.935,
+     "end": 646.252
+    },
+    {
+     "t": "turned",
+     "start": 646.499,
+     "end": 646.961
+    },
+    {
+     "t": "to",
+     "start": 646.961,
+     "end": 647.18
+    },
+    {
+     "t": "stone.",
+     "start": 647.18,
+     "end": 647.447
+    }
+   ]
+  },
+  {
+   "text": "You know what happened next.",
+   "unit": "b6a",
+   "start": 647.956,
+   "end": 649.54,
+   "speech_start": 647.956,
+   "speech_end": 649.109,
+   "words": [
+    {
+     "t": "You",
+     "start": 647.956,
+     "end": 648.117
+    },
+    {
+     "t": "know",
+     "start": 648.117,
+     "end": 648.287
+    },
+    {
+     "t": "what",
+     "start": 648.287,
+     "end": 648.456
+    },
+    {
+     "t": "happened",
+     "start": 648.456,
+     "end": 648.932
+    },
+    {
+     "t": "next.",
+     "start": 648.932,
+     "end": 649.109
+    }
+   ]
+  },
+  {
+   "text": "Or do you?",
+   "unit": "b6a",
+   "start": 649.54,
+   "end": 650.713,
+   "speech_start": 649.54,
+   "speech_end": 650.144,
+   "words": [
+    {
+     "t": "Or",
+     "start": 649.54,
+     "end": 649.735
+    },
+    {
+     "t": "do",
+     "start": 649.735,
+     "end": 649.929
+    },
+    {
+     "t": "you?",
+     "start": 649.929,
+     "end": 650.144
+    }
+   ]
+  },
+  {
+   "text": "The full story is another file.",
+   "unit": "b6a",
+   "start": 650.713,
+   "end": 652.825,
+   "speech_start": 650.713,
+   "speech_end": 652.258,
+   "words": [
+    {
+     "t": "The",
+     "start": 650.713,
+     "end": 650.886
+    },
+    {
+     "t": "full",
+     "start": 650.886,
+     "end": 651.067
+    },
+    {
+     "t": "story",
+     "start": 651.067,
+     "end": 651.404
+    },
+    {
+     "t": "is",
+     "start": 651.404,
+     "end": 651.568
+    },
+    {
+     "t": "another",
+     "start": 651.568,
+     "end": 652.068
+    },
+    {
+     "t": "file.",
+     "start": 652.068,
+     "end": 652.258
+    }
+   ]
+  },
+  {
+   "text": "The archive keeps those eggs.",
+   "unit": "b6a",
+   "start": 652.825,
+   "end": 654.883,
+   "speech_start": 652.825,
+   "speech_end": 654.433,
+   "words": [
+    {
+     "t": "The",
+     "start": 652.825,
+     "end": 653.078
+    },
+    {
+     "t": "archive",
+     "start": 653.078,
+     "end": 653.597
+    },
+    {
+     "t": "keeps",
+     "start": 653.597,
+     "end": 653.875
+    },
+    {
+     "t": "those",
+     "start": 653.875,
+     "end": 654.154
+    },
+    {
+     "t": "eggs.",
+     "start": 654.154,
+     "end": 654.433
+    }
+   ]
+  },
+  {
+   "text": "Stone.",
+   "unit": "b6a",
+   "start": 654.883,
+   "end": 655.841,
+   "speech_start": 654.883,
+   "speech_end": 655.386,
+   "words": [
+    {
+     "t": "Stone.",
+     "start": 654.883,
+     "end": 655.386
+    }
+   ]
+  },
+  {
+   "text": "Waiting.",
+   "unit": "b6a",
+   "start": 655.841,
+   "end": 656.562,
+   "speech_start": 655.841,
+   "speech_end": 656.562,
+   "words": [
+    {
+     "t": "Waiting.",
+     "start": 655.841,
+     "end": 656.562
+    }
+   ]
+  },
+  {
+   "text": "Dragons never stop growing.",
+   "unit": "b6b",
+   "start": 656.562,
+   "end": 658.908,
+   "speech_start": 656.562,
+   "speech_end": 658.551,
+   "words": [
+    {
+     "t": "Dragons",
+     "start": 656.562,
+     "end": 657.132
+    },
+    {
+     "t": "never",
+     "start": 657.132,
+     "end": 657.674
+    },
+    {
+     "t": "stop",
+     "start": 657.674,
+     "end": 657.967
+    },
+    {
+     "t": "growing.",
+     "start": 657.967,
+     "end": 658.551
+    }
+   ]
+  },
+  {
+   "text": "That was the rule.",
+   "unit": "b6b",
+   "start": 658.908,
+   "end": 660.042,
+   "speech_start": 658.908,
+   "speech_end": 659.702,
+   "words": [
+    {
+     "t": "That",
+     "start": 658.908,
+     "end": 659.109
+    },
+    {
+     "t": "was",
+     "start": 659.109,
+     "end": 659.3
+    },
+    {
+     "t": "the",
+     "start": 659.3,
+     "end": 659.491
+    },
+    {
+     "t": "rule.",
+     "start": 659.491,
+     "end": 659.702
+    }
+   ]
+  },
+  {
+   "text": "The cage broke it.",
+   "unit": "b6b",
+   "start": 660.042,
+   "end": 661.426,
+   "speech_start": 660.042,
+   "speech_end": 661.078,
+   "words": [
+    {
+     "t": "The",
+     "start": 660.042,
+     "end": 660.291
+    },
+    {
+     "t": "cage",
+     "start": 660.291,
+     "end": 660.554
+    },
+    {
+     "t": "broke",
+     "start": 660.554,
+     "end": 660.828
+    },
+    {
+     "t": "it.",
+     "start": 660.828,
+     "end": 661.078
+    }
+   ]
+  },
+  {
+   "text": "The war burned it.",
+   "unit": "b6b",
+   "start": 661.426,
+   "end": 662.665,
+   "speech_start": 661.426,
+   "speech_end": 662.37,
+   "words": [
+    {
+     "t": "The",
+     "start": 661.426,
+     "end": 661.615
+    },
+    {
+     "t": "war",
+     "start": 661.615,
+     "end": 661.803
+    },
+    {
+     "t": "burned",
+     "start": 661.803,
+     "end": 662.181
+    },
+    {
+     "t": "it.",
+     "start": 662.181,
+     "end": 662.37
+    }
+   ]
+  },
+  {
+   "text": "The blood thinned it.",
+   "unit": "b6b",
+   "start": 662.665,
+   "end": 663.919,
+   "speech_start": 662.665,
+   "speech_end": 663.559,
+   "words": [
+    {
+     "t": "The",
+     "start": 662.665,
+     "end": 662.839
+    },
+    {
+     "t": "blood",
+     "start": 662.839,
+     "end": 663.03
+    },
+    {
+     "t": "thinned",
+     "start": 663.03,
+     "end": 663.385
+    },
+    {
+     "t": "it.",
+     "start": 663.385,
+     "end": 663.559
+    }
+   ]
+  },
+  {
+   "text": "And fear finished the story.",
+   "unit": "b6b",
+   "start": 663.919,
+   "end": 665.812,
+   "speech_start": 663.919,
+   "speech_end": 665.435,
+   "words": [
+    {
+     "t": "And",
+     "start": 663.919,
+     "end": 664.109
+    },
+    {
+     "t": "fear",
+     "start": 664.109,
+     "end": 664.308
+    },
+    {
+     "t": "finished",
+     "start": 664.308,
+     "end": 664.867
+    },
+    {
+     "t": "the",
+     "start": 664.867,
+     "end": 665.056
+    },
+    {
+     "t": "story.",
+     "start": 665.056,
+     "end": 665.435
+    }
+   ]
+  },
+  {
+   "text": "Case closed.",
+   "unit": "b6b",
+   "start": 665.812,
+   "end": 666.997,
+   "speech_start": 665.812,
+   "speech_end": 666.643,
+   "words": [
+    {
+     "t": "Case",
+     "start": 665.812,
+     "end": 666.093
+    },
+    {
+     "t": "closed.",
+     "start": 666.093,
+     "end": 666.643
+    }
+   ]
+  },
+  {
+   "text": "The archive is still open.",
+   "unit": "b6b",
+   "start": 666.997,
+   "end": 668.709,
+   "speech_start": 666.997,
+   "speech_end": 668.709,
+   "words": [
+    {
+     "t": "The",
+     "start": 666.997,
+     "end": 667.24
+    },
+    {
+     "t": "archive",
+     "start": 667.24,
+     "end": 667.738
+    },
+    {
+     "t": "is",
+     "start": 667.738,
+     "end": 667.968
+    },
+    {
+     "t": "still",
+     "start": 667.968,
+     "end": 668.235
+    },
+    {
+     "t": "open.",
+     "start": 668.235,
+     "end": 668.709
+    }
+   ]
+  }
+ ]
+}

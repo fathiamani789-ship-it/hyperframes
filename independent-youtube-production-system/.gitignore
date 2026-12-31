@@ -28,3 +28,14 @@
 10_Animation_Projects/MA-J201/project_v2/mix.wav
 10_Animation_Projects/MA-J201/project_v2/concat_list.txt
 10_Animation_Projects/MA-J201/project_v2/master_video.mp4
+10_Animation_Projects/MA-J201/project_v3/*/assets/
+10_Animation_Projects/MA-J201/project_v3/*/.hyperframes/
+!10_Animation_Projects/MA-J201/project_v3/*/compositions/
+!10_Animation_Projects/MA-J201/project_v3/*/compositions/**
+10_Animation_Projects/MA-J201/project_v3/drive_master/
+10_Animation_Projects/MA-J201/project_v3/drive_part1/
+10_Animation_Projects/MA-J201/project_v3/drive_part2/
+10_Animation_Projects/MA-J201/project_v3/drive_part3/
+10_Animation_Projects/MA-J201/project_v3/mix.wav
+10_Animation_Projects/MA-J201/project_v3/concat_list.txt
+10_Animation_Projects/MA-J201/project_v3/master_video.mp4
