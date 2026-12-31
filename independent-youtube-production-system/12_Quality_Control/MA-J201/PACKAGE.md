@@ -121,3 +121,6 @@ timeline scrubber (623.233→627.933 s). 128 synthesized SFX cues (peaks ≤ −
 - Audio: integrated −20.18 LUFS, true peak −2.68 dBTP, sample peak exactly −3.0 dBFS (limiter ceiling);
   stamp window at 466.88 s measures −3.0 dBFS max (stamp present on the word).
 - Drive: 23 v2 files listed and size-verified in `13_Final_Exports` after upload.
+- Owner review preview: `MA-J201_TheDeathOfDragons_v2_PREVIEW_720p.mp4` (35,931,301 B,
+  MD5 `6ee188e9042c73b4349a52e8b581f56f`, Drive `1CD_Gek03jMMiZ9Rm9sMe0Mokz5GLnVUr`) —
+  playback-only downscale of the master; publish from the CRF17 master chunks.
