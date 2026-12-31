@@ -12,5 +12,10 @@
 10_Animation_Projects/MA-J201/project/*/.hyperframes/
 !10_Animation_Projects/MA-J201/project/*/compositions/
 !10_Animation_Projects/MA-J201/project/*/compositions/**
+10_Animation_Projects/MA-J201/project_v2/project*/assets/
+10_Animation_Projects/MA-J201/project_v2/*/assets/
+10_Animation_Projects/MA-J201/project_v2/*/.hyperframes/
+!10_Animation_Projects/MA-J201/project_v2/*/compositions/
+!10_Animation_Projects/MA-J201/project_v2/*/compositions/**
 10_Animation_Projects/style-samples/out/
 10_Animation_Projects/style-samples/projects/*/assets/
