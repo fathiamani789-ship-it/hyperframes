@@ -76,3 +76,48 @@ caption timing from measured narration durations; compositions + `timing.json` +
 025/043/062) and `09_Audio_Assets/MA-J201/narration/`).
 Render recipe per part: `HYPERFRAMES_BROWSER_PATH=/tmp/chromium npx hyperframes render . -o ../renders/partN.mp4 --crf 17`,
 then lossless concat (`ffmpeg -f concat -safe 0 -c copy`).
+
+---
+
+# v2 Director's Cut — delivered 2026-12-31 (supersedes v1 edit; v1 files untouched)
+
+Rebuilt per `02_Reference_Research/source_docs_2026-12-31/` method standard after owner rejected the
+v1 slideshow feel. Script, voice-00 narration, timings, and all 120 plates unchanged; only the
+edit/animation/audio layer rebuilt.
+
+## v2 master (publish-ready)
+
+- File: `MA-J201_TheDeathOfDragons_v2_MASTER.mp4` — 963,275,111 B, **MD5 `67063ab9d191721445619283d8c05b43`**,
+  673.73 s, H.264 High 1920×1080@30 CRF17 (lossless concat, 20,212 frames = exact sum of parts) +
+  AAC-LC 48 kHz mono 192 kbps (voice-00 narration −0.8 dB + synthesized SFX bus, −3.0 dBFS sample-peak ceiling).
+- Drive `13_Final_Exports` (`16wgOYTh9rkg68UTlSGreuEpkuk-HP_QL`): 10 byte-chunks `.00`–`.09`
+  (9×99,614,720 B + 66,742,631 B):
+  .00 `1pCwp_INGHfio65-hPbUOpvbZkxYxMHtH` · .01 `1Y--5iN-YpFwzZFO-LDxqCUmFTmtqQP0p` ·
+  .02 `1_P6y6baXvE2tUHHuICjtA6Zce7y6_HLg` · .03 `1JZRKyVNK-5okHtmFBPgSTmYRSTFtAP0l` ·
+  .04 `1x4aTCKo-iug6TnvAwUE3DJ4uGAMuvyzz` · .05 `1yjBkjLaf9s1T9XFBLP_HJMANODDMzASA` ·
+  .06 `1Cn4HjFMtdlcckUHNrncC8dv-K3b6lPIJ` · .07 `1Pu2_H1b__nrrLglH35FpnZdv-QtSqHCx` ·
+  .08 `19Qq34bBF2PDDwJEzlFNj5E_07PYObK_2` · .09 `1VXkPgH9BSQ9aBxmU6YNuDif0S5BEfHNN`.
+  Rebuild: `cat …mp4.0*` then MD5-verify. README `1XqomODO2UZiTDOKAIUcz9LGahf8NqQRg`,
+  captions `1rUnpXzdQNftpB5NgX-mm7v8K9-s3hmtv`. Render-part insurance chunks also uploaded
+  (part1 ×3 MD5 `7c3107ea…`, part2 ×6 MD5 `f465bf99…`, part3 ×2 MD5 `9f293f0f…`).
+
+## v2 techniques (VERIFIED by frame proof)
+
+12 camera-move templates + 18 transition variants (ledger, no-repeat window 6; chapters forced veil-dip,
+first scene long fade); two-layer motion on every scene (camera + seeded particles/grain/glow);
+kinetic word-by-word captions (gold highlight + pulse, char-proportional per sentence);
+letter-stagger title/chapter/end cards; verdict stamps as physical drop+squash+shockwave anchored to
+narration words (466.881 s, 516.918 s); animated 20→4 counter (292.511→293.966 s) and 153→300 AC
+timeline scrubber (623.233→627.933 s). 128 synthesized SFX cues (peaks ≤ −3.1 dBFS bus); cue sheet
+`sfx/cue_sheet.md`. All animation deterministic-seeded.
+
+## v2 QC record (2026-12-31)
+
+- `hyperframes check` all parts: 0 errors. Engine proof (2 s test) + visual proof (title, chapter,
+  counter 20/11/4, both stamps, timeline 213 AC, end card) PASS before full render.
+- Renders CRF17: part1 292,416,052 B (23m21s), part2 502,354,210 B (40m29s), part3 169,189,238 B (13m34s).
+- Master: full decode 0 errors; freeze scan **zero windows >2 s** (v1 had 9 static windows);
+  concat joins frame-exact and visually clean at 208 s / 548 s.
+- Audio: integrated −20.18 LUFS, true peak −2.68 dBTP, sample peak exactly −3.0 dBFS (limiter ceiling);
+  stamp window at 466.88 s measures −3.0 dBFS max (stamp present on the word).
+- Drive: 23 v2 files listed and size-verified in `13_Final_Exports` after upload.
