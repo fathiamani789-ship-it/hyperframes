@@ -32,6 +32,16 @@ Drive IDs (folder `13_Final_Exports`): part01 `1qRx9wvm543rTA3-lKUmAKe0xIzlqnWW0
 `1jPFst0rjpe3jXklK7wtz1tv7EKKwDKes`, README `1HDaBwvNIkkQqKIBQJ7hiABJ2E16WAw55`, captions
 `1fjolTzFhZAT1eXX5Yitkdpvy48aAfuRv`.
 
+## Preview file (added 2026-12-31)
+
+`MA-J201_TheDeathOfDragons_PREVIEW_720p.mp4` — Drive `1mhjQ70eYNvUHILmcQ7F0uO3MXqkvq8lq` (18,513,021 B,
+MD5 `662808f21733ab0dcbd5c5e198ab8ba9`), in the same `13_Final_Exports` folder. A 1280×720 slideshow built
+directly from the 120 plates (in true chronological playback order from `timing.json` scene start times)
+with the full narration track, so the film can be watched inside Drive. It has **no** burned-in captions,
+title/verdict overlays, or ken-burns motion — for review only; the publishable master remains the 10 parts.
+(Owner reported Drive's "invalid format" dialog when trying to play `part01` alone — expected: a single
+95 MB chunk is not a playable MP4; the parts must be joined first.)
+
 ## Chapters (beat boundaries from `project/timing.json`)
 
 - 0:00 Cold open
